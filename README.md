@@ -106,6 +106,7 @@ Current Focus
 Status: ONLINE
 Learning Progress: ACTIVE
 ```
+---
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,c,django,git,github,linux,vscode,raspberrypi,firebase&perline=9"/>
@@ -117,7 +118,6 @@ Learning Progress: ACTIVE
 
 </div>
 
----
 ---
 
 # 💻 TERMINAL
