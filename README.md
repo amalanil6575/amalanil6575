@@ -71,8 +71,6 @@ Long-Term Goal:
 
 ---
 
-# 🧠 MEMORY.DAT
-
 ```text
 > Loading operator profile...
 
@@ -110,9 +108,6 @@ Learning Progress: ACTIVE
 ```
 
 ---
-
-# ⚡ TECH ARSENAL
-
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,c,html,django,nodejs,firebase,git,github,gitlab,linux,vscode,raspberrypi&perline=6"/>
@@ -120,8 +115,6 @@ Learning Progress: ACTIVE
 </div>
 
 ---
-
-# ⚙ SYSTEM DIAGNOSTICS
 
 <table>
 
