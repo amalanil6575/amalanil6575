@@ -267,42 +267,6 @@ $ motto
 
 ---
 
-# 🚀 FEATURED PROJECTS
-
-<table>
-
-<tr>
-
-<td width="50%">
-
-### 🏠 Hostel Management System
-
-A web-based hostel management platform designed for students and wardens.
-
-**Tech Stack**
-
-`Python` `Firebase` `Django`
-
-</td>
-
-<td width="50%">
-
-### 🤖 Machine Learning Projects
-
-A growing collection of beginner-friendly ML and data analysis projects built while learning.
-
-**Tech Stack**
-
-`Python` `Pandas` `NumPy` `Scikit-Learn`
-
-</td>
-
-</tr>
-
-<tr>
-
-<td>
-
 ### 🍓 Raspberry Pi Lab
 
 Automation experiments, IoT projects, sensors, and embedded development.
