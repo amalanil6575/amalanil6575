@@ -1,4 +1,3 @@
-````md
 <div align="center">
 
 <img src="assets/banner.gif" width="100%">
@@ -16,7 +15,6 @@
 
 </div>
 
----
 
 <table>
 
@@ -233,4 +231,3 @@ $ motto
 | 🌍 Open Source Contributions | ███░░░░░░░ 30% |
 
 ---
-````
