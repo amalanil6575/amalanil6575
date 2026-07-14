@@ -1,17 +1,15 @@
+````md
 <div align="center">
 
 <img src="assets/banner.gif" width="100%">
 
-# <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=35&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Initializing+AMAL.OS...;Authentication+Successful;Welcome+to+my+Digital+Workspace."/>
+# <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Initializing+AMAL.OS...;Authentication+Successful;Welcome+to+my+Digital+Workspace.;Building+One+Commit+at+a+Time."/>
 
 <p>
 
 ![](https://komarev.com/ghpvc/?username=amalanil6575&style=for-the-badge&color=00F7FF)
-
 ![](https://img.shields.io/github/followers/amalanil6575?style=for-the-badge&color=8A2BE2)
-
 ![](https://img.shields.io/github/stars/amalanil6575?style=for-the-badge&color=00C853)
-
 ![](https://img.shields.io/github/last-commit/amalanil6575/amalanil6575?style=for-the-badge)
 
 </p>
@@ -26,7 +24,7 @@
 
 <td width="35%" align="center">
 
-<img src="https://github.com/amalanil6575.png" width="240"/>
+<img src="https://github.com/amalanil6575.png" width="230"/>
 
 <br>
 
@@ -36,7 +34,7 @@
 
 ![](https://img.shields.io/badge/SYSTEM-AMAL.OS-00F7FF?style=for-the-badge)
 
-![](https://img.shields.io/badge/UPTIME-24%2F7-blue?style=for-the-badge)
+![](https://img.shields.io/badge/MODE-LEARNING-0078D7?style=for-the-badge)
 
 </td>
 
@@ -45,27 +43,27 @@
 # > OPERATOR LOG
 
 ```yaml
-Name:
+Operator:
     Amal Nedumbilikudi Anilkumar
 
-Occupation:
-    Final Year Computer Science Student
+Classification:
+    Computer Science Engineering Student
 
 Location:
     Kerala, India
 
-Current Objective:
+Current Mission:
     Learn.
     Build.
-    Break.
+    Experiment.
     Improve.
-    Repeat.
 
-Mission:
-    Create technology that actually matters.
+Long-Term Goal:
+    Build intelligent software that solves
+    real-world problems.
 ```
 
-> "Every project starts with curiosity."
+> *"Progress isn't measured by perfection. It's measured by consistency."*
 
 </td>
 
@@ -75,53 +73,47 @@ Mission:
 
 ---
 
-# 🧠 About Me
+# 🧠 MEMORY.DAT
 
-```python
-class Amal:
+```text
+> Loading operator profile...
 
-    def __init__(self):
+Hello, I'm Amal.
 
-        self.role = "Computer Science Student"
+I'm a final-year Computer Science Engineering student
+who enjoys learning by building.
 
-        self.languages = [
-            "Python",
-            "C",
-            "HTML"
-        ]
+Whether it's writing Python code,
+experimenting with Raspberry Pi,
+exploring Artificial Intelligence,
+or understanding how hardware works,
+I'm always looking for the next challenge.
 
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Data Analytics",
-            "Computer Hardware",
-            "Raspberry Pi",
-            "Cyber Security"
-        ]
+This GitHub isn't just a collection of repositories.
 
-        self.currently_learning = [
-            "Git",
-            "GitHub",
-            "Linux",
-            "Data Science"
-        ]
+It's a timeline of everything I'm learning,
+building, breaking, and improving.
 
-    def life():
+------------------------------------------------------------
 
-        while True:
+Current Focus
 
-            Learn()
+• Python Development
+• Machine Learning
+• Data Analytics
+• Raspberry Pi Projects
+• Git & GitHub
+• Open Source
 
-            Build()
+------------------------------------------------------------
 
-            Debug()
-
-            Improve()
+Status: ONLINE
+Learning Progress: ACTIVE
 ```
 
 ---
 
-# ⚡ Tech Stack
+# ⚡ TECH ARSENAL
 
 <div align="center">
 
@@ -159,17 +151,37 @@ class Amal:
 
 <td>
 
-### Raspberry Pi
+### Data Analysis
 
-![](https://progress-bar.dev/65/?title=&color=00C853)
+![](https://progress-bar.dev/75/?title=&color=00C853)
 
 </td>
 
 <td>
 
-### Data Analysis
+### Raspberry Pi
 
-![](https://progress-bar.dev/75/?title=&color=FF9800)
+![](https://progress-bar.dev/65/?title=&color=FF9800)
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+### Git & GitHub
+
+![](https://progress-bar.dev/80/?title=&color=0099FF)
+
+</td>
+
+<td>
+
+### Cyber Security
+
+![](https://progress-bar.dev/45/?title=&color=FF3D71)
 
 </td>
 
@@ -179,46 +191,46 @@ class Amal:
 
 ---
 
-# 💻 Terminal
+# 💻 TERMINAL
 
 ```bash
-
 $ whoami
 
 Amal
 
-$ cat interests.txt
+$ interests
 
-Python
-
-Machine Learning
-
-AI
-
-Hardware
-
-Data Analytics
-
-Linux
-
-Cyber Security
+> Python
+> Artificial Intelligence
+> Machine Learning
+> Raspberry Pi
+> Data Analytics
+> Computer Hardware
+> Linux
 
 $ current_status
 
-Building tomorrow one commit at a time.
+Learning.
+Building.
+Improving.
+
+$ motto
+
+"Every commit tells a story."
 ```
 
 ---
 
-# 🌌 Current Missions
+# 🎯 CURRENT MISSIONS
 
-| Mission | Status |
-|---------|--------|
-| Learn Advanced Python | 🟢 Active |
-| Machine Learning | 🟢 Active |
-| Raspberry Pi Projects | 🟢 Active |
-| Build AI Projects | 🟡 Planned |
-| Cyber Security | 🟡 Planned |
-| Open Source | 🔵 Exploring |
+| Mission | Progress |
+| :------ | :------: |
+| 🐍 Master Python | ████████░░ 80% |
+| 🤖 Learn Machine Learning | ██████░░░░ 60% |
+| 📊 Data Analytics | ███████░░░ 70% |
+| 🍓 Raspberry Pi Projects | ██████░░░░ 60% |
+| 🔐 Cyber Security | ████░░░░░░ 40% |
+| 🌍 Open Source Contributions | ███░░░░░░░ 30% |
 
 ---
+````
