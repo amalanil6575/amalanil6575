@@ -231,17 +231,16 @@ $ motto
 | 🌍 Open Source Contributions | ███░░░░░░░ 30% |
 
 ---
-# 📡 GITHUB DASHBOARD
+# 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=amalanil6575&theme=synthwave&hide_border=true&include_all_commits=false&count_private=false" />
+  <img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=amalanil6575&theme=synthwave&hide_border=true&layout=compact" />
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=amalanil6575&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amalanil6575&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=amalanil6575&theme=tokyonight&hide_border=true"/>
-
-</div>
+<p align="center">
+  <img width="60%" src="https://streak-stats.demolab.com/?user=amalanil6575&theme=synthwave&hide_border=true" />
+</p>
 
 ---
 
