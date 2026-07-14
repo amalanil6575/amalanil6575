@@ -231,3 +231,186 @@ $ motto
 | 🌍 Open Source Contributions | ███░░░░░░░ 30% |
 
 ---
+# 📡 GITHUB DASHBOARD
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=amalanil6575&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amalanil6575&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=amalanil6575&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 📈 CONTRIBUTION TIMELINE
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=amalanil6575&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+---
+
+# 🐍 CONTRIBUTION SNAKE
+
+<div align="center">
+
+> *(Requires a GitHub Action to generate automatically.)*
+
+<img src="https://raw.githubusercontent.com/amalanil6575/amalanil6575/output/github-contribution-grid-snake-dark.svg"/>
+
+</div>
+
+---
+
+# 🚀 FEATURED PROJECTS
+
+<table>
+
+<tr>
+
+<td width="50%">
+
+### 🏠 Hostel Management System
+
+A web-based hostel management platform designed for students and wardens.
+
+**Tech Stack**
+
+`Python` `Firebase` `Django`
+
+</td>
+
+<td width="50%">
+
+### 🤖 Machine Learning Projects
+
+A growing collection of beginner-friendly ML and data analysis projects built while learning.
+
+**Tech Stack**
+
+`Python` `Pandas` `NumPy` `Scikit-Learn`
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+### 🍓 Raspberry Pi Lab
+
+Automation experiments, IoT projects, sensors, and embedded development.
+
+</td>
+
+<td>
+
+### 📊 Data Analytics
+
+Data visualization, preprocessing, exploratory analysis, and dashboard experiments.
+
+</td>
+
+</tr>
+
+</table>
+
+---
+
+# 📚 CURRENT LEARNING PATH
+
+```text
+Python
+██████████████████████████░░
+
+Git & GitHub
+██████████████████████░░░░░░
+
+Machine Learning
+████████████████░░░░░░░░░░░░
+
+Data Analysis
+█████████████████░░░░░░░░░░░
+
+Raspberry Pi
+███████████████░░░░░░░░░░░░░
+
+Cyber Security
+██████████░░░░░░░░░░░░░░░░░░
+```
+
+---
+
+# 📊 DEVELOPMENT METRICS
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Open_Source-Exploring-success?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Linux-Using-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+
+<img src="https://img.shields.io/badge/Always-Building-blueviolet?style=for-the-badge"/>
+
+</div>
+
+---
+
+# 🌐 CONNECT WITH ME
+
+<div align="center">
+
+<a href="mailto:amalanil6575@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-181717?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+</a>
+
+<a href="https://github.com/amalanil6575">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<!-- Uncomment when you add these profiles -->
+
+<!--
+<a href="https://linkedin.com/in/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/LinkedIn-181717?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+</a>
+
+<a href="https://x.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/X-181717?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+-->
+
+</div>
+
+---
+
+# 💭 PHILOSOPHY
+
+```text
+Technology isn't just about writing code.
+
+It's about solving problems,
+staying curious,
+and improving one step at a time.
+
+Every repository is a chapter.
+Every commit is progress.
+```
+
+---
+
+<div align="center">
+
+## ⚡ END OF TRANSMISSION
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:00F7FF,100:8A2BE2&section=footer"/>
+
+</div>
+````
