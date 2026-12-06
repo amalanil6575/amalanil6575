@@ -1,310 +1,58 @@
 <div align="center">
 
-<img src="assets/banner.gif" width="100%">
+<img src="assets/amal-os.svg" alt="AMAL.OS — learn, build, iterate" width="100%">
 
-# <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Initializing+AMAL.OS...;Authentication+Successful;Welcome+to+my+Digital+Workspace.;Building+One+Commit+at+a+Time."/>
+<h1>Amal Nedumbilikudi Anilkumar</h1>
 
-<p>
+<strong>Computer Science Engineering · Kerala, India</strong>
 
-![](https://komarev.com/ghpvc/?username=amalanil6575&style=for-the-badge&color=00F7FF)
-![](https://img.shields.io/github/followers/amalanil6575?style=for-the-badge&color=8A2BE2)
-![](https://img.shields.io/github/stars/amalanil6575?style=for-the-badge&color=00C853)
-![](https://img.shields.io/github/last-commit/amalanil6575/amalanil6575?style=for-the-badge)
+<p>Building practical tools at the intersection of software, data and systems.</p>
 
-</p>
+<a href="https://github.com/amalanil6575?tab=repositories">Repositories</a> · <a href="docs/index.html">Portfolio source</a> · <a href="mailto:amalanil6575@gmail.com">Contact</a>
 
 </div>
 
+## 01 / Selected projects
 
-<table>
+| Project | What it does | Technology |
+| :--- | :--- | :--- |
+| [**PhotoVault**](projects/photovault/) | Generate SHA-256 file manifests and check backups for missing, changed and extra files. | Python · CLI · File integrity |
+| [**NetPulse**](projects/netpulse/) | Measure HTTP response latency and availability, then export a structured report. | Python · HTTP · Statistics |
+| [**AMAL.OS**](docs/) | A responsive personal portfolio with locally hosted visual assets. | HTML · CSS |
 
-<tr>
+These are AI-assisted starter implementations created as a foundation for hands-on learning, testing and independent improvement. They are not claims of professional experience.
 
-<td width="35%" align="center">
+## 02 / Direction
 
-<img src="https://github.com/amalanil6575.png" width="230"/>
+I'm a computer science student exploring how software and hardware can solve practical problems. My interests include Python, artificial intelligence, data analysis, Linux and Raspberry Pi.
 
-<br>
+| Learning area | Focus |
+| :--- | :--- |
+| Software engineering | Python, Git, testing, documentation |
+| Systems | Networking, Linux and reliable storage |
+| AI & data | Search, machine learning fundamentals and reproducible analysis |
+| Hardware | Raspberry Pi and practical automation |
 
-![](https://img.shields.io/badge/STATUS-ONLINE-00ff99?style=for-the-badge)
-
-![](https://img.shields.io/badge/CLEARANCE-LEVEL--07-8A2BE2?style=for-the-badge)
-
-![](https://img.shields.io/badge/SYSTEM-AMAL.OS-00F7FF?style=for-the-badge)
-
-![](https://img.shields.io/badge/MODE-LEARNING-0078D7?style=for-the-badge)
-
-</td>
-
-<td width="65%">
-
-# > OPERATOR LOG
-
-```yaml
-Operator:
-    Amal Nedumbilikudi Anilkumar
-
-Classification:
-    Computer Science Engineering Student
-
-Location:
-    Kerala, India
-
-Current Mission:
-    Learn.
-    Build.
-    Experiment.
-    Improve.
-
-Long-Term Goal:
-    Build intelligent software that solves
-    real-world problems.
-```
-
-> *"Progress isn't measured by perfection. It's measured by consistency."*
-
-</td>
-
-</tr>
-
-</table>
-
----
+## 03 / Workspace
 
 ```text
-> Loading operator profile...
-
-Hello, I'm Amal.
-
-I'm a final-year Computer Science Engineering student
-who enjoys learning by building.
-
-Whether it's writing Python code,
-experimenting with Raspberry Pi,
-exploring Artificial Intelligence,
-or understanding how hardware works,
-I'm always looking for the next challenge.
-
-This GitHub isn't just a collection of repositories.
-
-It's a timeline of everything I'm learning,
-building, breaking, and improving.
-
-------------------------------------------------------------
-
-Current Focus
-
-• Python Development
-• Machine Learning
-• Data Analytics
-• Raspberry Pi Projects
-• Git & GitHub
-• Open Source
-
-------------------------------------------------------------
-
-Status: ONLINE
-Learning Progress: ACTIVE
-```
----
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c,django,git,github,linux,vscode,raspberrypi,firebase&perline=9"/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-
-</div>
-
----
-
-# 💻 TERMINAL
-
-```bash
-$ whoami
-
-Amal
-
-$ interests
-
-> Python
-> Artificial Intelligence
-> Machine Learning
-> Raspberry Pi
-> Data Analytics
-> Computer Hardware
-> Linux
-
-$ current_status
-
-Learning.
-Building.
-Improving.
-
-$ motto
-
-"Every commit tells a story."
+amal@workspace:~$ cat principles.txt
+Understand before optimizing.
+Build small, test carefully, document clearly.
+Prefer useful software over vanity metrics.
 ```
 
----
+## 04 / Development roadmap
 
-# 🎯 CURRENT MISSIONS
+- [ ] Validate PhotoVault on a disposable backup dataset before using it on important files.
+- [ ] Benchmark NetPulse on a controlled local HTTP service.
+- [ ] Add a reproducible data-analysis project.
+- [ ] Publish the portfolio through GitHub Pages.
 
-| Mission | Progress |
-| :------ | :------: |
-| 🐍 Master Python | ████████░░ 80% |
-| 🤖 Learn Machine Learning | ██████░░░░ 60% |
-| 📊 Data Analytics | ███████░░░ 70% |
-| 🍓 Raspberry Pi Projects | ██████░░░░ 60% |
-| 🔐 Cyber Security | ████░░░░░░ 40% |
-| 🌍 Open Source Contributions | ███░░░░░░░ 30% |
-
----
-# 📊 GitHub Stats
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=amalanil6575&theme=synthwave&hide_border=true&include_all_commits=false&count_private=false" />
-  <img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=amalanil6575&theme=synthwave&hide_border=true&layout=compact" />
-</p>
-
-<p align="center">
-  <img width="60%" src="https://streak-stats.demolab.com/?user=amalanil6575&theme=synthwave&hide_border=true" />
-</p>
-
----
-
-# 📈 CONTRIBUTION TIMELINE
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=amalanil6575&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# 🐍 CONTRIBUTION SNAKE
-
-<div align="center">
-
-> *(Requires a GitHub Action to generate automatically.)*
-
-<img src="https://raw.githubusercontent.com/amalanil6575/amalanil6575/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
-
-### 🍓 Raspberry Pi Lab
-
-Automation experiments, IoT projects, sensors, and embedded development.
-
-</td>
-
-<td>
-
-### 📊 Data Analytics
-
-Data visualization, preprocessing, exploratory analysis, and dashboard experiments.
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-# 📚 CURRENT LEARNING PATH
-
-```text
-Python
-██████████████████████████░░
-
-Git & GitHub
-██████████████████████░░░░░░
-
-Machine Learning
-████████████████░░░░░░░░░░░░
-
-Data Analysis
-█████████████████░░░░░░░░░░░
-
-Raspberry Pi
-███████████████░░░░░░░░░░░░░
-
-Cyber Security
-██████████░░░░░░░░░░░░░░░░░░
-```
-
----
-
-# 📊 DEVELOPMENT METRICS
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Open_Source-Exploring-success?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Linux-Using-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/Always-Building-blueviolet?style=for-the-badge"/>
-
-</div>
-
----
-
-# 🌐 CONNECT WITH ME
-
-<div align="center">
-
-<a href="mailto:amalanil6575@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-181717?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-</a>
-
-<a href="https://github.com/amalanil6575">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<!-- Uncomment when you add these profiles -->
-
-<!--
-<a href="https://linkedin.com/in/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/LinkedIn-181717?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>
-
-<a href="https://x.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/X-181717?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
--->
-
-</div>
-
----
-
-# 💭 PHILOSOPHY
-
-```text
-Technology isn't just about writing code.
-
-It's about solving problems,
-staying curious,
-and improving one step at a time.
-
-Every repository is a chapter.
-Every commit is progress.
-```
+Project directories include usage instructions, design limitations and automated test source. The portfolio will grow as the projects are validated and extended.
 
 ---
 
 <div align="center">
-
-## ⚡ END OF TRANSMISSION
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:00F7FF,100:8A2BE2&section=footer"/>
-
+<sub>AMAL.OS / LEARN · BUILD · ITERATE</sub>
 </div>
-````
