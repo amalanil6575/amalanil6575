@@ -2,6 +2,10 @@
 
 ## Release · 6 December 2026
 
+### Milestone · Launch Ledger freshness status · 7 December 2026
+
+The launch page now labels each cached sample with its collection age and official HN API provenance. This helps a reader distinguish a current observation from an old fallback while the second-snapshot comparison remains pending. CI is green on the previous release. The next dependency is one successful scheduled collector refresh so historical deltas can be calculated.
+
 [Portfolio](https://amal-os-engineering.robustpiano16.chatgpt.site/) · [Profile repository](https://github.com/amalanil6575/amalanil6575) · [Original audit](AUDIT.md) · [Engineering journal](JOURNAL.md)
 
 The portfolio pairs product economics with public-data engineering. The [ranked opportunity review](RESEARCH.md) records 21 scored concepts, weights, dates, sources, trade-offs and validation gates. AI workload economics ranked first (98/100), Show HN launch exploration second (96), and backup verification third (91). The first two have browser demos. The existing backup tool gained a regression check.
