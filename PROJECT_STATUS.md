@@ -1,0 +1,25 @@
+# AMAL.OS project status
+
+## Release · 6 December 2026
+
+[Portfolio](https://amal-os-engineering.robustpiano16.chatgpt.site/) · [Profile repository](https://github.com/amalanil6575/amalanil6575) · [Original audit](AUDIT.md) · [Engineering journal](JOURNAL.md)
+
+The portfolio pairs product economics with public-data engineering. The [ranked opportunity review](RESEARCH.md) records 21 scored concepts, weights, dates, sources, trade-offs and validation gates. AI workload economics ranked first (98/100), Show HN launch exploration second (96), and backup verification third (91). The first two have browser demos. The existing backup tool gained a regression check.
+
+| Surface | Implementation and evidence | Follow-up |
+| --- | --- | --- |
+| [Margin Bench](docs/cost/) | Browser-local cost model, historical launch prices, editable inputs, example ledger and break-even. Five model tests passed. | Amal reproduces the worked example and compares an anonymized workload with a real bill if available. |
+| [Launch Ledger](docs/launch/) | Bounded API collection, sorted and searchable UI, timestamp, source links and cached fallback. First sample held 30 unique launches. Four collector tests passed. | Verify the first unattended refresh in Actions and compare the next observation timestamp. |
+| [PhotoVault](projects/photovault/) | Four tests passed, including an unreadable-directory regression. | Run the three-file disposable backup exercise in the journal. |
+| [NetPulse](projects/netpulse/) | Three tests passed, including a local HTTP success/failure pair. | Explain why p95 can equal the maximum for a five-sample run. |
+| Portfolio | Static HTML, CSS and JavaScript, deployed publicly. Both flagships ship in the profile repository. | Check the demo links after future releases. |
+
+## Operations
+
+All 16 tests passed locally. The repository contains a test workflow and a daily collector scheduled at 03:17 UTC. A configured schedule and a successful unattended refresh are separate milestones. The deployed frontend tries the repository snapshot first, then its bundled snapshot. The collection timestamp is visible in both cases. Code changes need a site release. See [workflows](https://github.com/amalanil6575/amalanil6575/actions).
+
+Both flagships have product strategies, study guides and local run instructions. They share one repository because the connected GitHub interface supports writes to existing repos. For separate repos later, use GitHub **New repository**, name it **margin-bench** or **launch-ledger**, and import the corresponding project directory; adjust the collector and source links before switching the published site. To feature a repository, open the profile, choose **Customize your pins**, select it and save. The [portfolio deployment notes](docs/README.md) include a GitHub Pages option.
+
+## Next learning milestone
+
+Amal should independently predict and reproduce a calculation, trace one launch from its HN discussion through JSON to the UI, and save a short recording. LinkedIn launch material was prepared privately for review. Customer demand and personal proficiency remain to be demonstrated.

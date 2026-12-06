@@ -1,58 +1,24 @@
-<div align="center">
+# Amal Nedumbilikudi Anilkumar
 
-<img src="assets/amal-os.svg" alt="AMAL.OS — learn, build, iterate" width="100%">
+**AMAL.OS · Computer Science Engineering student · Kerala, India**
 
-<h1>Amal Nedumbilikudi Anilkumar</h1>
+I’m exploring how small software tools can answer practical questions. What happens to an AI product’s margin when usage changes? What can we learn from the products people submit to Show HN? How can we tell whether a backup still matches its source?
 
-<strong>Computer Science Engineering · Kerala, India</strong>
+| Project | A question you can investigate | Engineering to inspect |
+| --- | --- | --- |
+| [Margin Bench](docs/cost/) | How sensitive is an AI product’s cost to its usage assumptions? | Pricing inputs, reproducible calculations and scenario modeling |
+| [Launch Ledger](docs/launch/) | Which projects appeared in a collected sample of Show HN submissions? | Public API ingestion, source attribution and freshness |
+| [PhotoVault](projects/photovault/) | Which files changed between a source folder and its backup? | Streaming SHA-256, relative paths and JSON manifests |
+| [NetPulse](projects/netpulse/) | How consistently does an HTTP service return response headers? | Sequential sampling, median and p95 latency |
 
-<p>Building practical tools at the intersection of software, data and systems.</p>
+[![AMAL.OS portfolio and interactive cost experiment](assets/portfolio-preview.webp)](https://amal-os-engineering.robustpiano16.chatgpt.site/)
 
-<a href="https://github.com/amalanil6575?tab=repositories">Repositories</a> · <a href="docs/index.html">Portfolio source</a> · <a href="mailto:amalanil6575@gmail.com">Contact</a>
+## Explore the workspace
 
-</div>
+[Open the interactive portfolio](https://amal-os-engineering.robustpiano16.chatgpt.site/) · [Margin Bench demo](https://amal-os-engineering.robustpiano16.chatgpt.site/cost/) · [Launch Ledger demo](https://amal-os-engineering.robustpiano16.chatgpt.site/launch/)
 
-## 01 / Selected projects
+Browse the [portfolio source](docs/) or serve the checkout locally with `python -m http.server 8000 --directory docs` and visit `http://localhost:8000`. Both flagship directories include a study guide, implementation and project documentation. The [project status](PROJECT_STATUS.md) records verification and remaining work.
 
-| Project | What it does | Technology |
-| :--- | :--- | :--- |
-| [**PhotoVault**](projects/photovault/) | Generate SHA-256 file manifests and check backups for missing, changed and extra files. | Python · CLI · File integrity |
-| [**NetPulse**](projects/netpulse/) | Measure HTTP response latency and availability, then export a structured report. | Python · HTTP · Statistics |
-| [**AMAL.OS**](docs/) | A responsive personal portfolio with locally hosted visual assets. | HTML · CSS |
+The implementations and learning materials are AI-assisted. My interests include startup products, AI costs, public data and practical systems. The project documentation separates tool-assisted checks from my own hands-on exercises.
 
-These are AI-assisted starter implementations created as a foundation for hands-on learning, testing and independent improvement. They are not claims of professional experience.
-
-## 02 / Direction
-
-I'm a computer science student exploring how software and hardware can solve practical problems. My interests include Python, artificial intelligence, data analysis, Linux and Raspberry Pi.
-
-| Learning area | Focus |
-| :--- | :--- |
-| Software engineering | Python, Git, testing, documentation |
-| Systems | Networking, Linux and reliable storage |
-| AI & data | Search, machine learning fundamentals and reproducible analysis |
-| Hardware | Raspberry Pi and practical automation |
-
-## 03 / Workspace
-
-```text
-amal@workspace:~$ cat principles.txt
-Understand before optimizing.
-Build small, test carefully, document clearly.
-Prefer useful software over vanity metrics.
-```
-
-## 04 / Development roadmap
-
-- [ ] Validate PhotoVault on a disposable backup dataset before using it on important files.
-- [ ] Benchmark NetPulse on a controlled local HTTP service.
-- [ ] Add a reproducible data-analysis project.
-- [ ] Publish the portfolio through GitHub Pages.
-
-Project directories include usage instructions, design limitations and automated test source. The portfolio will grow as the projects are validated and extended.
-
----
-
-<div align="center">
-<sub>AMAL.OS / LEARN · BUILD · ITERATE</sub>
-</div>
+[GitHub repositories](https://github.com/amalanil6575?tab=repositories) · [Email me](mailto:amalanil6575@gmail.com)

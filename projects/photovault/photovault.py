@@ -2,6 +2,8 @@
 import argparse
 import hashlib
 import json
+import os
+import stat
 import sys
 from pathlib import Path
 
@@ -19,10 +21,18 @@ def inventory(root):
     if not root.is_dir():
         raise ValueError("Expected a directory")
     files = {}
-    for path in sorted(root.rglob("*")):
-        if path.is_symlink():
-            raise ValueError(f"Symlinks are not supported: {path}")
-        if path.is_file():
+    def report_scan_error(error):
+        raise error
+
+    for directory, subdirs, names in os.walk(root, onerror=report_scan_error):
+        for name in subdirs:
+            path = Path(directory) / name
+            if path.is_symlink():
+                raise ValueError(f"Symlinks are not supported: {path}")
+        for name in names:
+            path = Path(directory) / name
+            if not stat.S_ISREG(path.lstat().st_mode):
+                raise ValueError(f"Expected a regular file: {path}")
             before = path.stat()
             checksum = digest(path)
             after = path.stat()

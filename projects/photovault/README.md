@@ -42,3 +42,5 @@ Files are read in 1 MiB chunks, so large videos do not need to fit into RAM. The
 This checks files visible to the operating system, not whether an iPhone export contained every photo in its library. It does not test image/video decodability, authenticate the manifest, preserve metadata separately, or repair corruption. It compares directory structure, not identical content under different filenames. Scan stable, accessible directories; do not use on a folder that is actively changing. Keep multiple independent backups; never delete the originals solely because one check passes.
 
 AI-assisted learning project. Test on disposable sample files before using important data.
+
+An unreadable directory or a special file aborts the inventory. Check the error before retrying, since a partial scan could hide missing files.

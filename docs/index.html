@@ -2,23 +2,55 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Amal — computer science student exploring practical software and systems.">
-<title>Amal | AMAL.OS</title>
-<style>
-:root{color-scheme:dark;--bg:#0a111d;--panel:#111e2e;--text:#e9f2ff;--muted:#a8bad1;--accent:#62f5cf;--border:#304459}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,sans-serif}a{color:var(--accent);text-underline-offset:.3em}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}main,nav,footer{max-width:1040px;margin:auto;padding:24px}nav{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font:14px monospace}nav strong{color:var(--accent)}.hero{padding:clamp(32px,7vw,90px) 0 40px}.tag{font:13px monospace;letter-spacing:.12em;color:var(--accent)}h1{font-size:clamp(42px,8vw,90px);letter-spacing:-.06em;line-height:1.05;margin:14px 0}h2{font-size:30px;letter-spacing:-.03em;margin:0 0 18px}.lead{max-width:670px;font-size:clamp(18px,2.7vw,24px);color:var(--muted)}section{padding:32px 0;border-top:1px solid var(--border)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}.project{padding:24px;border:1px solid var(--border);border-radius:16px;background:var(--panel)}h3{margin:10px 0;font-size:23px}.project p,footer{color:var(--muted)}.project a{display:inline-block;margin-top:12px}.meta{font:13px monospace;color:#9ac4ff}.pill{display:inline-block;border:1px solid var(--border);padding:5px 12px;border-radius:20px;margin:4px 4px 4px 0}footer{border-top:1px solid var(--border);font-size:14px}
-</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f5ee">
+<meta name="description" content="Amal Nedumbilikudi Anilkumar's engineering portfolio. Explore AI unit economics, public startup launch data, backup integrity and HTTP measurements.">
+<meta property="og:title" content="AMAL.OS — Amal's engineering notebook">
+<link rel="canonical" href="https://amal-os-engineering.robustpiano16.chatgpt.site/">
+<meta property="og:url" content="https://amal-os-engineering.robustpiano16.chatgpt.site/">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Interactive startup experiments and small systems tools by a computer science student in Kerala.">
+<meta name="twitter:card" content="summary">
+<title>AMAL.OS — Amal's engineering notebook</title>
+<link rel="stylesheet" href="style.css">
+<script src="preview.js" defer></script>
 </head>
 <body>
-<nav><strong>AMAL.OS / PORTFOLIO</strong><a href="https://github.com/amalanil6575">GitHub profile</a></nav>
-<main>
-<header class="hero"><p class="tag">COMPUTER SCIENCE / LEARNING IN PUBLIC</p><h1>Amal.<br>Learn. Build. Iterate.</h1><p class="lead">Exploring practical software, reliable systems, data and hardware through small, understandable projects.</p><a href="#projects">Explore the workspace ↓</a></header>
-<section id="projects"><p class="tag">01 / WORKSPACE</p><h2>Selected projects</h2><div class="grid">
-<article class="project"><span class="meta">PYTHON / FILE INTEGRITY</span><h3>PhotoVault</h3><p>A local SHA-256 manifest tool to detect changed, missing and extra files across backup folders.</p><a href="https://github.com/amalanil6575/amalanil6575/tree/main/projects/photovault">Source and documentation →</a></article>
-<article class="project"><span class="meta">PYTHON / NETWORKING</span><h3>NetPulse</h3><p>A lightweight HTTP probe with availability, median and tail latency statistics.</p><a href="https://github.com/amalanil6575/amalanil6575/tree/main/projects/netpulse">Source and documentation →</a></article>
-</div><p>These AI-assisted starter projects are designed for hands-on study, testing and extension.</p></section>
-<section><p class="tag">02 / DIRECTION</p><h2>What I’m exploring</h2><span class="pill">Python</span><span class="pill">AI fundamentals</span><span class="pill">Git</span><span class="pill">Linux</span><span class="pill">Data analysis</span><span class="pill">Raspberry Pi</span></section>
-<section><p class="tag">03 / CONTACT</p><h2>Get in touch</h2><a href="mailto:amalanil6575@gmail.com">Email</a> · <a href="https://github.com/amalanil6575">GitHub</a></section>
-</main><footer>AMAL.OS / Learn · Build · Iterate</footer>
+<a href="#main" class="skip">Skip to work</a>
+<header class="mast">
+<a class="brand" href="./" aria-label="AMAL.OS home"><span class="mark" aria-hidden="true">A</span> AMAL.OS</a>
+<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#notes">Notebook</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+<div class="hero">
+<div><p class="eyebrow">Amal Nedumbilikudi Anilkumar</p><h1>Engineering<br><em>notebook.</em></h1>
+<p class="intro">I’m a computer science student in Kerala exploring how software can help people measure costs, understand data and check what they build.</p>
+<a class="cta" href="#work">Explore the projects <span aria-hidden="true">↓</span></a></div>
+<aside class="experiment" aria-labelledby="experiment-title">
+<p class="mini">Margin Bench / worked example</p>
+<h2 id="experiment-title">What does a retry cost?</h2>
+<p>At 100,000 requests per month and $0.002 per attempt, how much does one extra attempt add?</p>
+<label for="retry">Share of requests retried <output id="percent" for="retry">15%</output></label>
+<input id="retry" type="range" min="0" max="100" value="15" disabled>
+<p class="readout"><strong id="spend">$30</strong> extra per month</p>
+<small>Illustrative inputs. Each retried request takes exactly one extra attempt at the same cost.</small>
+<noscript><p>Example calculation: 100,000 × 15% × $0.002 = $30.</p></noscript>
+</aside>
+</div>
+<section id="work"><p class="eyebrow">Product experiments</p><h2>Selected projects</h2>
+<div class="projects">
+<article><p class="mini">AI infrastructure · Financial modeling</p><h3>Margin Bench</h3><p>Explore how model pricing and usage assumptions affect the cost of running an AI product. Change one input and inspect the result.</p><div class="links"><a href="cost/">Open simulator <span aria-hidden="true">↗</span></a><a href="https://github.com/amalanil6575/amalanil6575/tree/main/docs/cost">Source &amp; guide</a></div></article>
+<article><p class="mini">Public data · Startup discovery</p><h3>Launch Ledger</h3><p>Explore a snapshot of Show HN submissions and follow the original discussions. Check the collection time before interpreting the results.</p><div class="links"><a href="launch/">Explore launches <span aria-hidden="true">↗</span></a><a href="https://github.com/amalanil6575/amalanil6575/tree/main/docs/launch">Source &amp; guide</a></div></article>
+</div></section>
+<section id="systems"><p class="eyebrow">Python / command line</p><h2>Systems tools</h2>
+<div class="tool"><h3>PhotoVault</h3><p>Compare a backup folder against a SHA-256 manifest and identify missing, changed or extra files.</p><a href="https://github.com/amalanil6575/amalanil6575/tree/main/projects/photovault">Read the toolkit <span aria-hidden="true">↗</span></a></div>
+<div class="tool"><h3>NetPulse</h3><p>Sample an HTTP endpoint and examine success rate, median latency and p95 time to response headers.</p><a href="https://github.com/amalanil6575/amalanil6575/tree/main/projects/netpulse">Read the probe <span aria-hidden="true">↗</span></a></div>
+</section>
+<section id="notes"><p class="eyebrow">Design notes</p><h2>Inside the notebook</h2>
+<details><summary>How much can a launch feed tell us?</summary><p>Show HN records what its contributors choose to share. A busy week for a topic can motivate closer reading. To use that observation for a business decision, I would also want customer interviews, competing products and evidence of repeat use.</p></details>
+<details><summary>Why keep a file manifest?</summary><p>File counts can match even when bytes differ. PhotoVault records relative paths, sizes and SHA-256 digests so you can trace a mismatch to one file. The manifest only covers files that were visible when it was created.</p></details>
+<details><summary>What did AI contribute?</summary><p>These are AI-assisted implementations and learning materials. The repository records tests, sources and open questions. Personal exercises and interviews are opportunities to demonstrate independent understanding.</p></details>
+</section>
+</main>
+<footer id="contact"><div><p class="eyebrow">Contact</p><h2>Get in touch.</h2></div><div class="links"><a href="mailto:amalanil6575@gmail.com">Email Amal</a><a href="https://github.com/amalanil6575">GitHub profile ↗</a></div></footer>
 </body></html>

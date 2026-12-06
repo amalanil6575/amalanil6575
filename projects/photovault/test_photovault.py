@@ -2,6 +2,7 @@ import contextlib
 import io
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 from photovault import compare, inventory, main
 
@@ -27,6 +28,12 @@ class IntegrityTests(unittest.TestCase):
             (root / "b.jpg").write_bytes(b"b")
             self.assertEqual(compare(expected, inventory(root)),
                              {"missing": ["nested/a.jpg"], "extra": ["b.jpg"], "changed": []})
+
+    def test_unreadable_directory_aborts_inventory(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch("os.scandir", side_effect=PermissionError("denied")):
+                with self.assertRaises(PermissionError):
+                    inventory(tmp)
 
     def test_cli_exit_codes_and_no_overwrite(self):
         with tempfile.TemporaryDirectory() as tmp:
