@@ -2,7 +2,7 @@
 const byId = id => document.getElementById(id);
 let stories = [];
 let loaded = false;
-const utc = seconds => new Date(seconds * 1000).toISOString().slice(0, 10);
+const utc = seconds => new Date(seconds * 1000).toISOString().slice(0, 10);\nconst freshness = observed => {\n  const age = Math.max(0, Date.now() - new Date(observed).getTime());\n  const hours = Math.floor(age / 3600000);\n  return hours < 24 ? `Observed ${hours}h ago` : `Observed ${Math.floor(hours / 24)}d ago`;\n};
 function render() {
   if (!loaded) return;
   const term = byId("query").value.trim().toLowerCase();
@@ -43,7 +43,7 @@ async function start() {
     const observed = new Date(snapshot.observed);
     byId("sample").textContent = stories.length;
     byId("comments").textContent = stories.reduce((sum, row) => sum + row.comments, 0);
-    byId("date").textContent = observed.toISOString().slice(0, 16).replace("T", " ");
+    byId("date").textContent = observed.toISOString().slice(0, 16).replace("T", " ");\n    byId("freshness").textContent = freshness(snapshot.observed) + " · official HN API snapshot";
     loaded = true;
     render();
   } catch {
