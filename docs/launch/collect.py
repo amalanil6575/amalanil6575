@@ -5,6 +5,7 @@ import datetime as dt
 import json
 import os
 from pathlib import Path
+import shutil
 import tempfile
 import time
 import urllib.request
@@ -55,6 +56,17 @@ def collect(limit, fetcher=fetch):
 
 def save(snapshot, path=TARGET):
     path.parent.mkdir(parents=True, exist_ok=True)
+    archive = None
+    if path.exists():
+        try:
+            previous = json.loads(path.read_text(encoding="utf-8"))
+            observed = previous.get("observed")
+            if isinstance(observed, str):
+                history = path.parent / "history"
+                history.mkdir(exist_ok=True)
+                archive = history / (observed.replace(":", "").replace("+", "_") + ".json")
+        except (OSError, ValueError, TypeError):
+            raise ValueError("Existing snapshot is unreadable; refusing to archive or replace it")
     with tempfile.NamedTemporaryFile(dir=path.parent, mode="w", delete=False, encoding="utf-8") as file:
         name = file.name
         try:
@@ -63,7 +75,9 @@ def save(snapshot, path=TARGET):
         except BaseException:
             os.unlink(name)
             raise
-    os.replace(name, path)
+        if archive is not None and not archive.exists():
+            shutil.copy2(path, archive)
+        os.replace(name, path)
 
 
 if __name__ == "__main__":
