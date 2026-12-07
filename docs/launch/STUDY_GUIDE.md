@@ -20,3 +20,11 @@ Start with one question. How do you show a reliable page when an external API so
 ## Modify it yourself
 
 Add a minimum-comments filter. With limit zero it should return every row. With a threshold above the observed maximum it should return none. Verify the same behavior after switching sort orders. Then change the collection limit in a temporary copy and check the request count and snapshot length.
+
+## Show the first real comparison
+
+**30 seconds.** Two dated samples each contain 30 launches. Only seven IDs occur in both. We can measure how their discussion counts changed. For the other 23 in the later sample, the earlier count is unknown.
+
+**Two-minute demo.** Open the December 6 archive in data/history and the December 7 snapshot at commit 48ceb33. Find story 50734761 in both. Subtract 27 from 29 comments and 171 from 180 points. Then trace the files through the refresh workflow. Python writes them locally, Git stages both paths, and one commit publishes them together. If the dashboard updates but the archive is missing, inspect the commit's changed paths before debugging the API. Reading the archive adds no requests to the dashboard.
+
+**Try it yourself.** Recalculate the two deltas for that ID. Find another matched story whose score stayed constant. Pick one newly observed story and explain why its prior score is unknown. AI-assisted analysis; Amal's independent walkthrough is pending.

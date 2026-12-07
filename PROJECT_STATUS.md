@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Launch Ledger · 7 December 2026
+
+[First unattended refresh](https://github.com/amalanil6575/amalanil6575/actions/runs/47833363632) succeeded. The workflow staged only the latest file. Recovered the previous observation byte-for-byte from its parent commit and added history to the staging step. The two real 30-story samples share seven IDs. Five collector tests passed locally. See the [worked comparison and personal exercises](docs/launch/STUDY_GUIDE.md). Next: first-visit and returning-visitor comparison UI. Historical release notes follow.
+
 ## Current portfolio direction
 
 PhotoVault is retired from the showcase and future project backlog. Its original source is retained. For the next new project, investigate user problems in public Reddit discussions and check existing public GitHub repositories before selecting an idea with Amal. Earlier research rankings below are historical.
