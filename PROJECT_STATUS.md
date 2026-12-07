@@ -2,6 +2,12 @@
 
 ## Release · 6 December 2026
 
+### Milestone · India Pulse prototype · 7 December 2026
+
+Added India Pulse under `docs/india-pulse/`, a static source-attributed UPI observatory using eight NPCI FY 2026–27 rows. It includes an accessible responsive chart, product strategy and study guide. This is a reproducible snapshot, not a live feed. The next validation is to run the exercises and confirm the displayed units and limitations in your own words.
+
+
+
 ### Milestone · Launch Ledger freshness status · 7 December 2026
 
 The launch page now labels each cached sample with its collection age and official HN API provenance. This helps a reader distinguish a current observation from an old fallback while the second-snapshot comparison remains pending. CI is green on the previous release. The collector now archives the previous valid snapshot under `docs/launch/data/history/` before replacing it, preserving the evidence needed for historical deltas. The collector now archives the previous valid snapshot under `docs/launch/data/history/` before replacing it, and a regression test verifies both archive and replacement behavior. A regression fixture initially expected the wrong archive filename and failed CI. The fixture now matches the collector's stable timestamp naming, and the corrected workflow passed successfully on run 12. The next dependency is one successful scheduled refresh to create the first archive.
