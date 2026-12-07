@@ -4,7 +4,7 @@
 
 ### Milestone · Launch Ledger freshness status · 7 December 2026
 
-The launch page now labels each cached sample with its collection age and official HN API provenance. This helps a reader distinguish a current observation from an old fallback while the second-snapshot comparison remains pending. CI is green on the previous release. The collector now archives the previous valid snapshot under `docs/launch/data/history/` before replacing it, preserving the evidence needed for historical deltas. The next dependency is one successful scheduled refresh to create the first archive.
+The launch page now labels each cached sample with its collection age and official HN API provenance. This helps a reader distinguish a current observation from an old fallback while the second-snapshot comparison remains pending. CI is green on the previous release. The collector now archives the previous valid snapshot under `docs/launch/data/history/` before replacing it, preserving the evidence needed for historical deltas. The collector now archives the previous valid snapshot under `docs/launch/data/history/` before replacing it, and a regression test verifies both archive and replacement behavior. The next dependency is one successful scheduled refresh to create the first archive.
 
 [Portfolio](https://amal-os-engineering.robustpiano16.chatgpt.site/) · [Profile repository](https://github.com/amalanil6575/amalanil6575) · [Original audit](AUDIT.md) · [Engineering journal](JOURNAL.md)
 
