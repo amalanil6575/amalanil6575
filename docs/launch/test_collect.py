@@ -37,7 +37,7 @@ class CollectorTests(unittest.TestCase):
             second = {"observed": "2026-12-07T02:02:03+00:00", "stories": []}
             save(first, path)
             save(second, path)
-            archived = path.parent / "history" / "20261207T010203_0000.json"
+            archived = path.parent / "history" / "2026-12-07T010203_0000.json"
             self.assertEqual(json.loads(archived.read_text()), first)
             self.assertEqual(json.loads(path.read_text()), second)
 
