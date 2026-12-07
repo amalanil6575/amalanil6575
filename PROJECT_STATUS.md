@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Current portfolio direction
+
+PhotoVault is retired from the showcase and future project backlog. Its original source is retained. For the next new project, investigate user problems in public Reddit discussions and check existing public GitHub repositories before selecting an idea with Amal. Earlier research rankings below are historical.
+
 ## Release · 6 December 2026
 
 ### Milestone · India Pulse prototype · 7 December 2026
