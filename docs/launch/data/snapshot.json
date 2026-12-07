@@ -1,151 +1,158 @@
 {
-  "observed": "2026-12-06T18:17:45+00:00",
+  "observed": "2026-12-07T13:41:55+00:00",
   "requested": 30,
   "stories": [
     {
-      "id": 50785564,
-      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-      "published": 1796577626,
-      "points": 4,
-      "comments": 0
+      "id": 50792969,
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "published": 1796634376,
+      "points": 32,
+      "comments": 13
     },
     {
-      "id": 50784033,
-      "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
-      "published": 1796567039,
-      "points": 26,
-      "comments": 9
+      "id": 50788058,
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "published": 1796593010,
+      "points": 156,
+      "comments": 15
     },
     {
-      "id": 50785549,
-      "title": "Show HN: Days Since Calculator",
-      "published": 1796577456,
+      "id": 50792846,
+      "title": "Show HN: Reduce agent cost without affecting perfermance using typesafe's Jev",
+      "published": 1796633214,
+      "points": 7,
+      "comments": 1
+    },
+    {
+      "id": 50793347,
+      "title": "Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see",
+      "published": 1796637974,
       "points": 2,
       "comments": 0
     },
     {
-      "id": 50785524,
-      "title": "Show HN: HimitsuObfuscator – Whitelist LLVM C++ Obfuscator Against AI/Reversers",
-      "published": 1796577232,
-      "points": 3,
+      "id": 50765469,
+      "title": "Show HN: Plastic disk force chain simulator",
+      "published": 1796411757,
+      "points": 52,
+      "comments": 16
+    },
+    {
+      "id": 50791136,
+      "title": "Show HN: Musql, a JITed SQLite, now with a self-hosted turso cloud alternative",
+      "published": 1796618293,
+      "points": 6,
       "comments": 0
     },
     {
-      "id": 50785459,
-      "title": "Show HN: cpmulator: A CP/M emulator which now compiles to WASM",
-      "published": 1796576901,
+      "id": 50794219,
+      "title": "Show HN: An Enquiry Concerning the Reader's Morals",
+      "published": 1796645014,
       "points": 2,
       "comments": 1
     },
     {
-      "id": 50785206,
-      "title": "Show HN: Near-Field VHF Morse from Class-D Audio via Web Audio API",
-      "published": 1796575318,
-      "points": 2,
-      "comments": 0
-    },
-    {
-      "id": 50783719,
-      "title": "Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features",
-      "published": 1796564380,
-      "points": 8,
-      "comments": 4
-    },
-    {
-      "id": 50784377,
-      "title": "Show HN: WaveformQL, waveforms and spectrograms in macOS Quick Look",
-      "published": 1796569650,
-      "points": 3,
+      "id": 50789458,
+      "title": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
+      "published": 1796603539,
+      "points": 10,
       "comments": 0
     },
     {
       "id": 50734761,
       "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
       "published": 1796240606,
-      "points": 171,
-      "comments": 27
+      "points": 180,
+      "comments": 29
     },
     {
-      "id": 50784084,
-      "title": "Show HN: Browser PPTX viewer and PDF export beat many office suites in fidelity",
-      "published": 1796567633,
-      "points": 6,
-      "comments": 0
-    },
-    {
-      "id": 50784021,
-      "title": "Show HN: Offline Chat Wrapped for ChatGPT/WhatsApp",
-      "published": 1796566942,
-      "points": 2,
-      "comments": 0
-    },
-    {
-      "id": 50783912,
-      "title": "Show HN: Kana Boxing – fitness game to lear Japanese Kana",
-      "published": 1796566046,
+      "id": 50792071,
+      "title": "Show HN: Qiyi – Browser-only tools for PDF, images, audio and video, no uploads",
+      "published": 1796626904,
       "points": 3,
       "comments": 1
     },
     {
-      "id": 50783911,
-      "title": "Show HN: OpenVGal – Turn folders of images into a walkable 3D gallery",
-      "published": 1796566030,
-      "points": 2,
+      "id": 50791935,
+      "title": "Show HN: RayClay – an open source C app framework for desktop, mobile, and web",
+      "published": 1796625768,
+      "points": 4,
       "comments": 0
+    },
+    {
+      "id": 50788836,
+      "title": "Show HN: We built a supersonic rocket from scratch",
+      "published": 1796598026,
+      "points": 11,
+      "comments": 4
+    },
+    {
+      "id": 50783719,
+      "title": "Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features",
+      "published": 1796564380,
+      "points": 24,
+      "comments": 21
+    },
+    {
+      "id": 50785564,
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "published": 1796577626,
+      "points": 31,
+      "comments": 18
+    },
+    {
+      "id": 50789370,
+      "title": "Show HN: MaaC – Text Music Language and AI-Native Rust DAW with VST3/Clap",
+      "published": 1796602831,
+      "points": 7,
+      "comments": 0
+    },
+    {
+      "id": 50788153,
+      "title": "Show HN: Plays – a video player for macOS and Linux that gets HDR right",
+      "published": 1796593590,
+      "points": 14,
+      "comments": 2
     },
     {
       "id": 50772972,
       "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
       "published": 1796475049,
-      "points": 89,
+      "points": 92,
       "comments": 31
     },
     {
-      "id": 50783654,
-      "title": "Show HN: Llmrun – Which LLMs can your hardware run?",
-      "published": 1796563715,
-      "points": 4,
+      "id": 50791445,
+      "title": "Show HN: Agent-keyring – my AI agent needs my typed approval to touch prod",
+      "published": 1796621109,
+      "points": 3,
       "comments": 0
     },
     {
-      "id": 50781207,
-      "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
-      "published": 1796534220,
-      "points": 13,
-      "comments": 1
+      "id": 50784033,
+      "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+      "published": 1796567039,
+      "points": 32,
+      "comments": 22
     },
     {
-      "id": 50778122,
-      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-      "published": 1796506736,
-      "points": 29,
-      "comments": 2
+      "id": 50786926,
+      "title": "Show HN: 1,073,741,824 live checkboxes in one 128 MiB MMAP file (bots welcome)",
+      "published": 1796585969,
+      "points": 8,
+      "comments": 5
     },
     {
-      "id": 50776426,
-      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
-      "published": 1796495876,
-      "points": 28,
-      "comments": 8
-    },
-    {
-      "id": 50782797,
-      "title": "Show HN: Garmin POV Runner",
-      "published": 1796553992,
-      "points": 4,
-      "comments": 1
-    },
-    {
-      "id": 50782768,
-      "title": "Show HN: Picture as a QR Code – Visual QR Code Generator (Image Fills the Code)",
-      "published": 1796553676,
+      "id": 50788315,
+      "title": "Show HN: Webcadr, a MIT CADR Lisp Machine emulator, runs in browser",
+      "published": 1796594678,
       "points": 3,
-      "comments": 1
+      "comments": 0
     },
     {
-      "id": 50782562,
-      "title": "Show HN: Pocket Tools – 63 PDF, image and dev tools that never upload your files",
-      "published": 1796551201,
+      "id": 50790380,
+      "title": "Show HN: Substack Mirror – CI workflow that syncs your Substack and your blog",
+      "published": 1796611407,
       "points": 2,
       "comments": 0
     },
@@ -154,63 +161,56 @@
       "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
       "published": 1796285271,
       "points": 287,
-      "comments": 95
+      "comments": 96
     },
     {
-      "id": 50762625,
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "published": 1796400199,
-      "points": 348,
-      "comments": 166
+      "id": 50784377,
+      "title": "Show HN: WaveformQL, waveforms and spectrograms in macOS Quick Look",
+      "published": 1796569650,
+      "points": 8,
+      "comments": 1
     },
     {
-      "id": 50782041,
-      "title": "Show HN: I have $200 Claude API credits",
-      "published": 1796545691,
-      "points": 4,
-      "comments": 3
+      "id": 50787919,
+      "title": "Show HN: Project Tabs for JetBrains IDEs on Windows and Linux",
+      "published": 1796592277,
+      "points": 3,
+      "comments": 1
     },
     {
-      "id": 50746009,
-      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-      "published": 1796307312,
-      "points": 151,
-      "comments": 52
-    },
-    {
-      "id": 50771404,
-      "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
-      "published": 1796458640,
-      "points": 19,
+      "id": 50790086,
+      "title": "Show HN: Mcpmount – mount MCP servers as a folder on Windows and macOS",
+      "published": 1796608714,
+      "points": 2,
       "comments": 0
     },
     {
-      "id": 50781239,
-      "title": "Show HN: Image to Excel – Layout-aware table photos and scanned PDFs to .xlsx",
-      "published": 1796534780,
-      "points": 4,
-      "comments": 3
+      "id": 50787652,
+      "title": "Show HN: CoIdea. A platform for finding collaborators and building together",
+      "published": 1796590627,
+      "points": 3,
+      "comments": 0
     },
     {
-      "id": 50735795,
-      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-      "published": 1796244038,
-      "points": 188,
-      "comments": 59
+      "id": 50790026,
+      "title": "Show HN: a simulated company with 5 months of history to test AI agents",
+      "published": 1796608145,
+      "points": 3,
+      "comments": 0
     },
     {
-      "id": 50766754,
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "published": 1796417892,
-      "points": 39,
-      "comments": 18
+      "id": 50790003,
+      "title": "Show HN: FaceScan Lab – 478-landmark facial anthropometry 100% in browser WASM",
+      "published": 1796607973,
+      "points": 2,
+      "comments": 0
     },
     {
-      "id": 50776334,
-      "title": "Show HN: I built Yapped, a WhatsApp Wrapped that runs in the browser",
-      "published": 1796495348,
-      "points": 6,
-      "comments": 1
+      "id": 50789937,
+      "title": "Show HN: RouteTwelve – Share directions the way you would in person",
+      "published": 1796607330,
+      "points": 2,
+      "comments": 0
     }
   ]
 }
