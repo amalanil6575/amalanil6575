@@ -2,14 +2,12 @@
 
 **AMAL.OS · Computer Science Engineering student · Kerala, India**
 
-One question behind PhotoVault is simple: if two folders both contain 8,184 files, how would you know the backup worked? A photo can change by one byte and the count stays the same. That’s why the tool reads the files and compares their fingerprints. The catch is that it can only check the files that made it into the source folder in the first place.
 
 | Project | A question you can investigate | Engineering to inspect |
 | --- | --- | --- |
 | [Margin Bench](docs/cost/) | How sensitive is an AI product’s cost to its usage assumptions? | Pricing inputs, reproducible calculations and scenario modeling |
 | [Launch Ledger](docs/launch/) | Which projects appeared in a collected sample of Show HN submissions? | Public API ingestion, source attribution and freshness |
 | [India Pulse](docs/india-pulse/) | What does official UPI data say about monthly payment activity? | Source attribution, units and honest interpretation |
-| [PhotoVault](projects/photovault/) | Which files changed between a source folder and its backup? | Streaming SHA-256, relative paths and JSON manifests |
 | [NetPulse](projects/netpulse/) | How consistently does an HTTP service return response headers? | Sequential sampling, median and p95 latency |
 
 [![AMAL.OS portfolio and interactive cost experiment](assets/portfolio-preview.webp)](https://amal-os-engineering.robustpiano16.chatgpt.site/)
