@@ -28,3 +28,15 @@ Add a minimum-comments filter. With limit zero it should return every row. With 
 **Two-minute demo.** Open the December 6 archive in data/history and the December 7 snapshot at commit 48ceb33. Find story 50734761 in both. Subtract 27 from 29 comments and 171 from 180 points. Then trace the files through the refresh workflow. Python writes them locally, Git stages both paths, and one commit publishes them together. If the dashboard updates but the archive is missing, inspect the commit's changed paths before debugging the API. Reading the archive adds no requests to the dashboard.
 
 **Try it yourself.** Recalculate the two deltas for that ID. Find another matched story whose score stayed constant. Pick one newly observed story and explain why its prior score is unknown. AI-assisted analysis; Amal's independent walkthrough is pending.
+
+## Since your last visit
+
+**30 seconds.** A returning reader can see which launches entered the sampled feed and how discussion changed on stories they saw before. The first visit saves a baseline in that browser. Reloading the same observation reports that it has already been seen.
+
+**Two-minute walkthrough.** Follow one story ID from the Python collector into a dated JSON file. The browser loads the latest available observation. Plain JavaScript keeps only the observation time, IDs, point totals and comment totals in local storage. A Map indexes the older rows. Matching by ID survives feed reordering. Each displayed delta is current minus previous, including negative changes. A new ID has no earlier measured count. A missing ID may simply have fallen outside the sample. The comparison takes linear time in the two sample sizes. The status region and row text communicate changes without color. Search and sort keep labels attached to their story IDs.
+
+**Interview and debugging.** Why use browser storage? It supports a personal baseline without a server account. Clearing site data starts over. Shared browsers share a baseline. No visit history is uploaded by the comparison code. Blocked storage disables persistence. If a reload shows no change, inspect the collection timestamps. If an older fallback loads, the browser retains the newer baseline. The summary counts all rows even when a search narrows the list.
+
+**Demo and three personal exercises.** In a disposable local checkout serve docs/launch over localhost and open a fresh browser profile. (1) Serve the archived December 6 JSON as data/snapshot.json, load once, then restore the December 7 sample and reload. Read the timestamps and explain 23 new, seven shared and 23 absent. (2) Search for the title belonging to ID 50734761 and check +9 points and +2 comments by hand. (3) Reload again, then clear site data and explain the different messages. Use a temporary serving directory to avoid modifying tracked samples.
+
+AI assisted the implementation, tests and this guide. Automated checks cover ID matching, signed changes, baseline preservation and unavailable storage. Amal's keyboard, screen-reader and no-notes walkthroughs remain personal checks.

@@ -1,6 +1,7 @@
 "use strict";
 const byId = id => document.getElementById(id);
 let stories = [];
+let visitLabels = new Map();
 let loaded = false;
 const utc = seconds => new Date(seconds * 1000).toISOString().slice(0, 10);
 const freshness = observed => {
@@ -23,6 +24,7 @@ function render() {
     const meta = document.createElement("div");
     meta.className = "meta";
     meta.textContent = utc(row.published) + " · " + row.points + " points · " + row.comments + " comments";
+    if (visitLabels.has(row.id)) meta.textContent += " · " + visitLabels.get(row.id);
     item.append(link, meta);
     list.append(item);
   }
@@ -44,6 +46,11 @@ async function start() {
     const remote = "https://raw.githubusercontent.com/amalanil6575/amalanil6575/main/docs/launch/data/snapshot.json";
     const isLocal = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
     const snapshot = isLocal ? await readSnapshot(local) : await readSnapshot(remote).catch(() => readSnapshot(local));
+    let storage;
+    try { storage = window.localStorage; } catch {}
+    const visit = compareVisit(snapshot, storage);
+    visitLabels = visit.labels;
+    byId("visit").textContent = visit.message;
     stories = snapshot.stories;
     const observed = new Date(snapshot.observed);
     byId("sample").textContent = stories.length;

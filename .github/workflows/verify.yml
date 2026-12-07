@@ -17,4 +17,5 @@ jobs:
       - run: python -m unittest discover -s projects/photovault -v
       - run: python -m unittest discover -s projects/netpulse -v
       - run: node --test docs/cost/model.test.mjs
+      - run: node --test docs/launch/visit.test.cjs
       - run: python -m unittest discover -s docs/launch -v

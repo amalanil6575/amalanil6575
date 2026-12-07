@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Launch Ledger · 8 December 2026 IST
+
+Added a browser-local “Since your last visit” comparison. First visits establish a baseline. Later observations show newly sampled stories and signed changes for shared IDs. Duplicate observations and older fallbacks preserve the baseline. The [study guide](docs/launch/STUDY_GUIDE.md#since-your-last-visit) contains the short pitch, two-minute architecture walkthrough, limitations, privacy model, debugging and three personal exercises. AI assisted code and documentation. Automated regression checks cover membership, negative deltas, older fallbacks and storage failure. Amal still needs to reproduce one delta, test the page with assistive technology and narrate a demo. Next milestone is the real recording.
+
 ## Launch Ledger · 7 December 2026
 
 [First unattended refresh](https://github.com/amalanil6575/amalanil6575/actions/runs/47833363632) succeeded. The workflow staged only the latest file. Recovered the previous observation byte-for-byte from its parent commit and added history to the staging step. The two real 30-story samples share seven IDs. Five collector tests passed locally. See the [worked comparison and personal exercises](docs/launch/STUDY_GUIDE.md). Next: first-visit and returning-visitor comparison UI. Historical release notes follow.
