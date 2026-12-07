@@ -30,6 +30,17 @@ class CollectorTests(unittest.TestCase):
     def fail_request(self):
         raise OSError("Fixture simulates transport error")
 
+    def test_successful_refresh_archives_previous_snapshot(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "snapshot.json"
+            first = {"observed": "2026-12-07T01:02:03+00:00", "stories": []}
+            second = {"observed": "2026-12-07T02:02:03+00:00", "stories": []}
+            save(first, path)
+            save(second, path)
+            archived = path.parent / "history" / "20261207T010203_00:00.json"
+            self.assertEqual(json.loads(archived.read_text()), first)
+            self.assertEqual(json.loads(path.read_text()), second)
+
     def test_failed_serialization_preserves_good_snapshot(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "snapshot.json"
