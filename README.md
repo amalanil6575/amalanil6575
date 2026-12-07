@@ -2,16 +2,21 @@
 
 **AMAL.OS · Computer Science Engineering student · Kerala, India**
 
-I’m exploring how small software tools can answer practical questions. What happens to an AI product’s margin when usage changes? What can we learn from the products people submit to Show HN? How can we tell whether a backup still matches its source?
+One question behind PhotoVault is simple: if two folders both contain 8,184 files, how would you know the backup worked? A photo can change by one byte and the count stays the same. That’s why the tool reads the files and compares their fingerprints. The catch is that it can only check the files that made it into the source folder in the first place.
 
 | Project | A question you can investigate | Engineering to inspect |
 | --- | --- | --- |
 | [Margin Bench](docs/cost/) | How sensitive is an AI product’s cost to its usage assumptions? | Pricing inputs, reproducible calculations and scenario modeling |
-| [Launch Ledger](docs/launch/) | Which projects appeared in a collected sample of Show HN submissions? | Public API ingestion, source attribution and freshness |\n| [India Pulse](docs/india-pulse/) | What does official UPI data say about monthly payment activity? | Source attribution, units and honest interpretation |
+| [Launch Ledger](docs/launch/) | Which projects appeared in a collected sample of Show HN submissions? | Public API ingestion, source attribution and freshness |
+| [India Pulse](docs/india-pulse/) | What does official UPI data say about monthly payment activity? | Source attribution, units and honest interpretation |
 | [PhotoVault](projects/photovault/) | Which files changed between a source folder and its backup? | Streaming SHA-256, relative paths and JSON manifests |
 | [NetPulse](projects/netpulse/) | How consistently does an HTTP service return response headers? | Sequential sampling, median and p95 latency |
 
 [![AMAL.OS portfolio and interactive cost experiment](assets/portfolio-preview.webp)](https://amal-os-engineering.robustpiano16.chatgpt.site/)
+
+## A question from India Pulse
+
+UPI volume fell from 25,466.70 million transactions in October 2026 to 24,715 million in November. Did activity slow down? October had 31 days and November had 30. Divide by the days in each month and the average actually rises from about 821.5 million to 823.8 million per day. Both readings are useful. The monthly total answers how many payments went through. The daily average helps compare months of different lengths. [Explore India Pulse](https://amal-os-engineering.robustpiano16.chatgpt.site/india-pulse/) · [Check the NPCI figures](https://www.npci.org.in/product/upi/product-statistics?financialYear=2026-27)
 
 ## Explore the workspace
 
