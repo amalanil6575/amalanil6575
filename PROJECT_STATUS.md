@@ -4,7 +4,7 @@
 
 ### Milestone · India Pulse prototype · 7 December 2026
 
-Added India Pulse under `docs/india-pulse/`, a static source-attributed UPI observatory using eight NPCI FY 2026–27 rows. It includes an accessible responsive chart, product strategy and study guide. This is a reproducible snapshot, not a live feed. The next validation is to run the exercises and confirm the displayed units and limitations in your own words.
+Added India Pulse under `docs/india-pulse/`, a static source-attributed UPI observatory using eight NPCI FY 2026–27 rows. It includes an accessible responsive chart, product strategy and study guide. This is a reproducible snapshot, not a live feed. The prototype is now included in the public portfolio deployment at `/india-pulse/`. The current dashboard remains a dated static snapshot. The next validation is to run the exercises and confirm the displayed units and limitations in your own words.
 
 
 
