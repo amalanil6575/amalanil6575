@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Next flagship selection · 8 December 2026
+
+[Field Accord decision and rehearsal](RESEARCH.md#december-8-shortlist-decision). Three one-field merge cases passed a local feasibility check. Next milestone is a keyboard-accessible local handoff review with conflict-preserving export. Research only. Existing flagship order and public deployment continue.
+
 ## Browser walkthrough · 8 December 2026
 
 Published a [three-frame Chromium walkthrough](docs/launch/browser-demo.gif) of the local app using the December 6 and 7 samples. Automated checks verified the first-visit message, returning summary, keyboard focus and filtered story delta. See the [demo script and personal checks](docs/launch/STUDY_GUIDE.md#keyboard-walkthrough). Screen-reader speech and independent presentation remain unverified.

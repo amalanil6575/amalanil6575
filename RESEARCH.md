@@ -63,3 +63,31 @@ For the launch explorer, ask three builders to retrieve a relevant project and e
 | OpenRouter | Catalog documents pricing fields and shows a Bearer-token example. An unauthenticated service guarantee and metadata redistribution terms were not established. | Keep outside a critical path until access, attribution and rate limits are tested for the intended deployment. |
 
 Product and career claims require separate evidence. No measured speed, uptime, user counts, revenue, job placement or conversion rates follow from this ranking.
+
+## December 8 shortlist decision
+
+Select **Field Accord** for a bounded prototype. Imagine two volunteers checking the same stockroom offline. One marks a shelf ready, the other marks it blocked. A coordinator needs to see both observations before accepting a handoff. This is a proposed scenario. ODK documents offline field submissions and entity updates. Automerge already supports merging concurrent edits. The question worth testing is whether someone can resolve a small checklist disagreement and explain exactly which evidence they kept. [ODK Entities](https://docs.getodk.org/entities-intro/) · [Automerge](https://github.com/automerge/automerge)
+
+These revised judgments apply to the next addition to this particular portfolio. Weights follow the earlier table. Commercial scores are unvalidated.
+
+| Candidate | U | C | R | L | D | O | P | A | Weighted total | Decision |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Field Accord | 4 | 3 | 5 | 5 | 5 | 3 | 4 | 5 | 83 | Test conflict review using three reproducible local inputs. |
+| Public service health journal | 4 | 3 | 4 | 4 | 4 | 2 | 3 | 5 | 72 | Defer. NetPulse already demonstrates sampling. Distinct outage evidence would require longitudinal observations. |
+| Payment reliability notebook | 4 | 3 | 4 | 4 | 3 | 3 | 4 | 5 | 73 | Defer until comparable failure categories and denominators are verified. India Pulse already covers volume. |
+
+### Feasibility check and prototype boundary
+
+For one field with a known common starting value, equal edits agree. If only one side changed, keep its edit. If both changed differently, show both and require a decision. This rule applies to named scalar fields on stable item IDs. Multi-device synchronization, deletion, attachments and uncertain ancestry need separate designs.
+
+A local check with Git's three-way text merge used three one-line files per case. The command was `git merge-file -p left.txt base.txt right.txt`. Start each base file with “pending” and a newline.
+
+| Left | Right | Verified outcome |
+|---|---|---|
+| pending | ready | ready, exit 0 |
+| ready | ready | ready, exit 0 |
+| ready | blocked | Both values in conflict markers, exit 1 |
+
+This verifies the examples on one-line files. A future structured merge needs its own tests. A prototype should open with a bundled fictional handoff, require keyboard-accessible choices for unresolved rows, and export the chosen values with reasons. Use in-memory data and ordinary HTML controls. Verify linear work in the number of fields and keep exported text inert. Commercial potential remains a hypothesis. Stop if a reader cannot identify the disagreement and explain the resulting handoff.
+
+**Amal's rehearsal.** In 30 seconds, explain why the most recent timestamp cannot establish which volunteer saw the correct shelf state. In two minutes, trace one field from base and two edits through review to export. Try three personal exercises: predict the table without notes, reproduce it with Git, then invent a case where a shared baseline cannot be established. If the command produces unexpected conflicts, check the file order and trailing newlines. AI assisted this selection and executed the feasibility check. User interviews, a shipped MVP and Amal's personal walkthrough are pending.
