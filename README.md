@@ -3,10 +3,14 @@
 **AMAL.OS · Computer Science Engineering student · Kerala, India**
 
 
+## Featured work
+
+Two consecutive Show HN samples contained 30 launches each. Only seven appeared in both. Launch Ledger tracks changes for those seven and labels the other 23 in the later sample as newly observed. [Read the actual comparison](docs/launch/demo.txt) · [Try Launch Ledger](https://amal-os-engineering.robustpiano16.chatgpt.site/launch/)
+
 | Project | A question you can investigate | Engineering to inspect |
 | --- | --- | --- |
+| [Launch Ledger](docs/launch/) | Which launches appeared since the last observation, and which discussions grew? | Timestamped samples, stable story IDs and signed changes |
 | [Margin Bench](docs/cost/) | How sensitive is an AI product’s cost to its usage assumptions? | Pricing inputs, reproducible calculations and scenario modeling |
-| [Launch Ledger](docs/launch/) | Which projects appeared in a collected sample of Show HN submissions? | Public API ingestion, source attribution and freshness |
 | [India Pulse](docs/india-pulse/) | What does official UPI data say about monthly payment activity? | Source attribution, units and honest interpretation |
 | [NetPulse](projects/netpulse/) | How consistently does an HTTP service return response headers? | Sequential sampling, median and p95 latency |
 

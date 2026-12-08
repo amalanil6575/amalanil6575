@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Profile feature · 8 December 2026
+
+Launch Ledger leads the profile, followed by Margin Bench. The profile links directly to the transcript and interactive page. The [presentation guide](docs/launch/STUDY_GUIDE.md#presenting-the-profile-example) explains the sample overlap and personal exercises. AI-assisted profile edit. Browser recording and personal accessibility checks remain open.
+
 ## Launch Ledger terminal demo · 8 December 2026
 
 [Verified recording and transcript](docs/launch/STUDY_GUIDE.md#replay-the-evidence) run the production comparison against pinned Git observations. Checks confirmed 23 newly observed stories, the signed change for ID 50734761 and the repeat-visit message. AI captured the session. Browser interaction and Amal’s independent presentation remain pending.

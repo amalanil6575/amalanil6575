@@ -43,3 +43,7 @@ AI assisted the implementation, tests and this guide. Automated checks cover ID 
 
 ### Replay the evidence
 Run `node docs/launch/replay.cjs` from a checkout containing commit 96245cf. [Read the captured terminal output](demo.txt) or play [the terminal recording](demo.cast) with an existing asciinema player. The script reads two immutable Git objects and calls the production comparison function three times. An in-memory value stands in for browser storage. No network or visitor data is used. If Git reports a missing object, check that your checkout includes that revision. The short pitch, two-minute walkthrough, interview questions and three exercises above apply to this recording. AI captured the session. Amal should identify the shared story, reproduce its two differences and explain the third load aloud.
+
+### Presenting the profile example
+
+Start with the linked transcript, then run the replay. Why are only seven deltas measurable? Both observations must contain the same ID. Try counting shared IDs yourself, checking a negative or zero change, and explaining what the other 23 tell a reader. Only claim the exercises you have personally completed.
