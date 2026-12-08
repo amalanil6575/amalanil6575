@@ -1,0 +1,216 @@
+{
+  "observed": "2026-12-07T13:41:55+00:00",
+  "requested": 30,
+  "stories": [
+    {
+      "id": 50792969,
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "published": 1796634376,
+      "points": 32,
+      "comments": 13
+    },
+    {
+      "id": 50788058,
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "published": 1796593010,
+      "points": 156,
+      "comments": 15
+    },
+    {
+      "id": 50792846,
+      "title": "Show HN: Reduce agent cost without affecting perfermance using typesafe's Jev",
+      "published": 1796633214,
+      "points": 7,
+      "comments": 1
+    },
+    {
+      "id": 50793347,
+      "title": "Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see",
+      "published": 1796637974,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50765469,
+      "title": "Show HN: Plastic disk force chain simulator",
+      "published": 1796411757,
+      "points": 52,
+      "comments": 16
+    },
+    {
+      "id": 50791136,
+      "title": "Show HN: Musql, a JITed SQLite, now with a self-hosted turso cloud alternative",
+      "published": 1796618293,
+      "points": 6,
+      "comments": 0
+    },
+    {
+      "id": 50794219,
+      "title": "Show HN: An Enquiry Concerning the Reader's Morals",
+      "published": 1796645014,
+      "points": 2,
+      "comments": 1
+    },
+    {
+      "id": 50789458,
+      "title": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
+      "published": 1796603539,
+      "points": 10,
+      "comments": 0
+    },
+    {
+      "id": 50734761,
+      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+      "published": 1796240606,
+      "points": 180,
+      "comments": 29
+    },
+    {
+      "id": 50792071,
+      "title": "Show HN: Qiyi – Browser-only tools for PDF, images, audio and video, no uploads",
+      "published": 1796626904,
+      "points": 3,
+      "comments": 1
+    },
+    {
+      "id": 50791935,
+      "title": "Show HN: RayClay – an open source C app framework for desktop, mobile, and web",
+      "published": 1796625768,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 50788836,
+      "title": "Show HN: We built a supersonic rocket from scratch",
+      "published": 1796598026,
+      "points": 11,
+      "comments": 4
+    },
+    {
+      "id": 50783719,
+      "title": "Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features",
+      "published": 1796564380,
+      "points": 24,
+      "comments": 21
+    },
+    {
+      "id": 50785564,
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "published": 1796577626,
+      "points": 31,
+      "comments": 18
+    },
+    {
+      "id": 50789370,
+      "title": "Show HN: MaaC – Text Music Language and AI-Native Rust DAW with VST3/Clap",
+      "published": 1796602831,
+      "points": 7,
+      "comments": 0
+    },
+    {
+      "id": 50788153,
+      "title": "Show HN: Plays – a video player for macOS and Linux that gets HDR right",
+      "published": 1796593590,
+      "points": 14,
+      "comments": 2
+    },
+    {
+      "id": 50772972,
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "published": 1796475049,
+      "points": 92,
+      "comments": 31
+    },
+    {
+      "id": 50791445,
+      "title": "Show HN: Agent-keyring – my AI agent needs my typed approval to touch prod",
+      "published": 1796621109,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50784033,
+      "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+      "published": 1796567039,
+      "points": 32,
+      "comments": 22
+    },
+    {
+      "id": 50786926,
+      "title": "Show HN: 1,073,741,824 live checkboxes in one 128 MiB MMAP file (bots welcome)",
+      "published": 1796585969,
+      "points": 8,
+      "comments": 5
+    },
+    {
+      "id": 50788315,
+      "title": "Show HN: Webcadr, a MIT CADR Lisp Machine emulator, runs in browser",
+      "published": 1796594678,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50790380,
+      "title": "Show HN: Substack Mirror – CI workflow that syncs your Substack and your blog",
+      "published": 1796611407,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50742379,
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "published": 1796285271,
+      "points": 287,
+      "comments": 96
+    },
+    {
+      "id": 50784377,
+      "title": "Show HN: WaveformQL, waveforms and spectrograms in macOS Quick Look",
+      "published": 1796569650,
+      "points": 8,
+      "comments": 1
+    },
+    {
+      "id": 50787919,
+      "title": "Show HN: Project Tabs for JetBrains IDEs on Windows and Linux",
+      "published": 1796592277,
+      "points": 3,
+      "comments": 1
+    },
+    {
+      "id": 50790086,
+      "title": "Show HN: Mcpmount – mount MCP servers as a folder on Windows and macOS",
+      "published": 1796608714,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50787652,
+      "title": "Show HN: CoIdea. A platform for finding collaborators and building together",
+      "published": 1796590627,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50790026,
+      "title": "Show HN: a simulated company with 5 months of history to test AI agents",
+      "published": 1796608145,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50790003,
+      "title": "Show HN: FaceScan Lab – 478-landmark facial anthropometry 100% in browser WASM",
+      "published": 1796607973,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50789937,
+      "title": "Show HN: RouteTwelve – Share directions the way you would in person",
+      "published": 1796607330,
+      "points": 2,
+      "comments": 0
+    }
+  ]
+}
