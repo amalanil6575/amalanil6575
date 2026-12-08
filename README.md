@@ -11,6 +11,7 @@ Two consecutive Show HN samples contained 30 launches each. Only seven appeared 
 | --- | --- | --- |
 | [Launch Ledger](docs/launch/) | Which launches appeared since the last observation, and which discussions grew? | Timestamped samples, stable story IDs and signed changes |
 | [Margin Bench](docs/cost/) | How sensitive is an AI product’s cost to its usage assumptions? | Pricing inputs, reproducible calculations and scenario modeling |
+| [Field Accord](https://amal-os-engineering.robustpiano16.chatgpt.site/field-accord/) | Which offline edits need a coordinator’s decision? | Three-way comparison and a reviewable JSON handoff |
 | [India Pulse](docs/india-pulse/) | What does official UPI data say about monthly payment activity? | Source attribution, units and honest interpretation |
 | [NetPulse](projects/netpulse/) | How consistently does an HTTP service return response headers? | Sequential sampling, median and p95 latency |
 

@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Field Accord MVP · 9 December 2026
+
+The [handoff reviewer](docs/field-accord/) accepts a coordinator decision on a reproducible fictional stockroom conflict and exports both observations with the reason. The [study guide](docs/field-accord/STUDY_GUIDE.md) covers the pitch, architecture, demo, limitations, debugging and exercises. AI-assisted tests cover 27 merge combinations and export validation. Amal still needs to review the handoff personally. Next is a usability check before expanding beyond bundled inputs.
+
 ## Next flagship selection · 8 December 2026
 
 [Field Accord decision and rehearsal](RESEARCH.md#december-8-shortlist-decision). Three one-field merge cases passed a local feasibility check. Next milestone is a keyboard-accessible local handoff review with conflict-preserving export. Research only. Existing flagship order and public deployment continue.
