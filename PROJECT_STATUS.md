@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Launch Ledger terminal demo · 8 December 2026
+
+[Verified recording and transcript](docs/launch/STUDY_GUIDE.md#replay-the-evidence) run the production comparison against pinned Git observations. Checks confirmed 23 newly observed stories, the signed change for ID 50734761 and the repeat-visit message. AI captured the session. Browser interaction and Amal’s independent presentation remain pending.
+
 ## Launch Ledger · 8 December 2026 IST
 
 Added a browser-local “Since your last visit” comparison. First visits establish a baseline. Later observations show newly sampled stories and signed changes for shared IDs. Duplicate observations and older fallbacks preserve the baseline. The [study guide](docs/launch/STUDY_GUIDE.md#since-your-last-visit) contains the short pitch, two-minute architecture walkthrough, limitations, privacy model, debugging and three personal exercises. AI assisted code and documentation. Automated regression checks cover membership, negative deltas, older fallbacks and storage failure. Amal still needs to reproduce one delta, test the page with assistive technology and narrate a demo. Next milestone is the real recording.
