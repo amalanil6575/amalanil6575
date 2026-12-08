@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Browser walkthrough · 8 December 2026
+
+Published a [three-frame Chromium walkthrough](docs/launch/browser-demo.gif) of the local app using the December 6 and 7 samples. Automated checks verified the first-visit message, returning summary, keyboard focus and filtered story delta. See the [demo script and personal checks](docs/launch/STUDY_GUIDE.md#keyboard-walkthrough). Screen-reader speech and independent presentation remain unverified.
+
 ## Profile feature · 8 December 2026
 
 Launch Ledger leads the profile, followed by Margin Bench. The profile links directly to the transcript and interactive page. The [presentation guide](docs/launch/STUDY_GUIDE.md#presenting-the-profile-example) explains the sample overlap and personal exercises. AI-assisted profile edit. Browser recording and personal accessibility checks remain open.

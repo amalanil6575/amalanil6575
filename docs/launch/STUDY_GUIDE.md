@@ -47,3 +47,9 @@ Run `node docs/launch/replay.cjs` from a checkout containing commit 96245cf. [Re
 ### Presenting the profile example
 
 Start with the linked transcript, then run the replay. Why are only seven deltas measurable? Both observations must contain the same ID. Try counting shared IDs yourself, checking a negative or zero change, and explaining what the other 23 tell a reader. Only claim the exercises you have personally completed.
+
+### Keyboard walkthrough
+
+[View the three captured browser frames](browser-demo.gif) or follow this text equivalent. The first observation establishes the baseline. After the second loads, the summary shows 23 newly observed, seven shared and 23 absent. Tab to Search titles and enter Scene.p10node. Tab through Order by to the remaining story link. Its row shows +9 points and +2 comments. If the delta disappears, a reload may already have advanced the baseline. Repeat the two-sample exercise above in a fresh browser profile.
+
+AI automated the keystrokes in local Chromium using real archived samples. The checks verified focus on the input and result, one matching row, and its exact delta. The GIF is optional and loads only when opened. No account, recording service or visitor data was used. Three personal checks remain: repeat the path with a keyboard, listen to the status region with a screen reader, then explain why closing a private window can erase the baseline.

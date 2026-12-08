@@ -5,7 +5,7 @@
 
 ## Featured work
 
-Two consecutive Show HN samples contained 30 launches each. Only seven appeared in both. Launch Ledger tracks changes for those seven and labels the other 23 in the later sample as newly observed. [Read the actual comparison](docs/launch/demo.txt) · [Try Launch Ledger](https://amal-os-engineering.robustpiano16.chatgpt.site/launch/)
+Two consecutive Show HN samples contained 30 launches each. Only seven appeared in both. Launch Ledger tracks changes for those seven and labels the other 23 in the later sample as newly observed. [Watch the keyboard walkthrough](docs/launch/browser-demo.gif) · [Read the actual comparison](docs/launch/demo.txt) · [Try Launch Ledger](https://amal-os-engineering.robustpiano16.chatgpt.site/launch/)
 
 | Project | A question you can investigate | Engineering to inspect |
 | --- | --- | --- |
