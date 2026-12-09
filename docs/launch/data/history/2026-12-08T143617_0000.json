@@ -1,0 +1,216 @@
+{
+  "observed": "2026-12-08T14:36:17+00:00",
+  "requested": 30,
+  "stories": [
+    {
+      "id": 50807506,
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "published": 1796734069,
+      "points": 34,
+      "comments": 6
+    },
+    {
+      "id": 50799160,
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "published": 1796670684,
+      "points": 436,
+      "comments": 94
+    },
+    {
+      "id": 50807740,
+      "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
+      "published": 1796735386,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 50807570,
+      "title": "Show HN: GraphWrit3r – new way for robots to understand the 3D space",
+      "published": 1796734489,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50802246,
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "published": 1796686716,
+      "points": 47,
+      "comments": 30
+    },
+    {
+      "id": 50803342,
+      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "published": 1796694952,
+      "points": 71,
+      "comments": 18
+    },
+    {
+      "id": 50798894,
+      "title": "Show HN: A map of where your savings would last a lifetime",
+      "published": 1796669429,
+      "points": 111,
+      "comments": 87
+    },
+    {
+      "id": 50807237,
+      "title": "Show HN: TalkBelow – Free Comments Widget for Static Websites",
+      "published": 1796732120,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50774390,
+      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "published": 1796484015,
+      "points": 72,
+      "comments": 16
+    },
+    {
+      "id": 50792969,
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "published": 1796634376,
+      "points": 142,
+      "comments": 45
+    },
+    {
+      "id": 50746858,
+      "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+      "published": 1796310479,
+      "points": 33,
+      "comments": 11
+    },
+    {
+      "id": 50788058,
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "published": 1796593010,
+      "points": 170,
+      "comments": 17
+    },
+    {
+      "id": 50800174,
+      "title": "Show HN: How to Master Sales in the Shortest Time?",
+      "published": 1796675267,
+      "points": 8,
+      "comments": 2
+    },
+    {
+      "id": 50804505,
+      "title": "Show HN: HonestRepair Software on the HRProprietary Engine",
+      "published": 1796706515,
+      "points": 2,
+      "comments": 1
+    },
+    {
+      "id": 50804490,
+      "title": "Show HN: Quantized.uk – LLM VRAM calculator calibrated on real runs",
+      "published": 1796706337,
+      "points": 5,
+      "comments": 1
+    },
+    {
+      "id": 50795896,
+      "title": "Show HN: Replace ads with words you want to learn",
+      "published": 1796655084,
+      "points": 18,
+      "comments": 6
+    },
+    {
+      "id": 50800511,
+      "title": "Show HN: The missing search feature for Messages that Apple refuses to build",
+      "published": 1796676762,
+      "points": 6,
+      "comments": 2
+    },
+    {
+      "id": 50734761,
+      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+      "published": 1796240606,
+      "points": 186,
+      "comments": 33
+    },
+    {
+      "id": 50792846,
+      "title": "Show HN: Reduce agent cost without affecting perfermance using typesafe's Jev",
+      "published": 1796633214,
+      "points": 11,
+      "comments": 5
+    },
+    {
+      "id": 50803496,
+      "title": "Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits",
+      "published": 1796696262,
+      "points": 3,
+      "comments": 1
+    },
+    {
+      "id": 50772972,
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "published": 1796475049,
+      "points": 97,
+      "comments": 31
+    },
+    {
+      "id": 50803378,
+      "title": "Show HN: NBT CarPlay – Wireless CarPlay for 2013–2016 BMWs, no hardware needed",
+      "published": 1796695264,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50765469,
+      "title": "Show HN: Plastic disk force chain simulator",
+      "published": 1796411757,
+      "points": 58,
+      "comments": 19
+    },
+    {
+      "id": 50802978,
+      "title": "Show HN: Hue Bridge UI – I reverse engineered Hue so guests can run my lights",
+      "published": 1796691916,
+      "points": 4,
+      "comments": 4
+    },
+    {
+      "id": 50802843,
+      "title": "Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words",
+      "published": 1796690965,
+      "points": 5,
+      "comments": 0
+    },
+    {
+      "id": 50742379,
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "published": 1796285271,
+      "points": 291,
+      "comments": 96
+    },
+    {
+      "id": 50783719,
+      "title": "Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features",
+      "published": 1796564380,
+      "points": 32,
+      "comments": 26
+    },
+    {
+      "id": 50791136,
+      "title": "Show HN: Musql, a JITed SQLite, now with a self-hosted turso cloud alternative",
+      "published": 1796618293,
+      "points": 12,
+      "comments": 2
+    },
+    {
+      "id": 50801479,
+      "title": "Show HN: Hacker Blink – Browse Hacker News by Blinking",
+      "published": 1796682008,
+      "points": 4,
+      "comments": 2
+    },
+    {
+      "id": 50801023,
+      "title": "Show HN: A 344 KB tool that explains why your old AMD GPU faults on ROCm 7",
+      "published": 1796679609,
+      "points": 2,
+      "comments": 0
+    }
+  ]
+}
