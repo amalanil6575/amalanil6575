@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Field Accord local copy comparison · 9 December 2026
+
+[Demo, design, interview questions and exercises](docs/field-accord/STUDY_GUIDE.md#compare-your-own-offline-copies). Node can prepare two editable copies and preview their differences against a common base. Four project tests passed locally. The fingerprint detects mismatched starting data when preserved. Authorship remains unverified. AI-assisted implementation. Next is browser review of compatible copies. Amal’s personal walkthrough remains open.
+
 ## Field Accord browser review · 9 December 2026
 
 [Recipient walkthrough](docs/field-accord/STUDY_GUIDE.md#browser-recipient-demo). Saved handoffs can be checked locally with the same validation as the CLI. Automated coverage includes valid and inconsistent records. AI-assisted implementation. Amal’s independent reading and screen-reader checks remain open.

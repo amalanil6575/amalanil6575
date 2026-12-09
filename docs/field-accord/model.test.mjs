@@ -42,3 +42,45 @@ test("offline checker reconstructs the exported sample and rejects inconsistent 
     assert.equal(run(modified).status, 1);
   }
 });
+
+import {mkdtempSync, writeFileSync, rmSync} from "node:fs";
+import {tmpdir} from "node:os";
+import {join} from "node:path";
+
+test("compare two offline copies by ID and refuse incompatible files before output", t => {
+  const dir = mkdtempSync(join(tmpdir(), "accord-"));
+  t.after(() => rmSync(dir, {recursive:true, force:true}));
+  const script = fileURLToPath(new URL("./compare-copies.mjs", import.meta.url));
+  const base = JSON.parse(readFileSync(new URL("./example-base.json", import.meta.url)));
+  function run(...files) {
+    const paths = files.map((file, i) => {
+      const path = join(dir, i + ".json");
+      writeFileSync(path, typeof file === "string" ? file : JSON.stringify(file));
+      return path;
+    });
+    return spawnSync(process.execPath, [script, ...paths], {encoding:"utf8"});
+  }
+  const a = JSON.parse(run(base).stdout);
+  const b = structuredClone(a);
+  a.rows[0].value = "Ready";
+  b.rows[0].value = "Blocked";
+  b.rows[1].value = "Ready";
+  b.rows.reverse();
+  base.rows.reverse();
+  const result = JSON.parse(run(base,a,b).stdout);
+  assert.equal(result.reviewRequired, 1);
+  assert.equal(result.rows[0].value, null);
+  assert.equal(result.rows[1].value, "Ready");
+  for (const bad of [
+    {...b, baseline:"different"}, {...b, rows:[b.rows[0]]},
+    {...b, rows:[b.rows[0],b.rows[0]]},
+    {...b, rows:[b.rows[0],{id:"X",value:"Pending"}]},
+    {...b, rows:[b.rows[0],{id:"A1",value:"maybe"}]},
+    "{", " ".repeat(65537)
+  ]) {
+    const failed = run(base,a,bad);
+    assert.equal(failed.status, 1);
+    assert.equal(failed.stdout, "");
+  }
+  assert.match(run({...base,revision:"stockroom-02"},a,b).stderr,/Baseline mismatch/);
+});

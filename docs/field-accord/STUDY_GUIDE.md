@@ -35,3 +35,22 @@
 **Interview and debugging.** Why cap input? Parsing holds the document in memory. If a file fails, check size, JSON syntax and the bundled shelf values in that order. The checker assumes the original stockroom fixture. Anyone who obtains a download can read its contents.
 
 **Personal practice.** Use the keyboard to reopen a file. Compare a changed value with an edited reason. Listen to the report with a screen reader and note anything unclear. AI assisted the implementation and checks. Human comprehension and spoken output remain unverified.
+
+## Compare your own offline copies
+
+**30 seconds.** Two people can start with the same checklist and work separately. Field Accord checks the revision and starting values each copy claims, lines up items by ID and flags disagreements. A blank decision in the preview means someone must review the evidence.
+
+**Two-minute demo.** Use Node 22 in docs/field-accord. In a fresh working directory within your local checkout, use new output names to avoid overwriting existing copies. From docs/field-accord run these commands in Bash.
+
+```sh
+node compare-copies.mjs example-base.json > A.json
+cp A.json B.json
+```
+
+In A.json change A1 to Ready. In B.json change A1 to Blocked and B2 to Ready. Leave baseline alone. Run `node compare-copies.mjs example-base.json A.json B.json`. Read both observations for A1 and the null decision. B2 takes the one changed value. The preview is for review only. The browser handoff checker still expects its original fictional export.
+
+**Data flow and tradeoffs.** For your own base use the example structure. Revision and unique, case-sensitive IDs take 1–48 ASCII letters, digits, underscores or hyphens. Use Pending, Ready or Blocked. Node reads at most 65,537 bytes per file to enforce the 64 KiB limit. JSON keeps the files editable. The SHA-256 input is the JSON encoding of a two-element array containing the revision and sorted ID/value pairs. Sorting makes order irrelevant and costs O(n log n). Map lookups then align copies in expected linear time. The existing three-way rule handles each row. Files stay local. Terminal output exposes IDs and statuses.
+
+**Interview and debugging.** Can the fingerprint establish authorship? Anyone can copy the digest. It catches accidental baseline mix-ups when the copies retain their original digest. It cannot prove where an edit originated. On a mismatch, find the original revision and compare its rows before retrying. Never paste a different digest just to force acceptance. Missing or added rows need separate review. Keep local copies out of public commits.
+
+**Practice.** Reverse the base rows and predict the outcome. Change only the revision and explain the rejection. Create a third item in the base, regenerate both copies, and produce two independent disagreements. AI assisted the implementation and regression tests. Tests cover reordering, conflicts, a one-sided edit and rejected files. Amal still needs to run the exercise independently and assess the text output with assistive technology.

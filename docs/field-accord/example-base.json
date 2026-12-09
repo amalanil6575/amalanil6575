@@ -1,0 +1,7 @@
+{
+  "revision": "stockroom-01",
+  "rows": [
+    {"id":"A1","value":"Pending"},
+    {"id":"B2","value":"Pending"}
+  ]
+}
