@@ -1,4 +1,10 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Field Accord · Stockroom handoff</title>
 <style>
 *{box-sizing:border-box}body{font:1.08rem/1.55 system-ui,sans-serif;background:#f5f3ee;color:#172e2a;margin:auto;max-width:48rem;padding:clamp(1rem,5vw,3rem)}h1{font: bold clamp(2.6rem,8vw,4.8rem)/1 Georgia,serif;margin:.3em 0}fieldset{background:white;border:1px solid #85948b;border-radius:.5rem;margin:1.3rem 0;padding:1.2rem}legend{font-weight:bold;background:#f5f3ee;padding:0 .4em}label{display:block;margin:.6rem 0}textarea{display:block;width:100%;font:inherit}button{font:inherit;background:#174f42;color:white;border:0;padding:.7rem 1rem;border-radius:.35rem}:focus-visible{outline:3px solid #ae4f0b;outline-offset:3px}p{max-width:60ch}
-</style><main><p>AMAL.OS / Field tools</p><h1>Field Accord</h1><h2>Stockroom handoff</h2><p>Two volunteers checked the same shelves offline. Review their fictional observations, resolve the disagreement and download the record. Reloading clears your choices.</p><form id="review"><div id="rows"></div><button>Download reviewed handoff</button><p id="status" role="status"></p></form></main><script type="module" src="app.mjs"></script></html>
+input[type=file]{max-width:100%;font:inherit}#report{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:bold;padding:.75rem 0}</style><main><p>AMAL.OS / Field tools</p><h1>Field Accord</h1><h2>Stockroom handoff</h2><p>Two volunteers checked the same shelves offline. Review their fictional observations, resolve the disagreement and download the record. Reloading clears your choices.</p><details>
+<summary>Check a saved handoff</summary>
+<label>Open a Field Accord JSON file (up to 64 KiB)
+<input id="saved" type="file" accept=".json,application/json"></label>
+<p>Files stay in this browser. This checks the sample’s internal consistency. Authorship and accuracy require separate verification.</p>
+<p id="report" role="status" aria-atomic="true"></p>
+</details><form id="review"><div id="rows"></div><button>Download reviewed handoff</button><p id="status" role="status"></p></form></main><script type="module" src="app.mjs"></script></html>

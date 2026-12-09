@@ -25,3 +25,13 @@
 **Interview question.** Could someone change a reason and still pass? Yes. A plausible replacement reason or consistently changed choice can pass. Checking internal consistency cannot establish identity or truth. This version is tied to the current fictional fixture. If a legitimate older file fails after a fixture change, use the corresponding project revision.
 
 **Personal exercises.** Reorder the rows and predict the result. Remove one shelf and explain the failure. Replace a reason with another nonblank reason and explain why the checker accepts it. AI assisted the implementation and tests. The command-line regression checks exercise a valid handoff and six inconsistent variants. Human comprehension and screen-reader speech still need personal verification.
+
+## Browser recipient demo
+
+**30 seconds.** A recipient opens Check a saved handoff and selects an existing stockroom export. The page reconstructs the choice, the rejected observation and the reason locally. A consistent explanation can still be false.
+
+**Two minutes.** Download a review, reload, then expand the checker and select the file. Read A1 aloud. Compare it to B2. Change only A1’s value in a copy and reopen it. The old report should disappear. Both the terminal and browser use report.mjs. File.text reads asynchronously, so each selection gets a number. Only the latest number may update the status region. A Map matches IDs regardless of order. The browser caps files at 64 KiB before parsing, renders text literally and keeps the current form separate.
+
+**Interview and debugging.** Why cap input? Parsing holds the document in memory. If a file fails, check size, JSON syntax and the bundled shelf values in that order. The checker assumes the original stockroom fixture. Anyone who obtains a download can read its contents.
+
+**Personal practice.** Use the keyboard to reopen a file. Compare a changed value with an edited reason. Listen to the report with a screen reader and note anything unclear. AI assisted the implementation and checks. Human comprehension and spoken output remain unverified.

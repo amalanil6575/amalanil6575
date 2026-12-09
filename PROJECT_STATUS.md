@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Field Accord browser review · 9 December 2026
+
+[Recipient walkthrough](docs/field-accord/STUDY_GUIDE.md#browser-recipient-demo). Saved handoffs can be checked locally with the same validation as the CLI. Automated coverage includes valid and inconsistent records. AI-assisted implementation. Amal’s independent reading and screen-reader checks remain open.
+
 ## Offline handoff reconstruction · 9 December 2026
 
 [Field Accord study guide and exercises](docs/field-accord/STUDY_GUIDE.md#read-a-handoff-after-closing-the-app). A local checker reconstructs the bundled stockroom handoff and rejects inconsistent records. Three project tests passed, including six invalid-file variants. AI-assisted verification covered software behavior. Amal’s blind reading of an export remains the next usability milestone.

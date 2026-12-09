@@ -50,3 +50,28 @@ form.onsubmit = event => {
   setTimeout(() => URL.revokeObjectURL(link.href), 1000);
   document.querySelector("#status").textContent = "Reviewed handoff prepared for download.";
 };
+
+import {check} from "./report.mjs";
+
+const saved = document.querySelector("#saved");
+const report = document.querySelector("#report");
+let selection = 0;
+saved.addEventListener("change", async () => {
+  const version = ++selection;
+  const file = saved.files[0];
+  report.textContent = "";
+  if (!file) return;
+  if (file.size > 65536) {
+    report.textContent = "Choose a handoff smaller than or equal to 64 KiB.";
+    return;
+  }
+  try {
+    const text = await file.text();
+    if (version !== selection) return;
+    report.textContent = "Consistent with the stockroom sample.\n\n" + check(JSON.parse(text));
+  } catch (error) {
+    if (version !== selection) return;
+    report.textContent = error instanceof SyntaxError ? "Invalid JSON. Choose the original download." :
+      "Could not verify this handoff. " + error.message;
+  }
+});
