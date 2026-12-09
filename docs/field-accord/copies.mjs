@@ -26,7 +26,7 @@ export async function preview(files) {
   const bytes = new TextEncoder().encode(JSON.stringify([base.revision, sorted]));
   const hash = await crypto.subtle.digest("SHA-256", bytes);
   const digest = Array.from(new Uint8Array(hash), byte => byte.toString(16).padStart(2, "0")).join("");
-  if (files.length === 1) return {baseline:digest, rows:base.rows};
+  if (files.length === 1) return {baseline:digest, rows:structuredClone(base.rows)};
 
   const copies = files.slice(1).map(file => {
     const rows = index(file, ["baseline","rows"]);

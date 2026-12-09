@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Field Accord · Stockroom handoff</title>
 <style>
 *{box-sizing:border-box}body{font:1.08rem/1.55 system-ui,sans-serif;background:#f5f3ee;color:#172e2a;margin:auto;max-width:48rem;padding:clamp(1rem,5vw,3rem)}h1{font: bold clamp(2.6rem,8vw,4.8rem)/1 Georgia,serif;margin:.3em 0}fieldset{background:white;border:1px solid #85948b;border-radius:.5rem;margin:1.3rem 0;padding:1.2rem}legend{font-weight:bold;background:#f5f3ee;padding:0 .4em}label{display:block;margin:.6rem 0}textarea{display:block;width:100%;font:inherit}button{font:inherit;background:#174f42;color:white;border:0;padding:.7rem 1rem;border-radius:.35rem}:focus-visible{outline:3px solid #ae4f0b;outline-offset:3px}p{max-width:60ch}
-input[type=file]{max-width:100%;font:inherit}#report{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:bold;padding:.75rem 0}fieldset{min-width:0}legend,#title{overflow-wrap:anywhere}input[type=file]{display:block}</style><main><p>AMAL.OS / Field tools</p><h1>Field Accord</h1><h2>Stockroom handoff</h2><p>Two volunteers checked the same shelves offline. Review their fictional observations, resolve the disagreement and download the record. Reloading clears your choices.</p><details>
+input[type=file]{max-width:100%;font:inherit}#report,#feedback{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:bold;padding:.75rem 0}fieldset{min-width:0}legend,#title{overflow-wrap:anywhere}input[type=file]{display:block}</style><main><p>AMAL.OS / Field tools</p><h1>Field Accord</h1><h2>Stockroom handoff</h2><p>Two volunteers checked the same shelves offline. Review their fictional observations, resolve the disagreement and download the record. Reloading clears your choices.</p><details>
 <summary>Use your own checklist</summary>
 <p>Start with the <a href="example-base.json" download>example base</a> or your own JSON. Choose the base, download a working copy and duplicate it. Edit only the values in each copy using Pending, Ready or Blocked.</p>
 <label>Original base <input type="file" id="base" accept=".json"></label>
@@ -10,6 +10,10 @@ input[type=file]{max-width:100%;font:inherit}#report{white-space:pre-wrap;overfl
 <label>Copy B <input type="file" id="right" accept=".json"></label>
 <p>Each file stays local and may be up to 64 KiB. Comparing replaces the review below.</p>
 <button id="compare">Compare copies</button>
+<h3>Verify a custom handoff</h3>
+<p>Select the original base and both copies above, then choose the reviewed export. This checks consistency. Authorship and the reason still need human review.</p>
+<label>Reviewed JSON (up to 8 MiB)<input type="file" id="handoff" accept=".json"></label>
+<button id="verify">Verify against originals</button>
 <p id="feedback" role="status"></p>
 </details>
 <details>

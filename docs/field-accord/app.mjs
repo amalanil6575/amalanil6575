@@ -62,7 +62,7 @@ function download(record, filename) {
   setTimeout(() => URL.revokeObjectURL(link.href), 1000);
 }
 
-import {check} from "./report.mjs";
+import {check, checkCustom} from "./report.mjs";
 
 const saved = document.querySelector("#saved");
 const report = document.querySelector("#report");
@@ -90,7 +90,8 @@ saved.addEventListener("change", async () => {
 const feedback = document.querySelector("#feedback");
 async function readInput(id) {
   const file = document.getElementById(id).files[0];
-  if (!file || file.size > 65536) throw Error("Choose the requested JSON files, each up to 64 KiB.");
+  const limit = id === "handoff" ? 8388608 : 65536;
+  if (!file || file.size > limit) throw Error("Select a valid file for " + id + " within the displayed limit.");
   return JSON.parse(new TextDecoder("utf-8", {fatal:true}).decode(await file.arrayBuffer()));
 }
 
@@ -101,12 +102,19 @@ for (const input of document.querySelectorAll("details:first-of-type input")) {
     feedback.textContent = "";
   };
 }
-async function run(ids) {
+async function run(ids, verify = false) {
   const version = ++request;
   try {
+    feedback.textContent = "";
     const files = await Promise.all(ids.map(readInput));
+    const handoff = verify ? await readInput("handoff") : null;
     const result = await preview(files);
     if (version !== request) return;
+    if (verify) {
+      const summary = checkCustom(handoff, files[0].revision, result);
+      feedback.textContent = "Consistent with all three inputs.\n\n" + summary;
+      return;
+    }
     if (ids.length === 1) {
       if (new Blob([JSON.stringify(result)]).size > 65536) throw Error("Reduce the base to fit the working copy limit.");
       download(result, "working-copy.json");
@@ -127,3 +135,4 @@ async function run(ids) {
 }
 document.querySelector("#prepare").onclick = () => run(["base"]);
 document.querySelector("#compare").onclick = () => run(["base","left","right"]);
+document.querySelector("#verify").onclick = () => run(["base","left","right"], true);

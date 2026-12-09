@@ -84,3 +84,34 @@ test("compare two offline copies by ID and refuse incompatible files before outp
   }
   assert.match(run({...base,revision:"stockroom-02"},a,b).stderr,/Baseline mismatch/);
 });
+
+import {preview} from "./copies.mjs";
+import {checkCustom} from "./report.mjs";
+
+test("custom handoffs must match the revision, originals and decision rules", async () => {
+  const base = JSON.parse(readFileSync(new URL("./example-base.json", import.meta.url)));
+  const a = await preview([base]);
+  const b = structuredClone(a);
+  a.rows[0].value = "Ready";
+  b.rows[0].value = "Blocked";
+  const comparison = await preview([base, a, b]);
+  const rows = comparison.rows.map(({id, base, left, right}) =>
+    decision({id, base, left, right}, "right", "Second count"));
+  const file = {revision:base.revision, baseline:a.baseline, rows:rows.reverse()};
+  const verify = data => checkCustom(data, base.revision, comparison);
+  assert.match(verify(file), /Selected copy B/);
+  for (const mutate of [
+    x => x.revision = "wrong",
+    x => x.baseline = "wrong",
+    x => x.rows.pop(),
+    x => x.rows[0] = x.rows[1],
+    x => x.rows[1].left = "Blocked",
+    x => x.rows[1].value = "Ready",
+    x => x.rows[1].reason = " ",
+    x => x.rows[0].rule = "Coordinator decision"
+  ]) {
+    const copy = structuredClone(file);
+    mutate(copy);
+    assert.throws(() => verify(copy));
+  }
+});

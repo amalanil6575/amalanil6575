@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Field Accord custom verification · 10 December 2026
+
+[Verification demo, design and exercises](docs/field-accord/STUDY_GUIDE.md#verify-a-custom-export). Recipients can compare an export against three original files. Five local tests and a narrow Chromium walkthrough passed. AI-assisted work included isolating working copies from their base. Personal comprehension and screen-reader review remain open. Next is a reproducible four-file demo for first-time visitors.
+
 ## Field Accord custom browser review · 9 December 2026
 
 [Study guide and walkthrough](docs/field-accord/STUDY_GUIDE.md#browser-comparison-of-custom-copies). Prepare and compare local working copies, resolve disagreements and export the reviewed JSON. Four model tests and a Chromium walkthrough passed locally. AI assisted development and testing. Amal’s own walkthrough remains open. Next is checking custom exports against their original three files.
