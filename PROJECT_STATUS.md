@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Offline handoff reconstruction · 9 December 2026
+
+[Field Accord study guide and exercises](docs/field-accord/STUDY_GUIDE.md#read-a-handoff-after-closing-the-app). A local checker reconstructs the bundled stockroom handoff and rejects inconsistent records. Three project tests passed, including six invalid-file variants. AI-assisted verification covered software behavior. Amal’s blind reading of an export remains the next usability milestone.
+
 ## Field Accord MVP · 9 December 2026
 
 The [handoff reviewer](docs/field-accord/) accepts a coordinator decision on a reproducible fictional stockroom conflict and exports both observations with the reason. The [study guide](docs/field-accord/STUDY_GUIDE.md) covers the pitch, architecture, demo, limitations, debugging and exercises. AI-assisted tests cover 27 merge combinations and export validation. Amal still needs to review the handoff personally. Next is a usability check before expanding beyond bundled inputs.

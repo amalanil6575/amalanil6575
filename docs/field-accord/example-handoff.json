@@ -1,0 +1,31 @@
+{
+  "sample": "Fictional stockroom handoff",
+  "rows": [
+    {
+      "id": "A1",
+      "base": "Pending",
+      "left": "Ready",
+      "right": "Blocked",
+      "value": "Blocked",
+      "rule": "Coordinator decision",
+      "side": "right",
+      "reason": "Fictional recount found the aisle blocked."
+    },
+    {
+      "id": "B2",
+      "base": "Pending",
+      "left": "Ready",
+      "right": "Pending",
+      "value": "Ready",
+      "rule": "Only A changed"
+    },
+    {
+      "id": "C3",
+      "base": "Pending",
+      "left": "Ready",
+      "right": "Ready",
+      "value": "Ready",
+      "rule": "Both copies agree"
+    }
+  ]
+}

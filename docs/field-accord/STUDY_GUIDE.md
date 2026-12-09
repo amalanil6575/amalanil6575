@@ -13,3 +13,15 @@
 **Practice before claiming.** Predict B2 after swapping the two copies. Change C3 so both volunteers disagree with the baseline and each other, then resolve both conflicts. Finally explain a missing-baseline case without notes. AI assisted implementation, tests and this guide. The model tests exercise every combination of three statuses. Amal's usability assessment and independent explanation remain open.
 
 **Product decision.** Test whether a coordinator can identify the disagreement and reconstruct a decision from the export. Real users and willingness to pay remain unverified. See the [candidate scores and competing approaches](../../RESEARCH.md#december-8-shortlist-decision).
+
+## Read a handoff after closing the app
+
+**30 seconds.** A recipient can check a saved example with Node and read which shelf required judgment, what each volunteer recorded and why the coordinator chose a copy. A consistent record can still describe a mistaken decision.
+
+**Two-minute demo.** From docs/field-accord run `node check-handoff.mjs example-handoff.json`. Read A1 aloud. Compare its explanation with the automatic outcome at B2. Repeat with a fresh browser download. Edit only A1's accepted value in a disposable copy and run the command again. An inconsistent file exits with code 1 before printing a partial report.
+
+**How it works.** Node reads local JSON. A Map indexes rows by shelf ID, so reordering preserves meaning. The checker compares each starting observation with the bundled fixture, then reuses decision() to recompute the expected record. One pass indexes the file and one visits the shelves. The CLI holds the file in memory and is intended for small local exports. The text report works without a graphical interface. Reasons remain visible to anyone with the file.
+
+**Interview question.** Could someone change a reason and still pass? Yes. A plausible replacement reason or consistently changed choice can pass. Checking internal consistency cannot establish identity or truth. This version is tied to the current fictional fixture. If a legitimate older file fails after a fixture change, use the corresponding project revision.
+
+**Personal exercises.** Reorder the rows and predict the result. Remove one shelf and explain the failure. Replace a reason with another nonblank reason and explain why the checker accepts it. AI assisted the implementation and tests. The command-line regression checks exercise a valid handoff and six inconsistent variants. Human comprehension and screen-reader speech still need personal verification.
