@@ -1,55 +1,66 @@
 import {shelves, reconcile, decision} from "./model.mjs";
 
-const form = document.querySelector("form");
+import {preview} from "./copies.mjs";
+const form = document.querySelector("#review");
+let active = shelves;
+let metadata = {sample:"Fictional stockroom handoff"};
 function element(tag, text) {
   const node = document.createElement(tag);
   node.textContent = text;
   return node;
 }
-for (const row of shelves) {
-  const group = document.createElement("fieldset");
-  const {value, rule} = reconcile(row);
-  group.append(element("legend", "Shelf " + row.id + " · " + rule),
-    element("p", "Starting value: " + row.base + " · Copy A: " + row.left + " · Copy B: " + row.right));
-  if (value === null) {
-    for (const [side, name] of [["left","A"], ["right","B"]]) {
-      const label = element("label", " Keep copy " + name + " · " + row[side]);
-      const input = document.createElement("input");
-      Object.assign(input, {type:"radio", name:row.id, value:side, required:true});
-      label.prepend(input);
+function render() {
+  document.querySelector("#rows").replaceChildren();
+  for (const row of active) {
+    const group = document.createElement("fieldset");
+    const {value, rule} = reconcile(row);
+    group.append(element("legend", "Shelf " + row.id + " · " + rule),
+      element("p", "Starting value: " + row.base + " · Copy A: " + row.left + " · Copy B: " + row.right));
+    if (value === null) {
+      for (const [side, name] of [["left","A"], ["right","B"]]) {
+        const label = element("label", " Keep copy " + name + " · " + row[side]);
+        const input = document.createElement("input");
+        Object.assign(input, {type:"radio", name:"choice:" + row.id, value:side, required:true});
+        label.prepend(input);
+        group.append(label);
+      }
+      const label = element("label", "Reason for this decision");
+      const note = document.createElement("textarea");
+      Object.assign(note, {name:"reason:" + row.id, required:true, maxLength:500});
+      note.oninput = () => note.setCustomValidity("");
+      label.append(note);
       group.append(label);
-    }
-    const label = element("label", "Reason for this decision");
-    const note = document.createElement("textarea");
-    Object.assign(note, {name:row.id + "-reason", required:true, maxLength:500});
-    note.oninput = () => note.setCustomValidity("");
-    label.append(note);
-    group.append(label);
-  } else group.append(element("p", "Accepted value: " + value));
-  document.querySelector("#rows").append(group);
+    } else group.append(element("p", "Accepted value: " + value));
+    document.querySelector("#rows").append(group);
+  }
 }
+render();
 form.onsubmit = event => {
   event.preventDefault();
   const data = new FormData(form);
   const rows = [];
-  for (const row of shelves) {
-    const reason = data.get(row.id + "-reason") ?? "";
+  for (const row of active) {
+    const reason = data.get("reason:" + row.id) ?? "";
     if (reconcile(row).value === null && !reason.trim()) {
-      const note = form.elements.namedItem(row.id + "-reason");
+      const note = form.elements.namedItem("reason:" + row.id);
       note.setCustomValidity("Enter a reason before downloading.");
       note.reportValidity();
       return;
     }
-    rows.push(decision(row, data.get(row.id), reason));
+    rows.push(decision(row, data.get("choice:" + row.id), reason));
   }
-  const blob = new Blob([JSON.stringify({sample:"Fictional stockroom handoff", rows}, null, 2)], {type:"application/json"});
-  const link = document.createElement("a");
-  link.href = URL.createObjectURL(blob);
-  link.download = "field-accord-handoff.json";
-  link.click();
-  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+  download({...metadata, rows}, "field-accord-handoff.json");
   document.querySelector("#status").textContent = "Reviewed handoff prepared for download.";
 };
+
+function download(record, filename) {
+  const blob = new Blob([JSON.stringify(record)], {type:"application/json"});
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = filename;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+}
 
 import {check} from "./report.mjs";
 
@@ -75,3 +86,44 @@ saved.addEventListener("change", async () => {
       "Could not verify this handoff. " + error.message;
   }
 });
+
+const feedback = document.querySelector("#feedback");
+async function readInput(id) {
+  const file = document.getElementById(id).files[0];
+  if (!file || file.size > 65536) throw Error("Choose the requested JSON files, each up to 64 KiB.");
+  return JSON.parse(new TextDecoder("utf-8", {fatal:true}).decode(await file.arrayBuffer()));
+}
+
+let request = 0;
+for (const input of document.querySelectorAll("details:first-of-type input")) {
+  input.onchange = () => {
+    request++;
+    feedback.textContent = "";
+  };
+}
+async function run(ids) {
+  const version = ++request;
+  try {
+    const files = await Promise.all(ids.map(readInput));
+    const result = await preview(files);
+    if (version !== request) return;
+    if (ids.length === 1) {
+      if (new Blob([JSON.stringify(result)]).size > 65536) throw Error("Reduce the base to fit the working copy limit.");
+      download(result, "working-copy.json");
+      feedback.textContent = "Duplicate the downloaded file before editing.";
+      return;
+    }
+    active = result.rows.map(({id,base,left,right}) => ({id,base,left,right}));
+    metadata = {revision:files[0].revision, baseline:result.baseline};
+    render();
+    document.querySelector("#status").textContent = "";
+    const title = document.querySelector("#title");
+    title.textContent = metadata.revision + " · " + result.reviewRequired + " to review";
+    feedback.textContent = "Comparison ready. Custom exports can be read in a text editor.";
+    title.focus();
+  } catch (error) {
+    if (version === request) feedback.textContent = "Review unchanged. " + error.message;
+  }
+}
+document.querySelector("#prepare").onclick = () => run(["base"]);
+document.querySelector("#compare").onclick = () => run(["base","left","right"]);

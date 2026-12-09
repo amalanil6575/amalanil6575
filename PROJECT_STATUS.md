@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Field Accord custom browser review · 9 December 2026
+
+[Study guide and walkthrough](docs/field-accord/STUDY_GUIDE.md#browser-comparison-of-custom-copies). Prepare and compare local working copies, resolve disagreements and export the reviewed JSON. Four model tests and a Chromium walkthrough passed locally. AI assisted development and testing. Amal’s own walkthrough remains open. Next is checking custom exports against their original three files.
+
 ## Field Accord local copy comparison · 9 December 2026
 
 [Demo, design, interview questions and exercises](docs/field-accord/STUDY_GUIDE.md#compare-your-own-offline-copies). Node can prepare two editable copies and preview their differences against a common base. Four project tests passed locally. The fingerprint detects mismatched starting data when preserved. Authorship remains unverified. AI-assisted implementation. Next is browser review of compatible copies. Amal’s personal walkthrough remains open.

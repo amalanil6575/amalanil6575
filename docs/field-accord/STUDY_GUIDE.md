@@ -54,3 +54,13 @@ In A.json change A1 to Ready. In B.json change A1 to Blocked and B2 to Ready. Le
 **Interview and debugging.** Can the fingerprint establish authorship? Anyone can copy the digest. It catches accidental baseline mix-ups when the copies retain their original digest. It cannot prove where an edit originated. On a mismatch, find the original revision and compare its rows before retrying. Never paste a different digest just to force acceptance. Missing or added rows need separate review. Keep local copies out of public commits.
 
 **Practice.** Reverse the base rows and predict the outcome. Change only the revision and explain the rejection. Create a third item in the base, regenerate both copies, and produce two independent disagreements. AI assisted the implementation and regression tests. Tests cover reordering, conflicts, a one-sided edit and rejected files. Amal still needs to run the exercise independently and assess the text output with assistive technology.
+
+## Browser comparison of custom copies
+
+**30 seconds.** Start with a checklist, make two working copies and let each person edit the statuses independently. The browser checks both fingerprints, matches IDs and asks for a reason where edits disagree. A reviewed JSON file records both observations and each decision.
+
+**Two-minute demo.** Expand Use your own checklist, download the example base and select it. Download a working copy and duplicate it before changing either file. Edit the JSON values for A1 to Ready in A and Blocked in B. Choose both files and compare. Tab from the result heading, choose a copy with arrow keys, enter a reason and download. Open the JSON in a text editor and locate revision, baseline and rows. The saved sample checker only handles fictional sample exports.
+
+**Design and debugging.** Browser File reads stay local. The browser and Node call copies.mjs and use Web Crypto on the same sorted representation described above. Sorting dominates at O(n log n). Use HTTPS or localhost for Web Crypto. A mismatch leaves the previous review intact. Verify the starting revision and IDs. A successful new comparison replaces unsaved decisions. Plaintext exports include reasons. A fingerprint can be copied, so it cannot identify the editor.
+
+**Interview exercise.** Why group form fields by purpose? An ID like A1-reason must never take the place of A1’s explanation. Try reversing B's rows, changing the base revision, then creating two separate conflicts and explaining the output without notes. AI-assisted checks covered browser and CLI agreement, keyboard resolution, JSON download, a failed import preserving the reason and a 360-pixel viewport. Amal still needs to assess spoken feedback and practice the walkthrough.
