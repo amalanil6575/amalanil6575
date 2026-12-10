@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Portfolio release · 10 December 2026
+
+The public project list now leads with Launch Ledger, preserves Margin Bench second and links directly to the Field Accord handoff demo and study guide. All four project destinations and their order were checked in both deployment and repository sources. The [presentation exercise](docs/field-accord/STUDY_GUIDE.md#present-from-the-portfolio) is ready for Amal. AI-assisted implementation is complete for this release. Independent narration, usability judgment and spoken feedback remain personal checks.
+
 ## Field Accord four-file demonstration · 10 December 2026
 
 [Walkthrough and exercises](docs/field-accord/STUDY_GUIDE.md#four-file-demo). One button verifies four downloadable fictional files with the production checker. Six local project tests passed. Chromium checks covered keyboard activation, failed fetch, retry and narrow layout. AI assisted development. Next is Amal’s independent walkthrough and assessment of spoken feedback.

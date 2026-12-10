@@ -84,3 +84,7 @@ In A.json change A1 to Ready. In B.json change A1 to Blocked and B2 to Ready. Le
 **Interview question.** Could a made-up recount pass? Yes. The recorded reason and selected side must be internally consistent. The program cannot inspect the aisle or authenticate the volunteer.
 
 **Three personal exercises.** Download and verify the files through the custom checklist controls. Change only A1’s accepted value in a disposable handoff and observe the rejection. Reverse copy B’s rows and explain why the original handoff still verifies. If verification fails unexpectedly, check the base revision, file roles and IDs. AI assisted the fictional fixture design and regression tests. Amal’s independent narration and screen-reader check remain pending.
+
+## Present from the portfolio
+
+Open Selected projects on the portfolio homepage and follow Verify a handoff. Before running the example, predict which shelf needs a human decision. Use the four-file walkthrough above to justify the answer, then name one change the checker would accept and explain why. The portfolio uses ordinary HTML links, so the project list works with JavaScript disabled. The interactive verification demo requires JavaScript.
