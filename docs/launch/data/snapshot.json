@@ -1,117 +1,187 @@
 {
-  "observed": "2026-12-09T16:55:38+00:00",
+  "observed": "2026-12-10T18:27:39+00:00",
   "requested": 30,
   "stories": [
     {
-      "id": 50823745,
-      "title": "Show HN: TabUI – Embeddable guitar tablature renderer and editor",
-      "published": 1796829970,
+      "id": 50833907,
+      "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+      "published": 1796880376,
+      "points": 62,
+      "comments": 17
+    },
+    {
+      "id": 50838334,
+      "title": "Show HN: Morrow, a 280 KB sandboxed language with compile-time tool checks",
+      "published": 1796911322,
       "points": 2,
       "comments": 1
+    },
+    {
+      "id": 50838219,
+      "title": "Show HN: The Dulling Index – Live tracker for the public/private AI gap",
+      "published": 1796910717,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50838026,
+      "title": "Show HN: Gallium – React components drawn as liquid metal by one WebGL2 shader",
+      "published": 1796909606,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 50837739,
+      "title": "Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
+      "published": 1796908202,
+      "points": 6,
+      "comments": 2
+    },
+    {
+      "id": 50837604,
+      "title": "Show HN: Fenshot, a chess PDF reader where every diagram becomes a board",
+      "published": 1796907557,
+      "points": 5,
+      "comments": 1
+    },
+    {
+      "id": 50837394,
+      "title": "Show HN: Zipper – Rust full-stack framework, Svelte-style views",
+      "published": 1796906409,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50835777,
+      "title": "Show HN: LiteMatte – Background removal for real-time calls, runs in the browser",
+      "published": 1796895440,
+      "points": 3,
+      "comments": 0
     },
     {
       "id": 50807506,
       "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
       "published": 1796734069,
-      "points": 187,
+      "points": 196,
       "comments": 33
     },
     {
-      "id": 50822345,
-      "title": "Show HN: A LinkedIn MCP server that puts 190 actions behind three tools",
-      "published": 1796823048,
-      "points": 5,
-      "comments": 1
-    },
-    {
-      "id": 50822231,
-      "title": "Show HN: See how much buying power your cash lost on essentials since 2015",
-      "published": 1796822295,
-      "points": 3,
-      "comments": 3
-    },
-    {
-      "id": 50777569,
-      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
-      "published": 1796503076,
-      "points": 56,
-      "comments": 26
+      "id": 50831784,
+      "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+      "published": 1796864214,
+      "points": 34,
+      "comments": 10
     },
     {
       "id": 50782864,
       "title": "Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite",
       "published": 1796554902,
-      "points": 96,
-      "comments": 32
+      "points": 99,
+      "comments": 33
+    },
+    {
+      "id": 50822260,
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "published": 1796822482,
+      "points": 15,
+      "comments": 4
+    },
+    {
+      "id": 50834222,
+      "title": "Show HN: Engram – Agent-maintained Markdown knowledge graph in Git",
+      "published": 1796883226,
+      "points": 6,
+      "comments": 3
+    },
+    {
+      "id": 50835757,
+      "title": "Show HN: JiffyLang – Website translation where the LLM never sees your HTML",
+      "published": 1796895273,
+      "points": 3,
+      "comments": 1
+    },
+    {
+      "id": 50777569,
+      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+      "published": 1796503076,
+      "points": 59,
+      "comments": 28
     },
     {
       "id": 50807502,
       "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
       "published": 1796734056,
-      "points": 48,
-      "comments": 28
-    },
-    {
-      "id": 50821690,
-      "title": "Show HN: Swiftplot – canvas charts that stay fast at a million points",
-      "published": 1796818661,
-      "points": 4,
-      "comments": 0
-    },
-    {
-      "id": 50729254,
-      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
-      "published": 1796220698,
-      "points": 50,
-      "comments": 33
-    },
-    {
-      "id": 50820622,
-      "title": "Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine",
-      "published": 1796810127,
-      "points": 19,
-      "comments": 0
-    },
-    {
-      "id": 50779728,
-      "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
-      "published": 1796518453,
-      "points": 25,
-      "comments": 8
+      "points": 54,
+      "comments": 34
     },
     {
       "id": 50799160,
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "published": 1796670684,
-      "points": 535,
-      "comments": 107
+      "points": 544,
+      "comments": 110
+    },
+    {
+      "id": 50834552,
+      "title": "Show HN: Monochord – Agent-driven Linux DAW and composition",
+      "published": 1796885651,
+      "points": 3,
+      "comments": 3
+    },
+    {
+      "id": 50834381,
+      "title": "Show HN: Sshca",
+      "published": 1796884323,
+      "points": 2,
+      "comments": 0
     },
     {
       "id": 50798894,
       "title": "Show HN: A map of where your savings would last a lifetime",
       "published": 1796669429,
-      "points": 125,
-      "comments": 98
+      "points": 129,
+      "comments": 101
     },
     {
-      "id": 50816693,
-      "title": "Show HN: Hemmingway Cloud – 1,500 tok/s Qwen4 35B API and open-source TTFT bench",
-      "published": 1796775603,
-      "points": 14,
-      "comments": 1
+      "id": 50834218,
+      "title": "Show HN: Heavy – Local-first CI/CD router and merge manager for your homelab",
+      "published": 1796883162,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 50833977,
+      "title": "Show HN: Embarko – The shared home for work created with AI",
+      "published": 1796881157,
+      "points": 2,
+      "comments": 0
     },
     {
       "id": 50792969,
       "title": "Show HN: Low-Poly Version of Helsinki",
       "published": 1796634376,
-      "points": 153,
-      "comments": 49
+      "points": 154,
+      "comments": 50
+    },
+    {
+      "id": 50729254,
+      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+      "published": 1796220698,
+      "points": 51,
+      "comments": 35
+    },
+    {
+      "id": 50788058,
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "published": 1796593010,
+      "points": 175,
+      "comments": 20
     },
     {
       "id": 50774390,
       "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
       "published": 1796484015,
-      "points": 74,
+      "points": 77,
       "comments": 16
     },
     {
@@ -119,98 +189,28 @@
       "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
       "published": 1796694952,
       "points": 82,
-      "comments": 21
+      "comments": 22
+    },
+    {
+      "id": 50832583,
+      "title": "Show HN: A daily trivia game where rarer right answers score higher",
+      "published": 1796869411,
+      "points": 2,
+      "comments": 5
     },
     {
       "id": 50802246,
       "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
       "published": 1796686716,
-      "points": 56,
-      "comments": 37
-    },
-    {
-      "id": 50788058,
-      "title": "Show HN: German Enigma Machine Walkthrough",
-      "published": 1796593010,
-      "points": 174,
-      "comments": 20
-    },
-    {
-      "id": 50819321,
-      "title": "Show HN: Formal – Lean 4 proof checking for coding agents, written in Rust",
-      "published": 1796799237,
-      "points": 3,
-      "comments": 0
-    },
-    {
-      "id": 50818928,
-      "title": "Show HN: Explore your adopted pixel from NASA's new Nancy Grace Roman Telescope",
-      "published": 1796795599,
-      "points": 6,
-      "comments": 1
-    },
-    {
-      "id": 50812062,
-      "title": "Show HN: Open-source macOS app that blocks unknown programs from your SSH keys",
-      "published": 1796753582,
-      "points": 11,
-      "comments": 1
+      "points": 57,
+      "comments": 39
     },
     {
       "id": 50746858,
       "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
       "published": 1796310479,
-      "points": 34,
+      "points": 36,
       "comments": 12
-    },
-    {
-      "id": 50818566,
-      "title": "Show HN: CoMemor- Stop coding agents from re-debugging the same repo errors",
-      "published": 1796792052,
-      "points": 4,
-      "comments": 1
-    },
-    {
-      "id": 50818149,
-      "title": "Show HN: Shiv Proxy-Zero latency rust file, token bloat X-ray and SHA-256 Hash",
-      "published": 1796788039,
-      "points": 3,
-      "comments": 1
-    },
-    {
-      "id": 50734761,
-      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
-      "published": 1796240606,
-      "points": 188,
-      "comments": 33
-    },
-    {
-      "id": 50807740,
-      "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
-      "published": 1796735386,
-      "points": 10,
-      "comments": 1
-    },
-    {
-      "id": 50816552,
-      "title": "Show HN: HimitsuShell – Shell Script to Obfuscated Binary",
-      "published": 1796774427,
-      "points": 3,
-      "comments": 3
-    },
-    {
-      "id": 50772972,
-      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-      "published": 1796475049,
-      "points": 98,
-      "comments": 31
-    },
-    {
-      "id": 50742379,
-      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-      "published": 1796285271,
-      "points": 292,
-      "comments": 96
     }
   ]
 }
