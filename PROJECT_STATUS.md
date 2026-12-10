@@ -1,5 +1,9 @@
 # AMAL.OS project status
 
+## Field Accord four-file demonstration · 10 December 2026
+
+[Walkthrough and exercises](docs/field-accord/STUDY_GUIDE.md#four-file-demo). One button verifies four downloadable fictional files with the production checker. Six local project tests passed. Chromium checks covered keyboard activation, failed fetch, retry and narrow layout. AI assisted development. Next is Amal’s independent walkthrough and assessment of spoken feedback.
+
 ## Field Accord custom verification · 10 December 2026
 
 [Verification demo, design and exercises](docs/field-accord/STUDY_GUIDE.md#verify-a-custom-export). Recipients can compare an export against three original files. Five local tests and a narrow Chromium walkthrough passed. AI-assisted work included isolating working copies from their base. Personal comprehension and screen-reader review remain open. Next is a reproducible four-file demo for first-time visitors.

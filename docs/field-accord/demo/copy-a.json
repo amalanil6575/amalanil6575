@@ -1,0 +1,13 @@
+{
+  "baseline": "cf8a17586ddc2ea2e58875ad94c4ed61a50f0f575b9da03f6a66013cb09b740d",
+  "rows": [
+    {
+      "id": "A1",
+      "value": "Ready"
+    },
+    {
+      "id": "B2",
+      "value": "Pending"
+    }
+  ]
+}

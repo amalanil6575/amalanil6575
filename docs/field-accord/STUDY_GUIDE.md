@@ -74,3 +74,13 @@ In A.json change A1 to Ready. In B.json change A1 to Blocked and B2 to Ready. Le
 **Architecture and interview.** Why recompute? A handoff could contain a self-consistent account of different observations. The browser calls preview on the three inputs, then matches exported rows by ID and replays decision against those reconstructed values. Sorting takes O(n log n), followed by expected linear lookup work. A deep copy keeps edits separate from the starting rows. Each source is capped at 64 KiB and the reviewed JSON at 8 MiB to accommodate reasons. Files stay local. Treat the downloaded reasons as plaintext. A successful check establishes consistency only. It cannot establish authorship or physical accuracy.
 
 **Three exercises.** Reverse the exported rows. Swap A and B where their values differ. Change a nonblank reason alone. Predict and explain each outcome. AI assisted development and tests. Automated checks accepted reordered rows and rejected eight invalid variants. Chromium verified a real export, a changed decision and draft preservation. Amal still needs to practice the demonstration and listen to the result with a screen reader.
+
+## Four-file demo
+
+**30 seconds.** Open Verify example handoff. A1 started pending and the volunteers disagreed. The coordinator selected B and recorded a fictional recount. B2 changed in only one copy, so its accepted value follows directly from the three observations.
+
+**Two-minute walkthrough.** Predict the disputed shelf, activate the button and read the result. Expand the download list and inspect all four JSON files. Copy B lists the shelves in reverse order. The page fetches the bundled public fixtures only on demand, recomputes the baseline fingerprint, matches stable IDs and runs the same decision checker used for custom exports. The result appears in a text status region. The demo operates separately from your draft and files. A fetch or validation failure offers a retry.
+
+**Interview question.** Could a made-up recount pass? Yes. The recorded reason and selected side must be internally consistent. The program cannot inspect the aisle or authenticate the volunteer.
+
+**Three personal exercises.** Download and verify the files through the custom checklist controls. Change only A1’s accepted value in a disposable handoff and observe the rejection. Reverse copy B’s rows and explain why the original handoff still verifies. If verification fails unexpectedly, check the base revision, file roles and IDs. AI assisted the fictional fixture design and regression tests. Amal’s independent narration and screen-reader check remain pending.

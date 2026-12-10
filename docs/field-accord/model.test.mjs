@@ -115,3 +115,16 @@ test("custom handoffs must match the revision, originals and decision rules", as
     assert.throws(() => verify(copy));
   }
 });
+
+test("the four downloadable demo files reproduce the published handoff", async () => {
+  const files = ["example-base.json","demo/copy-a.json","demo/copy-b.json","demo/handoff.json"];
+  const [base, left, right, handoff] = files.map(path =>
+    JSON.parse(readFileSync(new URL(path, import.meta.url))));
+  const comparison = await preview([base, left, right]);
+  assert.equal(comparison.reviewRequired, 1);
+  const report = checkCustom(handoff, base.revision, comparison);
+  assert.match(report, /A1: Blocked/);
+  assert.match(report, /B2: Ready/);
+  handoff.rows.find(row => row.id === "A1").value = "Ready";
+  assert.throws(() => checkCustom(handoff, base.revision, comparison));
+});

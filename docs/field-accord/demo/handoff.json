@@ -1,0 +1,24 @@
+{
+  "revision": "stockroom-01",
+  "baseline": "cf8a17586ddc2ea2e58875ad94c4ed61a50f0f575b9da03f6a66013cb09b740d",
+  "rows": [
+    {
+      "id": "A1",
+      "base": "Pending",
+      "left": "Ready",
+      "right": "Blocked",
+      "value": "Blocked",
+      "rule": "Coordinator decision",
+      "side": "right",
+      "reason": "In this fictional recount, cartons still obstructed the aisle."
+    },
+    {
+      "id": "B2",
+      "base": "Pending",
+      "left": "Pending",
+      "right": "Ready",
+      "value": "Ready",
+      "rule": "Only B changed"
+    }
+  ]
+}

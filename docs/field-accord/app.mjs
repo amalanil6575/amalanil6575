@@ -96,7 +96,7 @@ async function readInput(id) {
 }
 
 let request = 0;
-for (const input of document.querySelectorAll("details:first-of-type input")) {
+for (const input of document.querySelectorAll("#base, #left, #right, #handoff")) {
   input.onchange = () => {
     request++;
     feedback.textContent = "";
@@ -136,3 +136,24 @@ async function run(ids, verify = false) {
 document.querySelector("#prepare").onclick = () => run(["base"]);
 document.querySelector("#compare").onclick = () => run(["base","left","right"]);
 document.querySelector("#verify").onclick = () => run(["base","left","right"], true);
+
+const demoButton = document.querySelector("#demo-run");
+demoButton.addEventListener("click", async () => {
+  const output = document.querySelector("#demo-result");
+  demoButton.disabled = true;
+  output.textContent = "Checking the four example files…";
+  try {
+    const paths = ["example-base.json", "demo/copy-a.json", "demo/copy-b.json", "demo/handoff.json"];
+    const [base, left, right, handoff] = await Promise.all(paths.map(async path => {
+      const response = await fetch(path);
+      if (!response.ok) throw Error("Example file unavailable");
+      return response.json();
+    }));
+    const comparison = await preview([base, left, right]);
+    output.textContent = checkCustom(handoff, base.revision, comparison);
+  } catch {
+    output.textContent = "The example could not be verified. Reload and try again.";
+  } finally {
+    demoButton.disabled = false;
+  }
+});
