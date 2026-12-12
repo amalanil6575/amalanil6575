@@ -1,0 +1,216 @@
+{
+  "observed": "2026-12-11T19:44:53+00:00",
+  "requested": 30,
+  "stories": [
+    {
+      "id": 50854266,
+      "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
+      "published": 1797002374,
+      "points": 33,
+      "comments": 18
+    },
+    {
+      "id": 50839235,
+      "title": "Show HN: Danish public transport isochrones computed in the browser",
+      "published": 1796915429,
+      "points": 44,
+      "comments": 6
+    },
+    {
+      "id": 50853546,
+      "title": "Show HN: I scored 12k stays near national parks for dark skies and quiet",
+      "published": 1796999194,
+      "points": 10,
+      "comments": 2
+    },
+    {
+      "id": 50840628,
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "published": 1796921276,
+      "points": 80,
+      "comments": 44
+    },
+    {
+      "id": 50855690,
+      "title": "Show HN: 50-state LLC vs. S-Corp break-even calculator (with CA/NYC/DC traps)",
+      "published": 1797008123,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50852137,
+      "title": "Show HN: Fardesk – WhatsApp Style Chat for Local Claude Code Sessions",
+      "published": 1796993009,
+      "points": 6,
+      "comments": 3
+    },
+    {
+      "id": 50837739,
+      "title": "Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
+      "published": 1796908202,
+      "points": 53,
+      "comments": 18
+    },
+    {
+      "id": 50852009,
+      "title": "Show HN: Binos – A SQL GUI for remote SQLite databases",
+      "published": 1796992116,
+      "points": 3,
+      "comments": 1
+    },
+    {
+      "id": 50833907,
+      "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+      "published": 1796880376,
+      "points": 67,
+      "comments": 19
+    },
+    {
+      "id": 50849668,
+      "title": "Show HN: Whsp – End-to-end encrypted push alerts from scripts and servers",
+      "published": 1796973117,
+      "points": 7,
+      "comments": 0
+    },
+    {
+      "id": 50848651,
+      "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
+      "published": 1796963987,
+      "points": 93,
+      "comments": 52
+    },
+    {
+      "id": 50850890,
+      "title": "Show HN: Vk-evolve – Vulkan shader tuning for llama.cpp on AMD/Intel GPUs",
+      "published": 1796983347,
+      "points": 5,
+      "comments": 1
+    },
+    {
+      "id": 50807506,
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "published": 1796734069,
+      "points": 196,
+      "comments": 33
+    },
+    {
+      "id": 50843268,
+      "title": "Show HN: pistograph - Design and 3D print a pyramid relief",
+      "published": 1796931993,
+      "points": 15,
+      "comments": 10
+    },
+    {
+      "id": 50782864,
+      "title": "Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite",
+      "published": 1796554902,
+      "points": 100,
+      "comments": 33
+    },
+    {
+      "id": 50777569,
+      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+      "published": 1796503076,
+      "points": 59,
+      "comments": 29
+    },
+    {
+      "id": 50799160,
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "published": 1796670684,
+      "points": 550,
+      "comments": 113
+    },
+    {
+      "id": 50807502,
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "published": 1796734056,
+      "points": 58,
+      "comments": 36
+    },
+    {
+      "id": 50798894,
+      "title": "Show HN: A map of where your savings would last a lifetime",
+      "published": 1796669429,
+      "points": 133,
+      "comments": 101
+    },
+    {
+      "id": 50792969,
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "published": 1796634376,
+      "points": 156,
+      "comments": 52
+    },
+    {
+      "id": 50851615,
+      "title": "Show HN == Email Slop Spam",
+      "published": 1796989039,
+      "points": 4,
+      "comments": 4
+    },
+    {
+      "id": 50831784,
+      "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+      "published": 1796864214,
+      "points": 34,
+      "comments": 13
+    },
+    {
+      "id": 50788058,
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "published": 1796593010,
+      "points": 176,
+      "comments": 20
+    },
+    {
+      "id": 50822260,
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "published": 1796822482,
+      "points": 16,
+      "comments": 8
+    },
+    {
+      "id": 50774390,
+      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "published": 1796484015,
+      "points": 78,
+      "comments": 16
+    },
+    {
+      "id": 50835777,
+      "title": "Show HN: LiteMatte – Background removal for real-time calls, runs in the browser",
+      "published": 1796895440,
+      "points": 5,
+      "comments": 0
+    },
+    {
+      "id": 50846153,
+      "title": "Show HN: Sigmita – An ML-based market research terminal",
+      "published": 1796944738,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50846072,
+      "title": "Show HN: Cinema Production Environment for Agents",
+      "published": 1796944245,
+      "points": 3,
+      "comments": 1
+    },
+    {
+      "id": 50729254,
+      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+      "published": 1796220698,
+      "points": 52,
+      "comments": 35
+    },
+    {
+      "id": 50845611,
+      "title": "Show HN: Local-first Chrome extension to copy HTML tables to Notion/CSV (no sub)",
+      "published": 1796941658,
+      "points": 2,
+      "comments": 0
+    }
+  ]
+}
