@@ -1,216 +1,216 @@
 {
-  "observed": "2026-12-12T18:27:14+00:00",
+  "observed": "2026-12-13T17:55:51+00:00",
   "requested": 30,
   "stories": [
     {
-      "id": 50864434,
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "published": 1797071710,
-      "points": 141,
-      "comments": 90
+      "id": 50809004,
+      "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
+      "published": 1796741042,
+      "points": 65,
+      "comments": 19
+    },
+    {
+      "id": 50868134,
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "published": 1797100546,
+      "points": 114,
+      "comments": 46
+    },
+    {
+      "id": 50877708,
+      "title": "Show HN: Rex-gnome – unofficial GNOME client for Rex terminal multiplexer",
+      "published": 1797176596,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50865101,
+      "title": "Show HN: No Slop UI",
+      "published": 1797078880,
+      "points": 191,
+      "comments": 129
+    },
+    {
+      "id": 50877474,
+      "title": "Show HN: An app and website that tell you what sports game to watch and why",
+      "published": 1797175363,
+      "points": 4,
+      "comments": 3
+    },
+    {
+      "id": 50876783,
+      "title": "Show HN: Carillon, a 35B model split across CPU-only machines",
+      "published": 1797171983,
+      "points": 5,
+      "comments": 0
+    },
+    {
+      "id": 50863119,
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "published": 1797056585,
+      "points": 102,
+      "comments": 51
+    },
+    {
+      "id": 50876654,
+      "title": "Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace",
+      "published": 1797171342,
+      "points": 4,
+      "comments": 3
+    },
+    {
+      "id": 50876542,
+      "title": "Show HN: Binos – A SQL GUI for remote SQLite databases",
+      "published": 1797170756,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50876522,
+      "title": "Show HN: NousViz, an open-source BI tool you can self-host",
+      "published": 1797170614,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 50876495,
+      "title": "Show HN: Bylaw - A PowerShell DSL for Azure Policy",
+      "published": 1797170483,
+      "points": 2,
+      "comments": 2
+    },
+    {
+      "id": 50876446,
+      "title": "Show HN: Pay-as-you-go browser studio for Wan 4.0 (45s video, native audio)",
+      "published": 1797170257,
+      "points": 3,
+      "comments": 1
+    },
+    {
+      "id": 50877124,
+      "title": "Show HN: Technomachina – A techno music generator running in the browser",
+      "published": 1797173738,
+      "points": 5,
+      "comments": 3
     },
     {
       "id": 50865651,
       "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
       "published": 1797084384,
-      "points": 47,
-      "comments": 18
+      "points": 97,
+      "comments": 36
+    },
+    {
+      "id": 50875777,
+      "title": "Show HN: Asciiverse, a home for terminal games old and new",
+      "published": 1797165939,
+      "points": 4,
+      "comments": 1
     },
     {
       "id": 50838363,
       "title": "Show HN: I built a retro game console for my kids",
       "published": 1796911473,
-      "points": 367,
-      "comments": 95
+      "points": 403,
+      "comments": 108
     },
     {
       "id": 50805363,
       "title": "Show HN: I built a Simulink alternative that runs in the browser",
       "published": 1796715602,
-      "points": 9,
-      "comments": 3
+      "points": 40,
+      "comments": 18
     },
     {
-      "id": 50866957,
-      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
-      "published": 1797093409,
-      "points": 3,
-      "comments": 0
+      "id": 50864434,
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "published": 1797071710,
+      "points": 229,
+      "comments": 143
     },
     {
       "id": 50861666,
       "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
       "published": 1797039276,
-      "points": 91,
-      "comments": 37
+      "points": 99,
+      "comments": 42
     },
     {
-      "id": 50866748,
-      "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
-      "published": 1797091971,
-      "points": 2,
+      "id": 50874946,
+      "title": "Show HN: I made a visual Browser because I got sick of tabs",
+      "published": 1797159376,
+      "points": 4,
+      "comments": 2
+    },
+    {
+      "id": 50874601,
+      "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch",
+      "published": 1797156763,
+      "points": 4,
       "comments": 0
     },
     {
       "id": 50865776,
       "title": "Show HN: Offidia – Offline Notion alternative in a single HTML file",
       "published": 1797085294,
-      "points": 3,
+      "points": 29,
+      "comments": 8
+    },
+    {
+      "id": 50874430,
+      "title": "Show HN: Tuck, a 600-line menu bar icon hider for macOS (MIT)",
+      "published": 1797155049,
+      "points": 6,
       "comments": 0
     },
     {
-      "id": 50862399,
-      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-      "published": 1797046722,
+      "id": 50868442,
+      "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
+      "published": 1797102424,
       "points": 21,
-      "comments": 3
+      "comments": 13
     },
     {
-      "id": 50866117,
-      "title": "Show HN: Agent Instincts – judgment reflexes for AI coding agents",
-      "published": 1797087451,
-      "points": 3,
+      "id": 50873120,
+      "title": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
+      "published": 1797139779,
+      "points": 4,
       "comments": 0
-    },
-    {
-      "id": 50862998,
-      "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
-      "published": 1797054729,
-      "points": 10,
-      "comments": 8
-    },
-    {
-      "id": 50865902,
-      "title": "Show HN: Agent-hardware – Virtual peripherals for AI agents",
-      "published": 1797086121,
-      "points": 2,
-      "comments": 0
-    },
-    {
-      "id": 50839235,
-      "title": "Show HN: Danish public transport isochrones computed in the browser",
-      "published": 1796915429,
-      "points": 62,
-      "comments": 9
-    },
-    {
-      "id": 50867338,
-      "title": "Show HN: Astra 6.3 adapted Ted Chiang's \"Understand\" into an 11-minute film",
-      "published": 1797095908,
-      "points": 5,
-      "comments": 2
-    },
-    {
-      "id": 50863119,
-      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-      "published": 1797056585,
-      "points": 20,
-      "comments": 10
-    },
-    {
-      "id": 50865101,
-      "title": "Show HN: No Slop UI",
-      "published": 1797078880,
-      "points": 16,
-      "comments": 8
-    },
-    {
-      "id": 50843816,
-      "title": "Show HN: My experiment in adapting HackerTube's model to other fields",
-      "published": 1796933993,
-      "points": 16,
-      "comments": 5
-    },
-    {
-      "id": 50865116,
-      "title": "Show HN: Anypush – Send push notifications to your phone",
-      "published": 1797079053,
-      "points": 5,
-      "comments": 5
     },
     {
       "id": 50840628,
       "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
       "published": 1796921276,
       "points": 81,
-      "comments": 46
+      "comments": 50
     },
     {
-      "id": 50788308,
-      "title": "Show HN: ExoJIT: define and run fused kernels in Python",
-      "published": 1796594620,
-      "points": 6,
-      "comments": 0
-    },
-    {
-      "id": 50864792,
-      "title": "Show HN: Brevier –  a reading browser on Rust (no webview, no CSS, no JS)",
-      "published": 1797076065,
-      "points": 5,
-      "comments": 2
-    },
-    {
-      "id": 50807740,
-      "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
-      "published": 1796735386,
-      "points": 24,
-      "comments": 8
-    },
-    {
-      "id": 50852850,
-      "title": "Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite",
-      "published": 1796996513,
-      "points": 17,
+      "id": 50866957,
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "published": 1797093409,
+      "points": 22,
       "comments": 3
     },
     {
-      "id": 50854266,
-      "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
-      "published": 1797002374,
-      "points": 57,
-      "comments": 36
+      "id": 50862399,
+      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+      "published": 1797046722,
+      "points": 23,
+      "comments": 3
     },
     {
-      "id": 50866660,
-      "title": "Show HN: AOC Day One in MS Word",
-      "published": 1797091366,
-      "points": 2,
-      "comments": 0
+      "id": 50867755,
+      "title": "Show HN: Hacker News Power Tools",
+      "published": 1797098310,
+      "points": 39,
+      "comments": 22
     },
     {
-      "id": 50810960,
-      "title": "Show HN: Atlas of Spheres (homotopy groups, lean)",
-      "published": 1796749407,
-      "points": 11,
-      "comments": 1
-    },
-    {
-      "id": 50848651,
-      "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
-      "published": 1796963987,
-      "points": 104,
-      "comments": 54
-    },
-    {
-      "id": 50853546,
-      "title": "Show HN: I scored 12k stays near national parks for dark skies and quiet",
-      "published": 1796999194,
-      "points": 14,
-      "comments": 2
-    },
-    {
-      "id": 50837739,
-      "title": "Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
-      "published": 1796908202,
-      "points": 56,
-      "comments": 18
-    },
-    {
-      "id": 50807506,
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "published": 1796734069,
-      "points": 197,
-      "comments": 33
+      "id": 50839235,
+      "title": "Show HN: Danish public transport isochrones computed in the browser",
+      "published": 1796915429,
+      "points": 64,
+      "comments": 8
     }
   ]
 }
