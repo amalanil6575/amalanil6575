@@ -1,216 +1,216 @@
 {
-  "observed": "2026-12-13T17:55:51+00:00",
+  "observed": "2026-12-14T19:30:17+00:00",
   "requested": 30,
   "stories": [
     {
-      "id": 50809004,
-      "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
-      "published": 1796741042,
-      "points": 65,
-      "comments": 19
+      "id": 50893397,
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "published": 1797269106,
+      "points": 68,
+      "comments": 10
     },
     {
-      "id": 50868134,
-      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-      "published": 1797100546,
-      "points": 114,
-      "comments": 46
+      "id": 50891170,
+      "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+      "published": 1797261496,
+      "points": 35,
+      "comments": 48
     },
     {
-      "id": 50877708,
-      "title": "Show HN: Rex-gnome – unofficial GNOME client for Rex terminal multiplexer",
-      "published": 1797176596,
-      "points": 2,
-      "comments": 0
-    },
-    {
-      "id": 50865101,
-      "title": "Show HN: No Slop UI",
-      "published": 1797078880,
-      "points": 191,
-      "comments": 129
-    },
-    {
-      "id": 50877474,
-      "title": "Show HN: An app and website that tell you what sports game to watch and why",
-      "published": 1797175363,
-      "points": 4,
-      "comments": 3
-    },
-    {
-      "id": 50876783,
-      "title": "Show HN: Carillon, a 35B model split across CPU-only machines",
-      "published": 1797171983,
-      "points": 5,
-      "comments": 0
-    },
-    {
-      "id": 50863119,
-      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-      "published": 1797056585,
-      "points": 102,
-      "comments": 51
-    },
-    {
-      "id": 50876654,
-      "title": "Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace",
-      "published": 1797171342,
-      "points": 4,
-      "comments": 3
-    },
-    {
-      "id": 50876542,
-      "title": "Show HN: Binos – A SQL GUI for remote SQLite databases",
-      "published": 1797170756,
-      "points": 3,
-      "comments": 0
-    },
-    {
-      "id": 50876522,
-      "title": "Show HN: NousViz, an open-source BI tool you can self-host",
-      "published": 1797170614,
-      "points": 4,
-      "comments": 0
-    },
-    {
-      "id": 50876495,
-      "title": "Show HN: Bylaw - A PowerShell DSL for Azure Policy",
-      "published": 1797170483,
-      "points": 2,
-      "comments": 2
-    },
-    {
-      "id": 50876446,
-      "title": "Show HN: Pay-as-you-go browser studio for Wan 4.0 (45s video, native audio)",
-      "published": 1797170257,
-      "points": 3,
+      "id": 50890206,
+      "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "published": 1797257409,
+      "points": 31,
       "comments": 1
     },
     {
-      "id": 50877124,
-      "title": "Show HN: Technomachina – A techno music generator running in the browser",
-      "published": 1797173738,
-      "points": 5,
-      "comments": 3
-    },
-    {
-      "id": 50865651,
-      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-      "published": 1797084384,
-      "points": 97,
-      "comments": 36
-    },
-    {
-      "id": 50875777,
-      "title": "Show HN: Asciiverse, a home for terminal games old and new",
-      "published": 1797165939,
+      "id": 50893915,
+      "title": "Show HN: Cat Home Simulator",
+      "published": 1797271067,
       "points": 4,
-      "comments": 1
+      "comments": 4
     },
     {
-      "id": 50838363,
-      "title": "Show HN: I built a retro game console for my kids",
-      "published": 1796911473,
-      "points": 403,
-      "comments": 108
-    },
-    {
-      "id": 50805363,
-      "title": "Show HN: I built a Simulink alternative that runs in the browser",
-      "published": 1796715602,
-      "points": 40,
+      "id": 50888820,
+      "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
+      "published": 1797250772,
+      "points": 44,
       "comments": 18
     },
     {
-      "id": 50864434,
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "published": 1797071710,
-      "points": 229,
-      "comments": 143
+      "id": 50854572,
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "published": 1797003663,
+      "points": 168,
+      "comments": 105
     },
     {
-      "id": 50861666,
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "published": 1797039276,
-      "points": 99,
-      "comments": 42
-    },
-    {
-      "id": 50874946,
-      "title": "Show HN: I made a visual Browser because I got sick of tabs",
-      "published": 1797159376,
-      "points": 4,
-      "comments": 2
-    },
-    {
-      "id": 50874601,
-      "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch",
-      "published": 1797156763,
-      "points": 4,
-      "comments": 0
-    },
-    {
-      "id": 50865776,
-      "title": "Show HN: Offidia – Offline Notion alternative in a single HTML file",
-      "published": 1797085294,
-      "points": 29,
-      "comments": 8
-    },
-    {
-      "id": 50874430,
-      "title": "Show HN: Tuck, a 600-line menu bar icon hider for macOS (MIT)",
-      "published": 1797155049,
+      "id": 50890822,
+      "title": "Show HN: Formal – Counterexamples and Lean 4 proofs of any code, for agents",
+      "published": 1797260117,
       "points": 6,
       "comments": 0
     },
     {
-      "id": 50868442,
-      "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
-      "published": 1797102424,
-      "points": 21,
-      "comments": 13
+      "id": 50889315,
+      "title": "Show HN: LionSQL, SQL Server and PostgreSQL compatible single binary server",
+      "published": 1797253486,
+      "points": 11,
+      "comments": 0
     },
     {
-      "id": 50873120,
-      "title": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
-      "published": 1797139779,
+      "id": 50893168,
+      "title": "Show HN: Substrate, have your testers talk to your local agent",
+      "published": 1797268350,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50889337,
+      "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+      "published": 1797253610,
+      "points": 23,
+      "comments": 2
+    },
+    {
+      "id": 50892586,
+      "title": "Show HN: Compress Image Hub – Hit an exact KB/MB target 100% in-browser",
+      "published": 1797266596,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50885345,
+      "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+      "published": 1797223540,
+      "points": 32,
+      "comments": 11
+    },
+    {
+      "id": 50892132,
+      "title": "Show HN: Cloudna – E2EE space for two with 12-word BIP-39 identity",
+      "published": 1797264945,
+      "points": 2,
+      "comments": 1
+    },
+    {
+      "id": 50891643,
+      "title": "Show HN: Paperstage – presentations in layers, written as Markdown",
+      "published": 1797263168,
       "points": 4,
       "comments": 0
     },
     {
-      "id": 50840628,
-      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-      "published": 1796921276,
-      "points": 81,
-      "comments": 50
+      "id": 50889664,
+      "title": "Show HN: ttsort – fastest constant-time SIMD sort",
+      "published": 1797255095,
+      "points": 9,
+      "comments": 2
     },
     {
-      "id": 50866957,
-      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
-      "published": 1797093409,
-      "points": 22,
-      "comments": 3
+      "id": 50891493,
+      "title": "Show HN: SilkNest – a 3D desk pet spider for Mac that catches what you copy",
+      "published": 1797262616,
+      "points": 2,
+      "comments": 0
     },
     {
-      "id": 50862399,
-      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-      "published": 1797046722,
-      "points": 23,
-      "comments": 3
+      "id": 50891276,
+      "title": "Show HN: Penultimate, a FOSS note-taking app",
+      "published": 1797261847,
+      "points": 6,
+      "comments": 0
     },
     {
-      "id": 50867755,
-      "title": "Show HN: Hacker News Power Tools",
-      "published": 1797098310,
-      "points": 39,
-      "comments": 22
+      "id": 50889402,
+      "title": "Show HN: FilingBell – SEC 8-K, 13D and Form 4 events linked to EDGAR",
+      "published": 1797253882,
+      "points": 3,
+      "comments": 0
     },
     {
-      "id": 50839235,
-      "title": "Show HN: Danish public transport isochrones computed in the browser",
-      "published": 1796915429,
-      "points": 64,
-      "comments": 8
+      "id": 50891205,
+      "title": "Show HN: Biology Software Online",
+      "published": 1797261625,
+      "points": 2,
+      "comments": 1
+    },
+    {
+      "id": 50890909,
+      "title": "Show HN: Nano Banana 3 – 8K AI images, native RGBA transparent PNGs and layers",
+      "published": 1797260515,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50890880,
+      "title": "Show HN: Polaris – The Decisions Inbox for Coding Agents",
+      "published": 1797260406,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50809004,
+      "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
+      "published": 1796741042,
+      "points": 113,
+      "comments": 42
+    },
+    {
+      "id": 50890835,
+      "title": "Show HN: Gripto, open-source crypto prices with no ads or accounts",
+      "published": 1797260171,
+      "points": 5,
+      "comments": 0
+    },
+    {
+      "id": 50890457,
+      "title": "Show HN: Chonk – Work through GitHub PRs faster in a locally synced app",
+      "published": 1797258538,
+      "points": 6,
+      "comments": 0
+    },
+    {
+      "id": 50890261,
+      "title": "Show HN: Native macOS proxy that turns a recorded user flow into Postman/JMeter",
+      "published": 1797257687,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50888478,
+      "title": "Show HN: Claude Code that calls you, with local speech and no API key",
+      "published": 1797248149,
+      "points": 7,
+      "comments": 0
+    },
+    {
+      "id": 50890193,
+      "title": "Show HN: Mico – an AI chat that finds activatable mobile plans in Italy",
+      "published": 1797257366,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50890169,
+      "title": "Show HN: Static pre-install scanner for agent skills (no LLM)",
+      "published": 1797257224,
+      "points": 2,
+      "comments": 1
+    },
+    {
+      "id": 50890081,
+      "title": "Show HN: Viva – I built live translation so my roommate and I could just talk",
+      "published": 1797256884,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50890049,
+      "title": "Show HN: WriteReplay – get replies written by a human, with AI-likelihood score",
+      "published": 1797256778,
+      "points": 2,
+      "comments": 1
     }
   ]
 }
