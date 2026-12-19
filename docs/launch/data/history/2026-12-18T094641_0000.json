@@ -1,0 +1,216 @@
+{
+  "observed": "2026-12-18T09:46:41+00:00",
+  "requested": 30,
+  "stories": [
+    {
+      "id": 50948678,
+      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "published": 1797583700,
+      "points": 11,
+      "comments": 6
+    },
+    {
+      "id": 50944081,
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "published": 1797547575,
+      "points": 67,
+      "comments": 20
+    },
+    {
+      "id": 50941287,
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "published": 1797536130,
+      "points": 49,
+      "comments": 19
+    },
+    {
+      "id": 50943885,
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "published": 1797546617,
+      "points": 66,
+      "comments": 12
+    },
+    {
+      "id": 50936289,
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "published": 1797517876,
+      "points": 58,
+      "comments": 19
+    },
+    {
+      "id": 50936869,
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "published": 1797520085,
+      "points": 29,
+      "comments": 3
+    },
+    {
+      "id": 50944071,
+      "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+      "published": 1797547521,
+      "points": 11,
+      "comments": 10
+    },
+    {
+      "id": 50946743,
+      "title": "Show HN: FusionAuth Experimental Agent Sandbox",
+      "published": 1797565871,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 50927560,
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "published": 1797462145,
+      "points": 489,
+      "comments": 147
+    },
+    {
+      "id": 50939675,
+      "title": "Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV",
+      "published": 1797530276,
+      "points": 16,
+      "comments": 3
+    },
+    {
+      "id": 50947108,
+      "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+      "published": 1797569330,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 50946942,
+      "title": "Show HN: Clackinator – Mechanical keyboard sounds for Mac",
+      "published": 1797567746,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50947879,
+      "title": "Show HN: I crawled 999 EU government sites to count ODF vs. Word documents",
+      "published": 1797577161,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 50946815,
+      "title": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+      "published": 1797566527,
+      "points": 10,
+      "comments": 3
+    },
+    {
+      "id": 50946369,
+      "title": "Show HN: No compaction after 397 questions(with 6.3 Astra)",
+      "published": 1797562747,
+      "points": 2,
+      "comments": 1
+    },
+    {
+      "id": 50924255,
+      "title": "Show HN: A relief map you can pour water on",
+      "published": 1797447669,
+      "points": 96,
+      "comments": 14
+    },
+    {
+      "id": 50945873,
+      "title": "Show HN: Duckparq – Datadog at home using single binary and DuckDB and obj store",
+      "published": 1797558483,
+      "points": 2,
+      "comments": 1
+    },
+    {
+      "id": 50905886,
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "published": 1797347439,
+      "points": 129,
+      "comments": 62
+    },
+    {
+      "id": 50906026,
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "published": 1797348110,
+      "points": 200,
+      "comments": 59
+    },
+    {
+      "id": 50914988,
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "published": 1797396223,
+      "points": 123,
+      "comments": 34
+    },
+    {
+      "id": 50944265,
+      "title": "Show HN: A better open-source alternative of Readwise",
+      "published": 1797548454,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 50944101,
+      "title": "Show HN: OrnitoRank – Deterministic GEO/SEO CI gate and 10,344-domain study",
+      "published": 1797547650,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50936120,
+      "title": "Show HN: Colour Picker for Mac",
+      "published": 1797517292,
+      "points": 6,
+      "comments": 3
+    },
+    {
+      "id": 50893397,
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "published": 1797269106,
+      "points": 231,
+      "comments": 28
+    },
+    {
+      "id": 50938160,
+      "title": "Show HN: Turn your photo into a Lego Minifig parts list you can order",
+      "published": 1797524495,
+      "points": 3,
+      "comments": 1
+    },
+    {
+      "id": 50942393,
+      "title": "Show HN: Humanoit – Open-source 3D character editor in the browser",
+      "published": 1797540274,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50942296,
+      "title": "Show HN: Turf – a new OpenTofu-based engine, MCP-native",
+      "published": 1797539888,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50946966,
+      "title": "Show HN: I work on LLMs and I turned Chinese metaphysics into ink paintings",
+      "published": 1797568037,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50941198,
+      "title": "Show HN: We ported our full desktop email client to terminal, because why not?",
+      "published": 1797535755,
+      "points": 10,
+      "comments": 4
+    },
+    {
+      "id": 50940602,
+      "title": "Show HN: Free client-side SPF, DMARC, MX, and BIMI deliverability scanner",
+      "published": 1797533518,
+      "points": 4,
+      "comments": 0
+    }
+  ]
+}
