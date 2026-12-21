@@ -1,215 +1,215 @@
 {
-  "observed": "2026-12-20T09:29:46+00:00",
+  "observed": "2026-12-21T10:46:39+00:00",
   "requested": 30,
   "stories": [
     {
-      "id": 50972864,
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "published": 1797734583,
-      "points": 78,
-      "comments": 17
+      "id": 50975131,
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "published": 1797760206,
+      "points": 463,
+      "comments": 200
+    },
+    {
+      "id": 50952125,
+      "title": "Show HN: Which way should your coffee lid hole point?",
+      "published": 1797604905,
+      "points": 73,
+      "comments": 47
+    },
+    {
+      "id": 50986668,
+      "title": "Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)",
+      "published": 1797834975,
+      "points": 5,
+      "comments": 0
     },
     {
       "id": 50950997,
       "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
       "published": 1797599620,
-      "points": 5,
+      "points": 174,
+      "comments": 45
+    },
+    {
+      "id": 50939404,
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "published": 1797529300,
+      "points": 223,
+      "comments": 71
+    },
+    {
+      "id": 50972864,
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "published": 1797734583,
+      "points": 152,
+      "comments": 52
+    },
+    {
+      "id": 50977377,
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "published": 1797777615,
+      "points": 148,
+      "comments": 14
+    },
+    {
+      "id": 50986298,
+      "title": "Show HN: Nanosimulations.com - Public case to accelerate molecular manufacturing",
+      "published": 1797832234,
+      "points": 3,
       "comments": 0
+    },
+    {
+      "id": 50985858,
+      "title": "Show HN: Everyone's building agents. I built a daily sanity checkbox",
+      "published": 1797828728,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50987780,
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "published": 1797843301,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50985318,
+      "title": "Show HN: Open-source guardrails for AI coding agents",
+      "published": 1797825033,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 50985294,
+      "title": "Show HN: Reside 23 – a checked suitcase that converts into a wardrobe",
+      "published": 1797824919,
+      "points": 2,
+      "comments": 1
     },
     {
       "id": 50956530,
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "published": 1797623838,
-      "points": 414,
-      "comments": 116
+      "points": 421,
+      "comments": 120
     },
     {
-      "id": 50972852,
-      "title": "Show HN: Color Matching Game – How accurately can you mix colors by eye?",
-      "published": 1797734467,
-      "points": 10,
-      "comments": 4
-    },
-    {
-      "id": 50970661,
-      "title": "Show HN: Infinite Christmas Tree Zoom",
-      "published": 1797717722,
-      "points": 14,
-      "comments": 8
-    },
-    {
-      "id": 50973206,
-      "title": "Show HN: Harness that makes multi-agent collaboration the default",
-      "published": 1797738043,
-      "points": 2,
+      "id": 50984030,
+      "title": "Show HN: A Daily Bible Study Planner for the Faithful",
+      "published": 1797816531,
+      "points": 3,
       "comments": 1
     },
     {
-      "id": 50973128,
-      "title": "Show HN: AI Singularity Dashboard – A two-track CES bottleneck index",
-      "published": 1797737324,
-      "points": 3,
+      "id": 50979748,
+      "title": "Show HN: Sourcing All Marian McPartland Piano Jazz Episodes",
+      "published": 1797790268,
+      "points": 6,
+      "comments": 2
+    },
+    {
+      "id": 50981439,
+      "title": "Show HN: StableBar – A native macOS menu bar with themes and dynamic profiles",
+      "published": 1797799236,
+      "points": 6,
+      "comments": 2
+    },
+    {
+      "id": 50983680,
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "published": 1797813836,
+      "points": 4,
       "comments": 0
     },
     {
-      "id": 50957838,
-      "title": "Show HN: Assert – A new way to review software",
-      "published": 1797630681,
-      "points": 32,
-      "comments": 22
-    },
-    {
-      "id": 50964416,
-      "title": "Show HN: A live map of what your agents are doing",
-      "published": 1797683767,
-      "points": 26,
-      "comments": 8
-    },
-    {
-      "id": 50970312,
-      "title": "Show HN: Hyper-Palace 4D – Real-time 4D walkthrough in one HTML file",
-      "published": 1797715253,
+      "id": 50983673,
+      "title": "Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)",
+      "published": 1797813780,
       "points": 5,
+      "comments": 4
+    },
+    {
+      "id": 50983503,
+      "title": "Show HN: Making OpenAI's Skydive Work on Linux",
+      "published": 1797812744,
+      "points": 3,
+      "comments": 1
+    },
+    {
+      "id": 50983240,
+      "title": "Show HN: 108-Lecture ML Book with 53k MathML and 165 Figures in 1 Offline HTML",
+      "published": 1797810871,
+      "points": 2,
       "comments": 0
     },
     {
-      "id": 50970307,
-      "title": "Show HN: Addrbench, a Geocoder Benchmark",
-      "published": 1797715206,
+      "id": 50981977,
+      "title": "Show HN: Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)",
+      "published": 1797802120,
       "points": 4,
-      "comments": 0
+      "comments": 2
     },
     {
-      "id": 50972550,
-      "title": "Show HN: N8n-xray – semantic diffs, linting, and offline replay for n8n",
-      "published": 1797731508,
-      "points": 4,
-      "comments": 0
-    },
-    {
-      "id": 50972067,
-      "title": "Show HN: Rattle-Mac – Run Anthropic's Rattle on macOS Apple Silicon in 1.1s",
-      "published": 1797727120,
+      "id": 50981846,
+      "title": "Show HN: Books mentioned on Hacker News in 2026",
+      "published": 1797801512,
       "points": 3,
+      "comments": 1
+    },
+    {
+      "id": 50981830,
+      "title": "Show HN: We Have Protobuf at Home",
+      "published": 1797801391,
+      "points": 2,
       "comments": 0
     },
     {
-      "id": 50969692,
-      "title": "Show HN: Fursoy – 64-Bit OoO RISC-V CPU Booting Alpine Linux on AWS F2 FPGA",
-      "published": 1797711720,
-      "points": 3,
-      "comments": 0
-    },
-    {
-      "id": 50962553,
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "published": 1797665136,
-      "points": 33,
-      "comments": 26
-    },
-    {
-      "id": 50971567,
-      "title": "Show HN: Cargo-Antt – Verify Safe Rust with Aeneas and Anthropic's AnTT",
-      "published": 1797723547,
-      "points": 3,
-      "comments": 0
+      "id": 50981044,
+      "title": "Show HN: Sky Dip – Watch the fare on a flight you booked",
+      "published": 1797797261,
+      "points": 2,
+      "comments": 1
     },
     {
       "id": 50941287,
       "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
       "published": 1797536130,
-      "points": 67,
-      "comments": 37
+      "points": 68,
+      "comments": 38
     },
     {
-      "id": 50963595,
-      "title": "Show HN: Voxel Car Game (WebGL)",
-      "published": 1797675454,
-      "points": 14,
-      "comments": 14
-    },
-    {
-      "id": 50971152,
-      "title": "Show HN: Ghostless – Direct ATS job index with listing-age heuristics and MCP",
-      "published": 1797720722,
-      "points": 2,
-      "comments": 0
-    },
-    {
-      "id": 50970920,
-      "title": "Show HN: Lambda VPN – A Mac VPN Using AWS Lambda or Google Runner",
-      "published": 1797719284,
-      "points": 6,
-      "comments": 4
-    },
-    {
-      "id": 50948678,
-      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
-      "published": 1797583700,
-      "points": 50,
-      "comments": 39
-    },
-    {
-      "id": 50944081,
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "published": 1797547575,
-      "points": 81,
-      "comments": 32
-    },
-    {
-      "id": 50970451,
-      "title": "Show HN: I gave 9 AI models the same prompts to compose with my synth engine",
-      "published": 1797716338,
-      "points": 2,
-      "comments": 1
-    },
-    {
-      "id": 50927560,
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "published": 1797462145,
-      "points": 509,
-      "comments": 153
-    },
-    {
-      "id": 50969584,
-      "title": "Show HN: Leaked tech emails, audio, and video recordings",
-      "published": 1797711113,
-      "points": 2,
-      "comments": 0
-    },
-    {
-      "id": 50943885,
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "published": 1797546617,
-      "points": 84,
-      "comments": 15
-    },
-    {
-      "id": 50969201,
-      "title": "Show HN: Jazz Report – Live jazz listings across 100 NYC venues",
-      "published": 1797709309,
-      "points": 4,
-      "comments": 1
-    },
-    {
-      "id": 50936289,
-      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "published": 1797517876,
-      "points": 64,
-      "comments": 18
-    },
-    {
-      "id": 50968596,
-      "title": "Show HN: Generate clip-art word posters from 2005",
-      "published": 1797706239,
+      "id": 50980567,
+      "title": "Show HN: Aleph – A free, open-source outliner",
+      "published": 1797794638,
       "points": 5,
       "comments": 0
     },
     {
-      "id": 50968465,
-      "title": "Show HN: Termon – Offline browser-style terminal with live Ctrl+Shift+T undo",
-      "published": 1797705537,
+      "id": 50980501,
+      "title": "Show HN: a plain text presentation/design/animation/simulation app",
+      "published": 1797794215,
       "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 50980259,
+      "title": "Show HN: I designed a nonogram-crossword hybrid to improve my kid's handwriting",
+      "published": 1797792811,
+      "points": 7,
+      "comments": 0
+    },
+    {
+      "id": 50980232,
+      "title": "Show HN: Fix social previews for your website today",
+      "published": 1797792679,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 50976084,
+      "title": "Show HN: Kanon – the Oberon for algorithmic composition of symbolic music",
+      "published": 1797769081,
+      "points": 6,
       "comments": 0
     }
   ]
