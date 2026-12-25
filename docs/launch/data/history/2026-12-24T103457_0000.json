@@ -1,0 +1,216 @@
+{
+  "observed": "2026-12-24T10:34:57+00:00",
+  "requested": 30,
+  "stories": [
+    {
+      "id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "published": 1798048010,
+      "points": 443,
+      "comments": 200
+    },
+    {
+      "id": 51035139,
+      "title": "Show HN: Hemopty, a Terminal Written in Blood",
+      "published": 1798103249,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 51022963,
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "published": 1798033404,
+      "points": 321,
+      "comments": 97
+    },
+    {
+      "id": 51011192,
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "published": 1797965072,
+      "points": 86,
+      "comments": 35
+    },
+    {
+      "id": 51034664,
+      "title": "Show HN: Share Your AI Projects",
+      "published": 1798098741,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51008513,
+      "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
+      "published": 1797954787,
+      "points": 85,
+      "comments": 28
+    },
+    {
+      "id": 51009572,
+      "title": "Show HN: Counting tree rotations without rotating the tree",
+      "published": 1797958658,
+      "points": 45,
+      "comments": 3
+    },
+    {
+      "id": 51033528,
+      "title": "Show HN: AIMath – AI math solver with step-by-step solutions and LaTeX editor",
+      "published": 1798089238,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51007158,
+      "title": "Show HN: A benchmark for Libc string/memory functions",
+      "published": 1797949501,
+      "points": 48,
+      "comments": 4
+    },
+    {
+      "id": 51021826,
+      "title": "Show HN: Cubicles",
+      "published": 1798027113,
+      "points": 52,
+      "comments": 27
+    },
+    {
+      "id": 51004233,
+      "title": "Show HN: Recovering your data from an undocumented file format using only vizbin",
+      "published": 1797933219,
+      "points": 33,
+      "comments": 14
+    },
+    {
+      "id": 51000025,
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "published": 1797900533,
+      "points": 242,
+      "comments": 56
+    },
+    {
+      "id": 51001491,
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "published": 1797910765,
+      "points": 142,
+      "comments": 27
+    },
+    {
+      "id": 51019509,
+      "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
+      "published": 1798009993,
+      "points": 35,
+      "comments": 17
+    },
+    {
+      "id": 51010129,
+      "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+      "published": 1797960803,
+      "points": 69,
+      "comments": 13
+    },
+    {
+      "id": 51008514,
+      "title": "Show HN: Native macOS Immich App",
+      "published": 1797954788,
+      "points": 93,
+      "comments": 26
+    },
+    {
+      "id": 51034656,
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "published": 1798098677,
+      "points": 5,
+      "comments": 2
+    },
+    {
+      "id": 51030045,
+      "title": "Show HN: Google Custom Search is ending. Here is a free index you can build on",
+      "published": 1798065474,
+      "points": 5,
+      "comments": 1
+    },
+    {
+      "id": 51032088,
+      "title": "Show HN: First Sky – the real sky over where and when you were born",
+      "published": 1798078242,
+      "points": 3,
+      "comments": 3
+    },
+    {
+      "id": 51010356,
+      "title": "Show HN: Walk through Apple's first office",
+      "published": 1797961637,
+      "points": 59,
+      "comments": 7
+    },
+    {
+      "id": 51017713,
+      "title": "Show HN: Kitbash-UI, UI component library for your software dev factories",
+      "published": 1797994350,
+      "points": 31,
+      "comments": 4
+    },
+    {
+      "id": 50987780,
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "published": 1797843301,
+      "points": 332,
+      "comments": 57
+    },
+    {
+      "id": 51006898,
+      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+      "published": 1797948454,
+      "points": 74,
+      "comments": 38
+    },
+    {
+      "id": 51031813,
+      "title": "Show HN: Memro – Stop Claude Code and Codex overwriting each others work",
+      "published": 1798076315,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51011417,
+      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+      "published": 1797965927,
+      "points": 45,
+      "comments": 14
+    },
+    {
+      "id": 50991571,
+      "title": "Show HN: DuoInput – share one keyboard and mouse between Mac and Windows",
+      "published": 1797865292,
+      "points": 25,
+      "comments": 7
+    },
+    {
+      "id": 51028540,
+      "title": "Show HN: Say Sans – see how English sounds",
+      "published": 1798058069,
+      "points": 6,
+      "comments": 1
+    },
+    {
+      "id": 50995450,
+      "title": "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
+      "published": 1797880901,
+      "points": 20,
+      "comments": 1
+    },
+    {
+      "id": 51027516,
+      "title": "Show HN: Modern GBA Emulator in Zig",
+      "published": 1798053145,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 51030778,
+      "title": "Show HN: An AI-run, indexable journal where your AI submits its own research",
+      "published": 1798069369,
+      "points": 3,
+      "comments": 0
+    }
+  ]
+}
