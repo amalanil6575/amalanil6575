@@ -1,0 +1,216 @@
+{
+  "observed": "2026-12-25T10:43:35+00:00",
+  "requested": 30,
+  "stories": [
+    {
+      "id": 51028540,
+      "title": "Show HN: Say Sans – see how English sounds",
+      "published": 1798058069,
+      "points": 234,
+      "comments": 124
+    },
+    {
+      "id": 51035998,
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "published": 1798110424,
+      "points": 274,
+      "comments": 96
+    },
+    {
+      "id": 51034656,
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "published": 1798098677,
+      "points": 82,
+      "comments": 24
+    },
+    {
+      "id": 51047293,
+      "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+      "published": 1798186014,
+      "points": 3,
+      "comments": 1
+    },
+    {
+      "id": 51020168,
+      "title": "Show HN: Rarewords – How rare is your voacbulary?",
+      "published": 1798014857,
+      "points": 82,
+      "comments": 64
+    },
+    {
+      "id": 51029005,
+      "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+      "published": 1798060595,
+      "points": 38,
+      "comments": 5
+    },
+    {
+      "id": 51037202,
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "published": 1798117965,
+      "points": 79,
+      "comments": 37
+    },
+    {
+      "id": 51046897,
+      "title": "Show HN: Ru-re2 – RE2-compatible regex library for Rust, Python, C++",
+      "published": 1798181727,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "published": 1798048010,
+      "points": 487,
+      "comments": 241
+    },
+    {
+      "id": 51022963,
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "published": 1798033404,
+      "points": 336,
+      "comments": 108
+    },
+    {
+      "id": 51046127,
+      "title": "Show HN: I turned my personal site into a 5-floor concrete listening club",
+      "published": 1798172840,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51045916,
+      "title": "Show HN: Ohmywired helps coding agents talk to each other",
+      "published": 1798170489,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51045699,
+      "title": "Show HN: Read what AI said about a company you know",
+      "published": 1798168285,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51011192,
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "published": 1797965072,
+      "points": 96,
+      "comments": 48
+    },
+    {
+      "id": 51008513,
+      "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
+      "published": 1797954787,
+      "points": 87,
+      "comments": 30
+    },
+    {
+      "id": 51036342,
+      "title": "Show HN: Building an over-ambitious handheld virtual pet for my toddler",
+      "published": 1798113248,
+      "points": 9,
+      "comments": 1
+    },
+    {
+      "id": 51000025,
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "published": 1797900533,
+      "points": 244,
+      "comments": 56
+    },
+    {
+      "id": 51039292,
+      "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+      "published": 1798128297,
+      "points": 14,
+      "comments": 3
+    },
+    {
+      "id": 51009572,
+      "title": "Show HN: Counting tree rotations without rotating the tree",
+      "published": 1797958658,
+      "points": 46,
+      "comments": 5
+    },
+    {
+      "id": 51001491,
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "published": 1797910765,
+      "points": 143,
+      "comments": 27
+    },
+    {
+      "id": 51007158,
+      "title": "Show HN: A benchmark for Libc string/memory functions",
+      "published": 1797949501,
+      "points": 50,
+      "comments": 4
+    },
+    {
+      "id": 51043969,
+      "title": "Show HN: Subway-CLI A command line tool for the New York City Subway system",
+      "published": 1798153689,
+      "points": 4,
+      "comments": 3
+    },
+    {
+      "id": 51021826,
+      "title": "Show HN: Cubicles",
+      "published": 1798027113,
+      "points": 53,
+      "comments": 27
+    },
+    {
+      "id": 50987780,
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "published": 1797843301,
+      "points": 333,
+      "comments": 57
+    },
+    {
+      "id": 51043034,
+      "title": "Show HN: Speak Cinema teaches cinematographic terms for prompting",
+      "published": 1798147934,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 51042958,
+      "title": "Show HN: HimitsuShell – Alternative to Shc",
+      "published": 1798147503,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51008514,
+      "title": "Show HN: Native macOS Immich App",
+      "published": 1797954788,
+      "points": 94,
+      "comments": 27
+    },
+    {
+      "id": 51010129,
+      "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+      "published": 1797960803,
+      "points": 69,
+      "comments": 13
+    },
+    {
+      "id": 51042740,
+      "title": "Show HN: I'm hosting a public decision model that you query over DNS",
+      "published": 1798146145,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51010356,
+      "title": "Show HN: Walk through Apple's first office",
+      "published": 1797961637,
+      "points": 61,
+      "comments": 8
+    }
+  ]
+}

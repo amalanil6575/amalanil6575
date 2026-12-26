@@ -1,216 +1,216 @@
 {
-  "observed": "2026-12-25T10:43:35+00:00",
+  "observed": "2026-12-26T10:13:01+00:00",
   "requested": 30,
   "stories": [
     {
-      "id": 51028540,
-      "title": "Show HN: Say Sans – see how English sounds",
-      "published": 1798058069,
-      "points": 234,
-      "comments": 124
+      "id": 51059337,
+      "title": "Show HN: Christmas Movie Town – find movie characters hidden in a small town",
+      "published": 1798278677,
+      "points": 2,
+      "comments": 0
     },
     {
-      "id": 51035998,
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "published": 1798110424,
-      "points": 274,
-      "comments": 96
+      "id": 51051890,
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "published": 1798220898,
+      "points": 79,
+      "comments": 10
     },
     {
-      "id": 51034656,
-      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-      "published": 1798098677,
+      "id": 51051252,
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "published": 1798217368,
       "points": 82,
-      "comments": 24
+      "comments": 23
     },
     {
-      "id": 51047293,
-      "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
-      "published": 1798186014,
-      "points": 3,
+      "id": 51058513,
+      "title": "Show HN: Serious Games Week – poker, chess, Go, bridge, Ultimate, racing, flight",
+      "published": 1798270655,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 51057430,
+      "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
+      "published": 1798259529,
+      "points": 5,
+      "comments": 0
+    },
+    {
+      "id": 51058083,
+      "title": "Show HN: Minesweeper on a Torus",
+      "published": 1798266656,
+      "points": 2,
       "comments": 1
+    },
+    {
+      "id": 51058025,
+      "title": "Show HN: Airgap – Let your agent run anything, just not on your machine",
+      "published": 1798266039,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 51050915,
+      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+      "published": 1798215317,
+      "points": 39,
+      "comments": 8
+    },
+    {
+      "id": 51057166,
+      "title": "Show HN: Sparkish – a Mac-native control plane for DGX Sparks",
+      "published": 1798256933,
+      "points": 4,
+      "comments": 1
+    },
+    {
+      "id": 51048456,
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "published": 1798198471,
+      "points": 89,
+      "comments": 55
+    },
+    {
+      "id": 51051509,
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "published": 1798218956,
+      "points": 59,
+      "comments": 55
+    },
+    {
+      "id": 51051388,
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "published": 1798218236,
+      "points": 49,
+      "comments": 13
     },
     {
       "id": 51020168,
       "title": "Show HN: Rarewords – How rare is your voacbulary?",
       "published": 1798014857,
-      "points": 82,
-      "comments": 64
+      "points": 94,
+      "comments": 68
     },
     {
-      "id": 51029005,
-      "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
-      "published": 1798060595,
-      "points": 38,
-      "comments": 5
+      "id": 51034656,
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "published": 1798098677,
+      "points": 99,
+      "comments": 28
     },
     {
-      "id": 51037202,
-      "title": "Show HN: BUSE – Block Devices in Userspace",
-      "published": 1798117965,
-      "points": 79,
-      "comments": 37
+      "id": 51054032,
+      "title": "Show HN: Zr – Ruby compiler written in Ruby",
+      "published": 1798233457,
+      "points": 19,
+      "comments": 3
     },
     {
-      "id": 51046897,
-      "title": "Show HN: Ru-re2 – RE2-compatible regex library for Rust, Python, C++",
-      "published": 1798181727,
-      "points": 4,
+      "id": 51053866,
+      "title": "Show HN: Billy Ray:guess the movie with people removed from the shot",
+      "published": 1798232428,
+      "points": 5,
+      "comments": 2
+    },
+    {
+      "id": 51056604,
+      "title": "Show HN: MailIsle – Open-source, self-hostable multi-account email client",
+      "published": 1798252419,
+      "points": 2,
+      "comments": 1
+    },
+    {
+      "id": 51028540,
+      "title": "Show HN: Say Sans – see how English sounds",
+      "published": 1798058069,
+      "points": 269,
+      "comments": 145
+    },
+    {
+      "id": 51056390,
+      "title": "Show HN: Linenbook – A lightweight, offline-first productivity app",
+      "published": 1798250504,
+      "points": 2,
       "comments": 0
     },
     {
       "id": 51026332,
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "published": 1798048010,
-      "points": 487,
-      "comments": 241
+      "points": 493,
+      "comments": 245
     },
     {
       "id": 51022963,
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "published": 1798033404,
       "points": 336,
-      "comments": 108
+      "comments": 109
     },
     {
-      "id": 51046127,
-      "title": "Show HN: I turned my personal site into a 5-floor concrete listening club",
-      "published": 1798172840,
-      "points": 2,
-      "comments": 0
+      "id": 51035998,
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "published": 1798110424,
+      "points": 301,
+      "comments": 100
     },
     {
-      "id": 51045916,
-      "title": "Show HN: Ohmywired helps coding agents talk to each other",
-      "published": 1798170489,
-      "points": 2,
-      "comments": 0
+      "id": 51037202,
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "published": 1798117965,
+      "points": 83,
+      "comments": 37
     },
     {
-      "id": 51045699,
-      "title": "Show HN: Read what AI said about a company you know",
-      "published": 1798168285,
-      "points": 2,
-      "comments": 0
+      "id": 51029005,
+      "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+      "published": 1798060595,
+      "points": 44,
+      "comments": 9
     },
     {
-      "id": 51011192,
-      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-      "published": 1797965072,
-      "points": 96,
-      "comments": 48
-    },
-    {
-      "id": 51008513,
-      "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
-      "published": 1797954787,
-      "points": 87,
-      "comments": 30
-    },
-    {
-      "id": 51036342,
-      "title": "Show HN: Building an over-ambitious handheld virtual pet for my toddler",
-      "published": 1798113248,
-      "points": 9,
-      "comments": 1
-    },
-    {
-      "id": 51000025,
-      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-      "published": 1797900533,
-      "points": 244,
-      "comments": 56
-    },
-    {
-      "id": 51039292,
-      "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
-      "published": 1798128297,
-      "points": 14,
-      "comments": 3
-    },
-    {
-      "id": 51009572,
-      "title": "Show HN: Counting tree rotations without rotating the tree",
-      "published": 1797958658,
-      "points": 46,
-      "comments": 5
-    },
-    {
-      "id": 51001491,
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "published": 1797910765,
-      "points": 143,
-      "comments": 27
-    },
-    {
-      "id": 51007158,
-      "title": "Show HN: A benchmark for Libc string/memory functions",
-      "published": 1797949501,
-      "points": 50,
-      "comments": 4
-    },
-    {
-      "id": 51043969,
-      "title": "Show HN: Subway-CLI A command line tool for the New York City Subway system",
-      "published": 1798153689,
-      "points": 4,
-      "comments": 3
-    },
-    {
-      "id": 51021826,
-      "title": "Show HN: Cubicles",
-      "published": 1798027113,
-      "points": 53,
-      "comments": 27
-    },
-    {
-      "id": 50987780,
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "published": 1797843301,
-      "points": 333,
-      "comments": 57
-    },
-    {
-      "id": 51043034,
-      "title": "Show HN: Speak Cinema teaches cinematographic terms for prompting",
-      "published": 1798147934,
-      "points": 4,
-      "comments": 0
-    },
-    {
-      "id": 51042958,
-      "title": "Show HN: HimitsuShell – Alternative to Shc",
-      "published": 1798147503,
-      "points": 2,
-      "comments": 0
-    },
-    {
-      "id": 51008514,
-      "title": "Show HN: Native macOS Immich App",
-      "published": 1797954788,
-      "points": 94,
-      "comments": 27
-    },
-    {
-      "id": 51010129,
-      "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
-      "published": 1797960803,
-      "points": 69,
+      "id": 51049676,
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "published": 1798207349,
+      "points": 42,
       "comments": 13
     },
     {
-      "id": 51042740,
-      "title": "Show HN: I'm hosting a public decision model that you query over DNS",
-      "published": 1798146145,
-      "points": 2,
+      "id": 51054669,
+      "title": "Show HN: Mistral 5 Nano (58tok/s) and Flash (8.7 tok/s) on a 48 GB Mac",
+      "published": 1798238129,
+      "points": 4,
       "comments": 0
     },
     {
-      "id": 51010356,
-      "title": "Show HN: Walk through Apple's first office",
-      "published": 1797961637,
-      "points": 61,
+      "id": 51054664,
+      "title": "Show HN: Which AI builds the best 3D models?",
+      "published": 1798238087,
+      "points": 7,
       "comments": 8
+    },
+    {
+      "id": 51051442,
+      "title": "Show HN: Clothes Swap – browser-based AI clothes swapping, on-device and private",
+      "published": 1798218564,
+      "points": 5,
+      "comments": 1
+    },
+    {
+      "id": 51054197,
+      "title": "Show HN: Oye, Forever",
+      "published": 1798234440,
+      "points": 5,
+      "comments": 2
+    },
+    {
+      "id": 51054102,
+      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+      "published": 1798233814,
+      "points": 8,
+      "comments": 1
     }
   ]
 }
