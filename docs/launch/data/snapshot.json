@@ -1,32 +1,158 @@
 {
-  "observed": "2026-12-29T11:13:30+00:00",
+  "observed": "2026-12-30T10:53:14+00:00",
   "requested": 30,
   "stories": [
+    {
+      "id": 51117176,
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "published": 1798627065,
+      "points": 6,
+      "comments": 1
+    },
+    {
+      "id": 51104864,
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "published": 1798557386,
+      "points": 193,
+      "comments": 91
+    },
+    {
+      "id": 51102137,
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "published": 1798543835,
+      "points": 128,
+      "comments": 27
+    },
+    {
+      "id": 51099219,
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "published": 1798521137,
+      "points": 124,
+      "comments": 57
+    },
     {
       "id": 51079151,
       "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
       "published": 1798412172,
-      "points": 55,
-      "comments": 27
+      "points": 126,
+      "comments": 65
+    },
+    {
+      "id": 51115721,
+      "title": "Show HN:Immortal Chess",
+      "published": 1798616523,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 51116731,
+      "title": "Show HN: A small image compressor that guesses and stores only its mistakes",
+      "published": 1798623715,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51104266,
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "published": 1798554896,
+      "points": 231,
+      "comments": 80
+    },
+    {
+      "id": 51113247,
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "published": 1798596008,
+      "points": 15,
+      "comments": 0
+    },
+    {
+      "id": 51115819,
+      "title": "Show HN: a tiny app to track your learning in CS",
+      "published": 1798617164,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51115793,
+      "title": "Show HN: Daystack: Video Collage – stack a day's clips into one vertical video",
+      "published": 1798617028,
+      "points": 2,
+      "comments": 1
+    },
+    {
+      "id": 51102057,
+      "title": "Show HN: Night Photography Planner",
+      "published": 1798543288,
+      "points": 21,
+      "comments": 3
+    },
+    {
+      "id": 51103957,
+      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "published": 1798553480,
+      "points": 17,
+      "comments": 5
+    },
+    {
+      "id": 51114320,
+      "title": "Show HN: RepoQuest – Explore any GitHub repo as a pixel-art adventure",
+      "published": 1798604526,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 51115188,
+      "title": "Show HN: Godot 4.8 game template with Gemini (Planner) & Antigravity (Builder)",
+      "published": 1798611929,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51096951,
+      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+      "published": 1798504099,
+      "points": 19,
+      "comments": 2
     },
     {
       "id": 51094636,
       "title": "Show HN: Stem Fission, a new music source separation model",
       "published": 1798493327,
-      "points": 118,
-      "comments": 33
+      "points": 155,
+      "comments": 46
     },
     {
-      "id": 51093827,
-      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-      "published": 1798490137,
-      "points": 69,
-      "comments": 15
+      "id": 51111203,
+      "title": "Show HN: Live California utility outage scoreboard and 24h storm replay",
+      "published": 1798583495,
+      "points": 10,
+      "comments": 3
     },
     {
-      "id": 51100780,
-      "title": "Show HN: Browser converter for 100 PCB CAD formats, tested on 200k boards",
-      "published": 1798532907,
+      "id": 51114379,
+      "title": "Show HN: VibeHour – Happy hours on across 20 US cities",
+      "published": 1798604968,
+      "points": 2,
+      "comments": 1
+    },
+    {
+      "id": 51114350,
+      "title": "Show HN: Toil-radar – estimate DevOps toil from Git history and GitHub Actions",
+      "published": 1798604724,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51113770,
+      "title": "Show HN: ProvenChance, A new Lean library for randomized algorithms",
+      "published": 1798599891,
+      "points": 2,
+      "comments": 2
+    },
+    {
+      "id": 51113757,
+      "title": "Show HN: Browser-local 3MF to STL splitter for MakerWorld/Bambu files",
+      "published": 1798599804,
       "points": 3,
       "comments": 0
     },
@@ -34,183 +160,57 @@
       "id": 51055323,
       "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
       "published": 1798242899,
-      "points": 56,
-      "comments": 14
-    },
-    {
-      "id": 51093831,
-      "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
-      "published": 1798490145,
-      "points": 20,
-      "comments": 2
-    },
-    {
-      "id": 51099219,
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "published": 1798521137,
-      "points": 6,
-      "comments": 1
-    },
-    {
-      "id": 51099014,
-      "title": "Show HN: Analogous Colors – OKLCH, APCA and Tailwind v4 color token studio",
-      "published": 1798519769,
-      "points": 3,
-      "comments": 1
-    },
-    {
-      "id": 51098925,
-      "title": "Show HN: Distributed AI Inference",
-      "published": 1798519157,
-      "points": 3,
-      "comments": 0
-    },
-    {
-      "id": 51096951,
-      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-      "published": 1798504099,
-      "points": 11,
-      "comments": 2
-    },
-    {
-      "id": 51098405,
-      "title": "Show HN: Wordle2 – Free Wordle Unlimited with 5-letter puzzles",
-      "published": 1798514466,
-      "points": 3,
-      "comments": 1
-    },
-    {
-      "id": 51097993,
-      "title": "Show HN: Hledger-anywhere – Run hledger in the browser",
-      "published": 1798511196,
-      "points": 4,
-      "comments": 0
-    },
-    {
-      "id": 51081274,
-      "title": "Show HN: Multiplayer ADE for Teams Alignment",
-      "published": 1798428214,
-      "points": 17,
-      "comments": 5
-    },
-    {
-      "id": 51095463,
-      "title": "Show HN: Callgeist – move your Artifacts out of Claude",
-      "published": 1798496633,
-      "points": 5,
-      "comments": 1
-    },
-    {
-      "id": 51085264,
-      "title": "Show HN: Poldrix – Self-hosted open-source data platform (AGPL-3.0)",
-      "published": 1798454420,
-      "points": 12,
-      "comments": 0
-    },
-    {
-      "id": 51094059,
-      "title": "Show HN: Conway's Game of Life as a small village",
-      "published": 1798491047,
-      "points": 8,
-      "comments": 4
-    },
-    {
-      "id": 51093726,
-      "title": "Show HN: Weight-space pruning - LLM agents prune models by editing weights",
-      "published": 1798489768,
-      "points": 3,
-      "comments": 0
-    },
-    {
-      "id": 51093283,
-      "title": "Show HN: Denkink – the smoothest infinite canvas on the Mac, P2P and with agents",
-      "published": 1798488144,
-      "points": 4,
-      "comments": 0
-    },
-    {
-      "id": 51093199,
-      "title": "Show HN: Subcode – an electronic music studio where code and grid are the same",
-      "published": 1798487785,
-      "points": 5,
-      "comments": 1
-    },
-    {
-      "id": 51059526,
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "published": 1798280778,
-      "points": 260,
-      "comments": 68
-    },
-    {
-      "id": 51051890,
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "published": 1798220898,
-      "points": 100,
+      "points": 64,
       "comments": 16
     },
     {
-      "id": 51051252,
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "published": 1798217368,
-      "points": 96,
-      "comments": 26
+      "id": 51113555,
+      "title": "Show HN: Reference Checker – Parse citations locally, verify against databases",
+      "published": 1798598271,
+      "points": 2,
+      "comments": 0
     },
     {
-      "id": 51020168,
-      "title": "Show HN: Rarewords – How rare is your voacbulary?",
-      "published": 1798014857,
-      "points": 101,
-      "comments": 78
+      "id": 51093827,
+      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "published": 1798490137,
+      "points": 80,
+      "comments": 22
     },
     {
-      "id": 51083628,
-      "title": "Show HN: Apricus – A new open-source browser engine",
-      "published": 1798445179,
+      "id": 51102408,
+      "title": "Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU",
+      "published": 1798545766,
+      "points": 23,
+      "comments": 11
+    },
+    {
+      "id": 51108687,
+      "title": "Show HN: Map of the Observable Math Universe",
+      "published": 1798573028,
+      "points": 6,
+      "comments": 0
+    },
+    {
+      "id": 51108021,
+      "title": "Show HN: 3D Ocean Atlas",
+      "published": 1798570051,
       "points": 7,
       "comments": 0
     },
     {
-      "id": 51022963,
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "published": 1798033404,
-      "points": 338,
-      "comments": 109
-    },
-    {
-      "id": 51088681,
-      "title": "Show HN: Dines - A formally verified recursive DNS resolver",
-      "published": 1798470204,
-      "points": 5,
+      "id": 51113047,
+      "title": "Show HN: Sprikel-Game-Craft – Zero-dep 2D normals, 2.5D stacks and 44.1kHz SFX",
+      "published": 1798594695,
+      "points": 4,
       "comments": 0
     },
     {
-      "id": 51026332,
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "published": 1798048010,
-      "points": 500,
-      "comments": 246
-    },
-    {
-      "id": 51065080,
-      "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
-      "published": 1798311523,
-      "points": 25,
-      "comments": 12
-    },
-    {
-      "id": 51081954,
-      "title": "Show HN: Build Full-Stack Web Apps with a Systems Language – Ziex v0.2.0",
-      "published": 1798432896,
-      "points": 3,
+      "id": 51109091,
+      "title": "Show HN: Proofsheet – open-source agentic video editing",
+      "published": 1798574583,
+      "points": 7,
       "comments": 0
-    },
-    {
-      "id": 51086939,
-      "title": "Show HN: Rewind – iPhone app that turns your photos into films, stories and maps",
-      "published": 1798462953,
-      "points": 3,
-      "comments": 4
     }
   ]
 }
