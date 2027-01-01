@@ -1,62 +1,195 @@
 {
-  "observed": "2026-12-31T11:10:39+00:00",
+  "observed": "2027-01-01T11:17:41+00:00",
   "requested": 30,
   "stories": [
+    {
+      "id": 51096951,
+      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+      "published": 1798504099,
+      "points": 21,
+      "comments": 2
+    },
+    {
+      "id": 51145206,
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "published": 1798800395,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51143447,
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "published": 1798783227,
+      "points": 36,
+      "comments": 4
+    },
     {
       "id": 51129845,
       "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
       "published": 1798703734,
-      "points": 39,
-      "comments": 4
+      "points": 214,
+      "comments": 42
+    },
+    {
+      "id": 51144434,
+      "title": "Show HN: Turn any product URL or GitHub release into a 7-day launch sprint",
+      "published": 1798793810,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51141609,
+      "title": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
+      "published": 1798768124,
+      "points": 16,
+      "comments": 1
+    },
+    {
+      "id": 51144177,
+      "title": "Show HN: Airmill – A game that you play with your heart",
+      "published": 1798791053,
+      "points": 5,
+      "comments": 2
+    },
+    {
+      "id": 51144107,
+      "title": "Show HN: Tinyasr.io – Local browser transcription (28–38 MiB WASM packs)",
+      "published": 1798790445,
+      "points": 3,
+      "comments": 1
     },
     {
       "id": 51130642,
       "title": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
       "published": 1798710917,
-      "points": 4,
-      "comments": 1
+      "points": 11,
+      "comments": 3
+    },
+    {
+      "id": 51144026,
+      "title": "Show HN: A language server for PSS, the chip-verification stimulus language",
+      "published": 1798789477,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51143997,
+      "title": "Show HN: Swap arxiv.org to soeasypaper.com to understand dense papers",
+      "published": 1798789197,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51119028,
+      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+      "published": 1798639521,
+      "points": 51,
+      "comments": 2
+    },
+    {
+      "id": 51143872,
+      "title": "Show HN: Pipolia – Your own little city that grows every day",
+      "published": 1798787973,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 51141439,
+      "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+      "published": 1798767146,
+      "points": 6,
+      "comments": 0
     },
     {
       "id": 51122864,
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing over Tailscale",
       "published": 1798658195,
-      "points": 66,
-      "comments": 31
+      "points": 77,
+      "comments": 34
     },
     {
-      "id": 51115721,
-      "title": "Show HN: Immortal Rex Chess",
-      "published": 1798616523,
-      "points": 35,
-      "comments": 8
+      "id": 51103957,
+      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "published": 1798553480,
+      "points": 45,
+      "comments": 17
+    },
+    {
+      "id": 51141279,
+      "title": "Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser",
+      "published": 1798766258,
+      "points": 7,
+      "comments": 1
+    },
+    {
+      "id": 51143404,
+      "title": "Show HN: ThunderOS, x86-64 Operating System to Run Windows/Linux Apps",
+      "published": 1798782842,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51143334,
+      "title": "Show HN: A ~1400 ELO chess engine in pure CSS. No JavaScript/WASM",
+      "published": 1798782078,
+      "points": 5,
+      "comments": 5
+    },
+    {
+      "id": 51141737,
+      "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
+      "published": 1798769036,
+      "points": 3,
+      "comments": 2
+    },
+    {
+      "id": 51102057,
+      "title": "Show HN: Night Photography Planner",
+      "published": 1798543288,
+      "points": 47,
+      "comments": 10
     },
     {
       "id": 51102137,
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
       "published": 1798543835,
-      "points": 191,
-      "comments": 54
-    },
-    {
-      "id": 51127639,
-      "title": "Show HN: 16MB speech recognition in web assembly",
-      "published": 1798682990,
-      "points": 12,
-      "comments": 5
+      "points": 202,
+      "comments": 60
     },
     {
       "id": 51079151,
       "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
       "published": 1798412172,
-      "points": 136,
-      "comments": 68
+      "points": 140,
+      "comments": 71
     },
     {
-      "id": 51126393,
-      "title": "Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist",
-      "published": 1798674775,
-      "points": 14,
-      "comments": 5
+      "id": 51142501,
+      "title": "Show HN: Real-time, photorealistic, paper burn simulation in the browser",
+      "published": 1798774257,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 51140376,
+      "title": "Show HN: Apparatus – Atlas of scientific apparatus with port-based setups",
+      "published": 1798760749,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 51140372,
+      "title": "Show HN: Viz to show DNSSEC validation chains",
+      "published": 1798760734,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 51142241,
+      "title": "Show HN: I Made an Application Development Framework for Rust",
+      "published": 1798772278,
+      "points": 2,
+      "comments": 0
     },
     {
       "id": 51099219,
@@ -69,148 +202,15 @@
       "id": 51104266,
       "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
       "published": 1798554896,
-      "points": 249,
-      "comments": 89
+      "points": 254,
+      "comments": 91
     },
     {
-      "id": 51104864,
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "published": 1798557386,
-      "points": 285,
-      "comments": 122
-    },
-    {
-      "id": 51123786,
-      "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
-      "published": 1798661897,
-      "points": 18,
-      "comments": 2
-    },
-    {
-      "id": 51126830,
-      "title": "Show HN: Envwhere – see which file set an environment variable",
-      "published": 1798677333,
-      "points": 5,
-      "comments": 1
-    },
-    {
-      "id": 51121230,
-      "title": "Show HN: Much Faster Rust Compiles",
-      "published": 1798650571,
-      "points": 24,
-      "comments": 13
-    },
-    {
-      "id": 51127603,
-      "title": "Show HN: Code with Dory 2 (looped) on Mac 92 tps",
-      "published": 1798682798,
-      "points": 2,
+      "id": 51138674,
+      "title": "Show HN: Agent skill to write in E-Prime and split observations vs. assumptions",
+      "published": 1798750808,
+      "points": 4,
       "comments": 0
-    },
-    {
-      "id": 51121498,
-      "title": "Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
-      "published": 1798651949,
-      "points": 19,
-      "comments": 3
-    },
-    {
-      "id": 51094636,
-      "title": "Show HN: Stem Fission, a new music source separation model",
-      "published": 1798493327,
-      "points": 158,
-      "comments": 51
-    },
-    {
-      "id": 51113247,
-      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
-      "published": 1798596008,
-      "points": 18,
-      "comments": 2
-    },
-    {
-      "id": 51124429,
-      "title": "Show HN: Paulette 1, a frontier model with 8 billion experts",
-      "published": 1798665075,
-      "points": 5,
-      "comments": 1
-    },
-    {
-      "id": 51120331,
-      "title": "Show HN: Git Orbit – Your GitHub activity as a pixel-art planet",
-      "published": 1798646090,
-      "points": 9,
-      "comments": 6
-    },
-    {
-      "id": 51126490,
-      "title": "Show HN: A catalogue and marketplace for old computers, consoles and games",
-      "published": 1798675358,
-      "points": 2,
-      "comments": 2
-    },
-    {
-      "id": 51126372,
-      "title": "Show HN: LLM Inference on a VAX",
-      "published": 1798674679,
-      "points": 2,
-      "comments": 0
-    },
-    {
-      "id": 51125896,
-      "title": "Show HN: Museum of Ancient Software Engineering",
-      "published": 1798671905,
-      "points": 2,
-      "comments": 0
-    },
-    {
-      "id": 51103957,
-      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-      "published": 1798553480,
-      "points": 19,
-      "comments": 11
-    },
-    {
-      "id": 51102057,
-      "title": "Show HN: Night Photography Planner",
-      "published": 1798543288,
-      "points": 26,
-      "comments": 3
-    },
-    {
-      "id": 51125453,
-      "title": "Show HN: Refactory, automated TypeScript refactoring with Lean 4 proofs",
-      "published": 1798669619,
-      "points": 5,
-      "comments": 0
-    },
-    {
-      "id": 51124471,
-      "title": "Show HN: Nodra",
-      "published": 1798665289,
-      "points": 7,
-      "comments": 2
-    },
-    {
-      "id": 51093827,
-      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-      "published": 1798490137,
-      "points": 84,
-      "comments": 22
-    },
-    {
-      "id": 51119028,
-      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-      "published": 1798639521,
-      "points": 3,
-      "comments": 0
-    },
-    {
-      "id": 51096951,
-      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
-      "published": 1798504099,
-      "points": 19,
-      "comments": 2
     }
   ]
 }
