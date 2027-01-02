@@ -1,215 +1,215 @@
 {
-  "observed": "2027-01-01T11:17:41+00:00",
+  "observed": "2027-01-02T10:30:57+00:00",
   "requested": 30,
   "stories": [
     {
-      "id": 51096951,
-      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
-      "published": 1798504099,
-      "points": 21,
+      "id": 51146566,
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "published": 1798810159,
+      "points": 243,
+      "comments": 104
+    },
+    {
+      "id": 51158317,
+      "title": "Show HN: DeFFcode – OpenCV syntax for FFmpeg: real-time filtergraphs, CUDA, RTSP",
+      "published": 1798883810,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51135410,
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "published": 1798736271,
+      "points": 140,
+      "comments": 41
+    },
+    {
+      "id": 51157748,
+      "title": "Show HN: We will probably lose the HTTP Arena COBOL hackathon",
+      "published": 1798878542,
+      "points": 2,
+      "comments": 1
+    },
+    {
+      "id": 51148106,
+      "title": "Show HN: Big Dill – Pickleball in the browser",
+      "published": 1798819233,
+      "points": 50,
+      "comments": 18
+    },
+    {
+      "id": 51148773,
+      "title": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
+      "published": 1798822577,
+      "points": 27,
       "comments": 2
+    },
+    {
+      "id": 51148930,
+      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+      "published": 1798823270,
+      "points": 28,
+      "comments": 4
+    },
+    {
+      "id": 51156305,
+      "title": "Show HN: Checkvalve – Local-first Rust security proxy and MCP sandbox",
+      "published": 1798864167,
+      "points": 4,
+      "comments": 0
+    },
+    {
+      "id": 51157322,
+      "title": "Show HN: Tailr is a free and open-source job application autofiller using MCP",
+      "published": 1798874452,
+      "points": 2,
+      "comments": 2
+    },
+    {
+      "id": 51152027,
+      "title": "Show HN: Math Skill Trees",
+      "published": 1798836785,
+      "points": 39,
+      "comments": 5
+    },
+    {
+      "id": 51141439,
+      "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+      "published": 1798767146,
+      "points": 18,
+      "comments": 1
     },
     {
       "id": 51145206,
       "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
       "published": 1798800395,
-      "points": 2,
-      "comments": 0
+      "points": 115,
+      "comments": 35
     },
     {
-      "id": 51143447,
-      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-      "published": 1798783227,
-      "points": 36,
-      "comments": 4
+      "id": 51147606,
+      "title": "Show HN: I typeset 27,000 books to make a new literature archive",
+      "published": 1798816295,
+      "points": 22,
+      "comments": 21
+    },
+    {
+      "id": 51156757,
+      "title": "Show HN: Lingomio – I built a Speaking-first language learning app",
+      "published": 1798868705,
+      "points": 2,
+      "comments": 2
+    },
+    {
+      "id": 51155822,
+      "title": "Show HN: UniqToken – Python and Rust Tokenizer Toolkit (Unigram, BPE, SuperBPE)",
+      "published": 1798859841,
+      "points": 3,
+      "comments": 0
     },
     {
       "id": 51129845,
       "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
       "published": 1798703734,
-      "points": 214,
-      "comments": 42
+      "points": 227,
+      "comments": 43
     },
     {
-      "id": 51144434,
-      "title": "Show HN: Turn any product URL or GitHub release into a 7-day launch sprint",
-      "published": 1798793810,
+      "id": 51151198,
+      "title": "Show HN: Explore New York City in Lego",
+      "published": 1798832570,
+      "points": 10,
+      "comments": 10
+    },
+    {
+      "id": 51156522,
+      "title": "Show HN: Wardori – Fail-closed AppSec brake for AI agents (Go, Apache-2.0)",
+      "published": 1798866530,
       "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51156490,
+      "title": "Show HN: Nytimes.dog – The NYT homepage with every picture replaced by a dog",
+      "published": 1798866189,
+      "points": 4,
+      "comments": 1
+    },
+    {
+      "id": 51156175,
+      "title": "Show HN: Ctrl+Shift+3 – Text only, no vanity metrics community with CLI",
+      "published": 1798863051,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 51156117,
+      "title": "Show HN: Deterministic Phase Memory with Provenance-Based Revocation [pdf]",
+      "published": 1798862517,
+      "points": 2,
+      "comments": 0
+    },
+    {
+      "id": 51156035,
+      "title": "Show HN: A CUDA and Vulkan 3D CFD Multiphysics",
+      "published": 1798861699,
+      "points": 3,
+      "comments": 1
+    },
+    {
+      "id": 51096951,
+      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+      "published": 1798504099,
+      "points": 36,
+      "comments": 6
+    },
+    {
+      "id": 51143447,
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "published": 1798783227,
+      "points": 54,
+      "comments": 5
+    },
+    {
+      "id": 51122864,
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing over Tailscale",
+      "published": 1798658195,
+      "points": 79,
+      "comments": 34
+    },
+    {
+      "id": 51155350,
+      "title": "Show HN: Jigsaw, a Mac app that draws a codebase as a map you can click through",
+      "published": 1798856291,
+      "points": 3,
+      "comments": 0
+    },
+    {
+      "id": 51155220,
+      "title": "Show HN: Mushroom Designer",
+      "published": 1798855415,
+      "points": 6,
+      "comments": 3
+    },
+    {
+      "id": 51154910,
+      "title": "Show HN: Elephant-1, a 123M model with 1M context and 512 bytes/token KV cache",
+      "published": 1798853104,
+      "points": 3,
       "comments": 0
     },
     {
       "id": 51141609,
       "title": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
       "published": 1798768124,
-      "points": 16,
-      "comments": 1
-    },
-    {
-      "id": 51144177,
-      "title": "Show HN: Airmill – A game that you play with your heart",
-      "published": 1798791053,
-      "points": 5,
-      "comments": 2
-    },
-    {
-      "id": 51144107,
-      "title": "Show HN: Tinyasr.io – Local browser transcription (28–38 MiB WASM packs)",
-      "published": 1798790445,
-      "points": 3,
-      "comments": 1
-    },
-    {
-      "id": 51130642,
-      "title": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
-      "published": 1798710917,
-      "points": 11,
+      "points": 28,
       "comments": 3
     },
     {
-      "id": 51144026,
-      "title": "Show HN: A language server for PSS, the chip-verification stimulus language",
-      "published": 1798789477,
-      "points": 2,
-      "comments": 0
-    },
-    {
-      "id": 51143997,
-      "title": "Show HN: Swap arxiv.org to soeasypaper.com to understand dense papers",
-      "published": 1798789197,
-      "points": 2,
-      "comments": 0
-    },
-    {
-      "id": 51119028,
-      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-      "published": 1798639521,
-      "points": 51,
-      "comments": 2
-    },
-    {
-      "id": 51143872,
-      "title": "Show HN: Pipolia – Your own little city that grows every day",
-      "published": 1798787973,
+      "id": 51157085,
+      "title": "Show HN: An extension that makes HN comments Reddit-like",
+      "published": 1798871763,
       "points": 3,
-      "comments": 0
-    },
-    {
-      "id": 51141439,
-      "title": "Show HN: Creating lean proofs for more minor theories with public agents",
-      "published": 1798767146,
-      "points": 6,
-      "comments": 0
-    },
-    {
-      "id": 51122864,
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing over Tailscale",
-      "published": 1798658195,
-      "points": 77,
-      "comments": 34
-    },
-    {
-      "id": 51103957,
-      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-      "published": 1798553480,
-      "points": 45,
-      "comments": 17
-    },
-    {
-      "id": 51141279,
-      "title": "Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser",
-      "published": 1798766258,
-      "points": 7,
-      "comments": 1
-    },
-    {
-      "id": 51143404,
-      "title": "Show HN: ThunderOS, x86-64 Operating System to Run Windows/Linux Apps",
-      "published": 1798782842,
-      "points": 2,
-      "comments": 0
-    },
-    {
-      "id": 51143334,
-      "title": "Show HN: A ~1400 ELO chess engine in pure CSS. No JavaScript/WASM",
-      "published": 1798782078,
-      "points": 5,
-      "comments": 5
-    },
-    {
-      "id": 51141737,
-      "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
-      "published": 1798769036,
-      "points": 3,
-      "comments": 2
-    },
-    {
-      "id": 51102057,
-      "title": "Show HN: Night Photography Planner",
-      "published": 1798543288,
-      "points": 47,
-      "comments": 10
-    },
-    {
-      "id": 51102137,
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "published": 1798543835,
-      "points": 202,
-      "comments": 60
-    },
-    {
-      "id": 51079151,
-      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
-      "published": 1798412172,
-      "points": 140,
-      "comments": 71
-    },
-    {
-      "id": 51142501,
-      "title": "Show HN: Real-time, photorealistic, paper burn simulation in the browser",
-      "published": 1798774257,
-      "points": 4,
-      "comments": 0
-    },
-    {
-      "id": 51140376,
-      "title": "Show HN: Apparatus – Atlas of scientific apparatus with port-based setups",
-      "published": 1798760749,
-      "points": 3,
-      "comments": 0
-    },
-    {
-      "id": 51140372,
-      "title": "Show HN: Viz to show DNSSEC validation chains",
-      "published": 1798760734,
-      "points": 4,
-      "comments": 0
-    },
-    {
-      "id": 51142241,
-      "title": "Show HN: I Made an Application Development Framework for Rust",
-      "published": 1798772278,
-      "points": 2,
-      "comments": 0
-    },
-    {
-      "id": 51099219,
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "published": 1798521137,
-      "points": 144,
-      "comments": 61
-    },
-    {
-      "id": 51104266,
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "published": 1798554896,
-      "points": 254,
-      "comments": 91
-    },
-    {
-      "id": 51138674,
-      "title": "Show HN: Agent skill to write in E-Prime and split observations vs. assumptions",
-      "published": 1798750808,
-      "points": 4,
       "comments": 0
     }
   ]
